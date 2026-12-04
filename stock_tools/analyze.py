@@ -17,25 +17,66 @@ CONF = ["Low", "Medium", "High"]
 DECISIONS = {"invest_now", "wait", "avoid"}
 
 
+GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta"
+PREFERRED = ["gemini-3.7-flash", "gemini-3.6-flash", "gemini-3.5-flash",
+             "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
+_BAD = ("live", "tts", "image", "audio", "embedding", "robotics", "transcribe",
+        "veo", "imagen", "computer", "deep-research", "native")
+_MODEL = None  # chosen model, cached for the whole run
+
+
+def _headers():
+    return {"x-goog-api-key": config.GEMINI_API_KEY, "Content-Type": "application/json"}
+
+
+def _candidates() -> list[str]:
+    """Models this API key can use, best first. Avoids hard-coding a name that Google retires."""
+    ordered = [config.GEMINI_MODEL] if config.GEMINI_MODEL else []
+    try:
+        r = requests.get(f"{GEMINI_BASE}/models", params={"pageSize": 200},
+                         headers=_headers(), timeout=30)
+        r.raise_for_status()
+        names = [m["name"].split("/")[-1] for m in r.json().get("models", [])
+                 if "generateContent" in m.get("supportedGenerationMethods", [])]
+    except requests.RequestException as e:
+        print("could not list Gemini models:", e)
+        names = []
+    ordered += [n for n in PREFERRED if n in names and n not in ordered]
+    ordered += [n for n in names if "flash" in n and not any(b in n for b in _BAD) and n not in ordered]
+    return ordered
+
+
 def gemini_json(prompt: str, temperature: float = 0.3, retries: int = 4) -> dict:
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{config.GEMINI_MODEL}:generateContent"
-    headers = {"x-goog-api-key": config.GEMINI_API_KEY, "Content-Type": "application/json"}
+    global _MODEL
+    models = [_MODEL] if _MODEL else _candidates()
+    if not models:
+        raise RuntimeError("No Gemini model available for this API key (check GEMINI_API_KEY)")
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": temperature, "responseMimeType": "application/json"}}
     last = None
-    for a in range(retries):
-        try:
-            r = requests.post(url, headers=headers, json=body, timeout=120)
-            if r.status_code in (429, 500, 503):
-                time.sleep(5 * (2 ** a))
-                continue
-            r.raise_for_status()
-            text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
-            text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M).strip()
-            return json.loads(text)
-        except (ValueError, KeyError, IndexError, requests.RequestException) as e:
-            last = e
-            time.sleep(3)
+    for model in models:
+        for a in range(retries):
+            try:
+                r = requests.post(f"{GEMINI_BASE}/models/{model}:generateContent",
+                                  headers=_headers(), json=body, timeout=120)
+                if r.status_code in (400, 403, 404):      # model not usable: try the next one
+                    last = f"{model}: HTTP {r.status_code} {r.text[:200]}"
+                    break
+                if r.status_code in (429, 500, 503):
+                    last = f"{model}: HTTP {r.status_code}"
+                    time.sleep(5 * (2 ** a))
+                    continue
+                r.raise_for_status()
+                text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+                text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M).strip()
+                out = json.loads(text)
+                if _MODEL != model:
+                    print(f"Using Gemini model: {model}")
+                _MODEL = model
+                return out
+            except (ValueError, KeyError, IndexError, requests.RequestException) as e:
+                last = f"{model}: {e}"
+                time.sleep(3)
     raise RuntimeError(f"Gemini failed: {last}")
 
 
