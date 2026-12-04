@@ -1,0 +1,33 @@
+name: daily-analysis
+on:
+  schedule:
+    - cron: "15 22 * * 1-5"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Daily analysis
+        run: python -m stock_tools.run_daily ${{ github.event_name == 'schedule' && '--only-triggered' || '' }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          CAPITAL: ${{ secrets.CAPITAL }}
+          WATCHLIST: ${{ vars.WATCHLIST }}
+      - name: Calibration
+        run: python -m stock_tools.calibrate
+        continue-on-error: true
+      - name: Commit results
+        run: |
+          git config user.name "bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add output
+          git diff --cached --quiet || git commit -m "daily run"
+          git push
