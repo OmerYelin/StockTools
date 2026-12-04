@@ -4,11 +4,11 @@ import os
 
 
 def _f(name, default):
-    return float(os.getenv(name, default))
+    return float(os.getenv(name) or default)
 
 
-WATCHLIST = [t.strip().upper() for t in os.getenv(
-    "WATCHLIST", "AAPL,MSFT,NVDA,GOOGL,AMZN,META,JPM,XOM,LLY,COST"
+WATCHLIST = [t.strip().upper() for t in (os.getenv("WATCHLIST") or
+    "AAPL,MSFT,NVDA,GOOGL,AMZN,META,JPM,XOM,LLY,COST").split(",") if t.strip()]
 ).split(",") if t.strip()]
 BENCHMARK = "SPY"
 
