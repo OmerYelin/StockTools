@@ -9,7 +9,6 @@ def _f(name, default):
 
 WATCHLIST = [t.strip().upper() for t in (os.getenv("WATCHLIST") or
     "AAPL,MSFT,NVDA,GOOGL,AMZN,META,JPM,XOM,LLY,COST").split(",") if t.strip()]
-).split(",") if t.strip()]
 BENCHMARK = "SPY"
 
 # Money / risk (USD)
@@ -21,8 +20,8 @@ CURRENT_EXPOSURE_USD = _f("CURRENT_EXPOSURE_USD", 0)
 
 # AI
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")  # check Google AI Studio for the current free model
-ANALYST_RUNS = int(os.getenv("ANALYST_RUNS", "3"))
+GEMINI_MODEL = os.getenv("GEMINI_MODEL") or ""  # empty = auto-pick a current Flash model
+ANALYST_RUNS = int(os.getenv("ANALYST_RUNS") or 3)
 SECONDS_BETWEEN_CALLS = _f("SECONDS_BETWEEN_CALLS", 6)        # free-tier rate limit friendly
 
 # Quality gates
@@ -31,4 +30,4 @@ MAX_STALE_DAYS = 5
 MIN_AVG_DOLLAR_VOLUME = 5_000_000
 EARNINGS_BLOCK_DAYS = 5
 
-OUTPUT_DIR = os.getenv("OUTPUT_DIR", "output")
+OUTPUT_DIR = (os.getenv("OUTPUT_DIR") or "output")
