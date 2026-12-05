@@ -46,9 +46,11 @@ def _candidates() -> list[str]:
     return ordered
 
 
-def gemini_json(prompt: str, temperature: float = 0.3, retries: int = 4) -> dict:
+def gemini_json(prompt: str, temperature: float = 0.3, retries: int = 3) -> dict:
     global _MODEL
-    models = [_MODEL] if _MODEL else _candidates()
+    models = [_MODEL] if _MODEL else _candidates()[:4]
+    if not _MODEL:
+        print("Gemini models to try:", models, flush=True)
     if not models:
         raise RuntimeError("No Gemini model available for this API key (check GEMINI_API_KEY)")
     body = {"contents": [{"parts": [{"text": prompt}]}],
@@ -61,9 +63,11 @@ def gemini_json(prompt: str, temperature: float = 0.3, retries: int = 4) -> dict
                                   headers=_headers(), json=body, timeout=120)
                 if r.status_code in (400, 403, 404):      # model not usable: try the next one
                     last = f"{model}: HTTP {r.status_code} {r.text[:200]}"
+                    print("Gemini:", last, flush=True)
                     break
                 if r.status_code in (429, 500, 503):
                     last = f"{model}: HTTP {r.status_code}"
+                    print("Gemini:", last, "- waiting and retrying", flush=True)
                     time.sleep(5 * (2 ** a))
                     continue
                 r.raise_for_status()
@@ -71,11 +75,12 @@ def gemini_json(prompt: str, temperature: float = 0.3, retries: int = 4) -> dict
                 text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M).strip()
                 out = json.loads(text)
                 if _MODEL != model:
-                    print(f"Using Gemini model: {model}")
+                    print(f"Using Gemini model: {model}", flush=True)
                 _MODEL = model
                 return out
             except (ValueError, KeyError, IndexError, requests.RequestException) as e:
                 last = f"{model}: {e}"
+                print("Gemini:", last, flush=True)
                 time.sleep(3)
     raise RuntimeError(f"Gemini failed: {last}")
 
