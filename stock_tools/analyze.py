@@ -22,7 +22,9 @@ PREFERRED = ["gemini-3.7-flash", "gemini-3.6-flash", "gemini-3.5-flash",
              "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
 _BAD = ("live", "tts", "image", "audio", "embedding", "robotics", "transcribe",
         "veo", "imagen", "computer", "deep-research", "native")
-_MODEL = None  # chosen model, cached for the whole run
+_MODEL = None   # last model that worked
+_ORDER = None   # candidate models, best first (cached for the run)
+_DEAD = set()   # models that ran out of quota / are unavailable during this run
 
 
 def _headers():
@@ -39,41 +41,58 @@ def _candidates() -> list[str]:
         names = [m["name"].split("/")[-1] for m in r.json().get("models", [])
                  if "generateContent" in m.get("supportedGenerationMethods", [])]
     except requests.RequestException as e:
-        print("could not list Gemini models:", e)
+        print("could not list Gemini models:", e, flush=True)
         names = []
     ordered += [n for n in PREFERRED if n in names and n not in ordered]
     ordered += [n for n in names if "flash" in n and not any(b in n for b in _BAD) and n not in ordered]
     return ordered
 
 
-def gemini_json(prompt: str, temperature: float = 0.3, retries: int = 3) -> dict:
+def _models_to_try() -> list[str]:
+    global _ORDER
+    if _ORDER is None:
+        _ORDER = _candidates()[:4]
+        print("Gemini models to try:", _ORDER, flush=True)
+    live = [m for m in _ORDER if m not in _DEAD]
+    if _MODEL in live:                      # last model that worked goes first
+        live.remove(_MODEL)
+        live.insert(0, _MODEL)
+    return live
+
+
+def _generate(body: dict, retries: int, as_json: bool):
+    """Call Gemini; on quota/availability trouble fall back to the next model."""
     global _MODEL
-    models = [_MODEL] if _MODEL else _candidates()[:4]
-    if not _MODEL:
-        print("Gemini models to try:", models, flush=True)
+    models = _models_to_try()
     if not models:
-        raise RuntimeError("No Gemini model available for this API key (check GEMINI_API_KEY)")
-    body = {"contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {"temperature": temperature, "responseMimeType": "application/json"}}
+        raise RuntimeError("No usable Gemini model left (quota exhausted or key problem)")
     last = None
     for model in models:
+        failed_hard = False
         for a in range(retries):
             try:
                 r = requests.post(f"{GEMINI_BASE}/models/{model}:generateContent",
                                   headers=_headers(), json=body, timeout=120)
-                if r.status_code in (400, 403, 404):      # model not usable: try the next one
+                if r.status_code in (400, 403, 404):          # model not usable at all
                     last = f"{model}: HTTP {r.status_code} {r.text[:200]}"
                     print("Gemini:", last, flush=True)
+                    failed_hard = True
                     break
-                if r.status_code in (429, 500, 503):
+                if r.status_code in (429, 500, 503):          # quota / overload
                     last = f"{model}: HTTP {r.status_code}"
-                    print("Gemini:", last, "- waiting and retrying", flush=True)
-                    time.sleep(5 * (2 ** a))
+                    print("Gemini:", last, flush=True)
+                    failed_hard = a == retries - 1
+                    if a < retries - 1:
+                        time.sleep(15 * (2 ** a))
                     continue
                 r.raise_for_status()
-                text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
-                text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M).strip()
-                out = json.loads(text)
+                parts = r.json()["candidates"][0]["content"]["parts"]
+                text = "".join(p.get("text", "") for p in parts)
+                if as_json:
+                    text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M).strip()
+                    out = json.loads(text)
+                else:
+                    out = text.strip()
                 if _MODEL != model:
                     print(f"Using Gemini model: {model}", flush=True)
                 _MODEL = model
@@ -82,14 +101,23 @@ def gemini_json(prompt: str, temperature: float = 0.3, retries: int = 3) -> dict
                 last = f"{model}: {e}"
                 print("Gemini:", last, flush=True)
                 time.sleep(3)
+        if failed_hard:
+            _DEAD.add(model)
+            print(f"Gemini: giving up on {model} for this run", flush=True)
     raise RuntimeError(f"Gemini failed: {last}")
+
+
+def gemini_json(prompt: str, temperature: float = 0.3, retries: int = 3) -> dict:
+    body = {"contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"temperature": temperature, "responseMimeType": "application/json"}}
+    return _generate(body, retries, True)
 
 
 def _p(x):
     return "n/a" if x is None else f"{x:+.1%}"
 
 
-def build_evidence(ticker, f, fund, news, base_label, base, world, earnings, triggers) -> dict:
+def build_evidence(ticker, f, fund, news, base_label, base, world, earnings, triggers, extra=None) -> dict:
     ev = {
         "P1": f"{ticker} last close {f['last_price']:.2f} on {f['last_date']}",
         "P2": f"Returns: 1d {_p(f['ret_1d'])}, 5d {_p(f['ret_5d'])}, 21d {_p(f['ret_21d'])}, "
@@ -100,6 +128,8 @@ def build_evidence(ticker, f, fund, news, base_label, base, world, earnings, tri
     }
     if triggers:
         ev["T1"] = "Triggers today: " + "; ".join(triggers)
+    for k, v in (extra or {}).items():
+        ev[k] = v
     for i, (k, v) in enumerate(fund.items(), 1):
         ev[f"F{i}"] = f"{k} = {v}"
     for i, n in enumerate(news, 1):
@@ -108,10 +138,14 @@ def build_evidence(ticker, f, fund, news, base_label, base, world, earnings, tri
         ev[f"W{i}"] = f"World news {n['date']} ({n['source']}): {n['headline']}"
     for h, s in (base or {}).items():
         weak = " (WEAK evidence, n<30)" if s["weak_evidence"] else ""
+        edge = ""
+        if "edge" in s:
+            edge = (f"; unconditional baseline {s['baseline_excess']:+.1%}; EDGE (setup minus baseline) "
+                    f"{s['edge']:+.1%}")
         ev[f"B{h}"] = (f"Historical base rate after {base_label}, {h} trading days later "
                        f"(pooled over my watchlist, survivorship-biased): n={s['n']}, mean excess vs SPY "
                        f"{s['mean_excess']:+.1%}, median {s['median_excess']:+.1%}, "
-                       f"beat SPY {s['beat_spy_rate']:.0%}{weak}")
+                       f"beat SPY {s['beat_spy_rate']:.0%}{edge}{weak}")
     if earnings:
         ev["E1"] = f"Next earnings date: {earnings}"
     return ev
@@ -126,8 +160,15 @@ Use ONLY the evidence below. Do not use outside knowledge for prices or numbers.
 If evidence is insufficient, choose "wait" and say what is missing.
 
 Question: is {ticker} worth buying NOW for a US retail investor with a mixed time horizon?
-Also classify the recent move: "overreaction" (price moved but the evidence about the business did not),
-"real_deterioration", "unclear" or "not_applicable".
+
+How to weigh the evidence:
+- Q* is a HEURISTIC quantitative score (not truth). R* is the market regime: in risk_off be more conservative.
+- S* is performance relative to the stock's sector; V* are world events AI-estimated to affect the sector
+  (uncertain: do not treat them as facts).
+- B* are historical base rates. EDGE = setup minus the unconditional average. An edge near zero or negative,
+  or a weak sample, means the setup gives NO evidence of helping: do not use it to justify buying.
+- Ask what is already priced in. Classify the recent move: "overreaction" (price moved, business evidence did not),
+  "real_deterioration", "unclear" or "not_applicable".
 
 EVIDENCE:
 {evidence}
@@ -136,14 +177,14 @@ Return ONLY JSON in this shape:
 {{"decision":"invest_now|wait|avoid","horizon":"short|medium|long","confidence":"Low|Medium|High",
 "move_type":"overreaction|real_deterioration|unclear|not_applicable",
 "bull":[{{"text":"","evidence":["P1"]}}],"bear":[{{"text":"","evidence":["P1"]}}],
-"catalysts":[""],"entry_condition":"price/condition for a better entry, or empty",
+"catalysts":[""],"priced_in":"what the market already seems to expect","entry_condition":"price/condition for a better entry, or empty",
 "main_risk":"","change_my_mind":""}}
 Rules: every bull/bear point MUST cite evidence keys that exist above. Be conservative: confidence High only
-with strong, consistent evidence. Prefer "wait" over weak conviction."""
+with strong, consistent evidence from several independent sources. Prefer "wait" over weak conviction."""
 
 SKEPTIC_PROMPT = """You are a hostile reviewer. Try to REFUTE the analyst's conclusion for {ticker}.
-Use only the evidence below. Look for missing data, base-rate problems, weak sample sizes,
-bias, contradictions, and risks the analyst ignored.
+Use only the evidence below. Look for missing data, base-rate problems (edge near zero, weak samples),
+survivorship bias, contradictions, reliance on uncertain AI-estimated events, and ignored risks.
 
 EVIDENCE:
 {evidence}
@@ -193,16 +234,17 @@ def consensus(runs: list[dict], skeptic: dict | None) -> dict:
         if split:
             conf = _down(conf)
             notes.append("analyst runs not unanimous: confidence lowered")
-    strength = (skeptic or {}).get("refutation_strength", "moderate")
-    if strength == "strong":
-        conf = _down(conf)
-        notes.append("skeptic found a strong counter-case")
-        if decision == "invest_now":
-            decision = "wait"
-            notes.append("downgraded invest_now -> wait")
-    elif strength == "moderate" and conf == "High":
-        conf = "Medium"
-        notes.append("skeptic raised moderate objections: High -> Medium")
+    if skeptic:                                   # skeptic only reviews buy cases
+        strength = skeptic.get("refutation_strength", "moderate")
+        if strength == "strong":
+            conf = _down(conf)
+            notes.append("skeptic found a strong counter-case")
+            if decision == "invest_now":
+                decision = "wait"
+                notes.append("downgraded invest_now -> wait")
+        elif strength == "moderate" and conf == "High":
+            conf = "Medium"
+            notes.append("skeptic raised moderate objections: High -> Medium")
     horizon = Counter(r.get("horizon") for r in runs).most_common(1)[0][0]
     move = Counter(r.get("move_type") for r in runs).most_common(1)[0][0]
     return {"decision": decision, "confidence": conf, "horizon": horizon, "move_type": move,
@@ -228,26 +270,32 @@ def hard_gates(f: dict, earnings, today: dt.date | None = None):
 
 
 def analyze_ticker(ticker, f, fund, news, base_label, base, world, earnings, triggers,
-                   use_ai: bool = True) -> dict:
+                   use_ai: bool = True, extra: dict | None = None) -> dict:
+    """Cost control: 2 analyst runs (a 3rd only to break a tie) + a skeptic ONLY for buy cases."""
     blocks, downgrade = hard_gates(f, earnings)
     if blocks:
         return {"ticker": ticker, "decision": "no_recommendation", "confidence": "Low",
                 "reason": "; ".join(blocks)}
-    ev = build_evidence(ticker, f, fund, news, base_label, base, world, earnings, triggers)
+    ev = build_evidence(ticker, f, fund, news, base_label, base, world, earnings, triggers, extra)
     if not use_ai or not config.GEMINI_API_KEY:
         return {"ticker": ticker, "decision": "no_ai", "confidence": "Low",
                 "reason": "AI disabled or GEMINI_API_KEY missing", "evidence": ev}
 
-    runs, temps = [], [0.2, 0.5, 0.8, 0.3, 0.6]
-    for i in range(config.ANALYST_RUNS):
-        out = gemini_json(ANALYST_PROMPT.format(ticker=ticker, evidence=_fmt(ev)), temps[i % len(temps)])
-        runs.append(out)
+    runs, calls, temps = [], 0, [0.2, 0.5, 0.8, 0.3, 0.6]
+    for i in range(max(1, config.ANALYST_RUNS)):
+        runs.append(gemini_json(ANALYST_PROMPT.format(ticker=ticker, evidence=_fmt(ev)), temps[i % len(temps)]))
+        calls += 1
+        if i == 1 and runs[0].get("decision") == runs[1].get("decision"):
+            break                                   # two runs agree: no need for a third
         time.sleep(config.SECONDS_BETWEEN_CALLS)
     first = consensus(runs, None)
-    skeptic = gemini_json(SKEPTIC_PROMPT.format(
-        ticker=ticker, evidence=_fmt(ev),
-        analysis=json.dumps(first["rep"], ensure_ascii=False)), 0.3)
-    time.sleep(config.SECONDS_BETWEEN_CALLS)
+    skeptic = None
+    if first["decision"] == "invest_now":
+        skeptic = gemini_json(SKEPTIC_PROMPT.format(
+            ticker=ticker, evidence=_fmt(ev),
+            analysis=json.dumps(first["rep"], ensure_ascii=False)), 0.3)
+        calls += 1
+        time.sleep(config.SECONDS_BETWEEN_CALLS)
     final = consensus(runs, skeptic)
 
     decision, notes = final["decision"], list(final["notes"])
@@ -257,15 +305,65 @@ def analyze_ticker(ticker, f, fund, news, base_label, base, world, earnings, tri
     rep = final["rep"]
     bull, d1 = validate_points(rep.get("bull"), ev)
     bear, d2 = validate_points(rep.get("bear"), ev)
-    flaws, d3 = validate_points(skeptic.get("flaws"), ev)
+    sk = skeptic or {}
+    flaws, d3 = validate_points(sk.get("flaws"), ev)
     return {
         "ticker": ticker, "decision": decision, "confidence": final["confidence"],
         "horizon": final["horizon"], "move_type": final["move_type"],
-        "run_decisions": final["run_decisions"], "notes": notes,
+        "run_decisions": final["run_decisions"], "notes": notes, "ai_calls": calls,
         "bull": bull, "bear": bear, "catalysts": rep.get("catalysts", []),
+        "priced_in": rep.get("priced_in", ""),
         "entry_condition": rep.get("entry_condition", ""), "main_risk": rep.get("main_risk", ""),
         "change_my_mind": rep.get("change_my_mind", ""),
-        "skeptic": {"strength": skeptic.get("refutation_strength"), "flaws": flaws,
-                    "missing_data": skeptic.get("missing_data", [])},
+        "skeptic": ({"strength": sk.get("refutation_strength"), "flaws": flaws,
+                     "missing_data": sk.get("missing_data", [])} if skeptic else None),
         "dropped_unsupported_claims": d1 + d2 + d3, "evidence": ev,
     }
+
+
+def gemini_text(prompt: str, system: str = "", temperature: float = 0.3, retries: int = 2) -> str:
+    """Plain-text Gemini call (used by the dashboard chat)."""
+    body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "generationConfig": {"temperature": temperature}}
+    if system:
+        body["systemInstruction"] = {"parts": [{"text": system}]}
+    return _generate(body, retries, False)
+
+
+EVENTS_PROMPT = """You classify world/market news headlines. Use ONLY the headlines below.
+Return an item only for headlines that could plausibly move US stock sectors; skip the rest.
+Sectors are US sector ETFs: XLK tech, XLF financials, XLE energy, XLV health care,
+XLY consumer discretionary, XLP consumer staples, XLI industrials, XLU utilities,
+XLB materials, XLRE real estate, XLC communication.
+
+HEADLINES:
+{items}
+
+Return ONLY JSON: {{"events":[{{"id":1,"type":"rates|inflation|geopolitics|energy|banking|trade|politics|pandemic|earnings|other",
+"summary_he":"one short Hebrew sentence","sectors_up":["XLE"],"sectors_down":["XLY"],
+"importance":"low|medium|high"}}]}}
+Rules: sector impact is a judgement, not a fact. If unclear, leave the lists empty.
+Do not add facts that are not in the headline."""
+
+
+def classify_world_events(world: list[dict]) -> list[dict]:
+    from .events import SECTOR_ETFS
+    world = (world or [])[:20]
+    if not world or not config.GEMINI_API_KEY:
+        return []
+    items = "\n".join(f"{i}. {n['headline']}" for i, n in enumerate(world, 1))
+    out = gemini_json(EVENTS_PROMPT.format(items=items), 0.2)
+    res = []
+    for e in out.get("events", []):
+        i = e.get("id")
+        if not isinstance(i, int) or not 1 <= i <= len(world):
+            continue
+        n = world[i - 1]
+        res.append({
+            "date": n.get("date", ""), "source": n.get("source", ""), "headline": n.get("headline", ""),
+            "type": e.get("type", "other"), "summary_he": e.get("summary_he", ""),
+            "importance": e.get("importance", "low"),
+            "sectors_up": [x for x in e.get("sectors_up", []) if x in SECTOR_ETFS],
+            "sectors_down": [x for x in e.get("sectors_down", []) if x in SECTOR_ETFS],
+        })
+    return res

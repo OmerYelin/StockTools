@@ -79,3 +79,14 @@ def next_earnings_date(ticker: str):
     except Exception:
         pass
     return None
+
+
+def prefetch(tickers, max_workers: int = 5) -> dict:
+    """Fetch fundamentals, news and next earnings for many tickers in parallel (I/O bound)."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    def one(t):
+        return t, {"fund": get_fundamentals(t), "news": get_news(t), "earnings": next_earnings_date(t)}
+
+    with ThreadPoolExecutor(max_workers=max_workers) as ex:
+        return dict(ex.map(one, list(tickers)))

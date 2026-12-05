@@ -22,7 +22,9 @@ CURRENT_EXPOSURE_USD = _f("CURRENT_EXPOSURE_USD", 0)
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
 GEMINI_MODEL = os.getenv("GEMINI_MODEL") or ""  # empty = auto-pick a current Flash model
 ANALYST_RUNS = int(os.getenv("ANALYST_RUNS") or 3)
-SECONDS_BETWEEN_CALLS = _f("SECONDS_BETWEEN_CALLS", 6)        # free-tier rate limit friendly
+SECONDS_BETWEEN_CALLS = _f("SECONDS_BETWEEN_CALLS", 5)        # free-tier rate limit friendly
+AI_MAX_STOCKS = int(os.getenv("AI_MAX_STOCKS") or 6)           # deep AI analysis budget per run
+CORR_LIMIT = _f("CORR_LIMIT", 0.8)                            # halve size if too correlated with a pick
 
 # Quality gates
 MIN_BARS = 300

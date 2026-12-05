@@ -1,5 +1,5 @@
-"""Base rates: how did similar setups perform historically vs SPY?
-Entry is the NEXT close after the signal (no look-ahead)."""
+"""Base rates: how did similar setups perform historically vs SPY, compared with the
+UNCONDITIONAL average (edge = setup minus baseline). Entry is the NEXT close after the signal."""
 from __future__ import annotations
 
 from typing import Callable
@@ -62,24 +62,31 @@ def collect(prices: pd.DataFrame, bench: pd.Series, condition, horizons=(5, 21, 
     return pd.DataFrame(rows)
 
 
-def summarize(df: pd.DataFrame) -> dict:
+def summarize(df: pd.DataFrame, baseline: dict | None = None) -> dict:
     out = {}
     if df.empty:
         return out
     for h, g in df.groupby("h"):
-        out[int(h)] = {
-            "n": int(len(g)),
-            "mean_excess": float(g["excess"].mean()),
-            "median_excess": float(g["excess"].median()),
-            "beat_spy_rate": float((g["excess"] > 0).mean()),
-            "worst": float(g["ret"].min()),
-            "weak_evidence": bool(len(g) < 30),
-        }
+        h = int(h)
+        d = {"n": int(len(g)), "mean_excess": float(g["excess"].mean()),
+             "median_excess": float(g["excess"].median()),
+             "beat_spy_rate": float((g["excess"] > 0).mean()),
+             "worst": float(g["ret"].min()), "weak_evidence": bool(len(g) < 30)}
+        if baseline and h in baseline:
+            d["baseline_excess"] = baseline[h]["mean_excess"]
+            d["edge"] = d["mean_excess"] - baseline[h]["mean_excess"]
+        out[h] = d
     return out
 
 
-def base_rate_for(prices: pd.DataFrame, bench: pd.Series, features: dict):
+def baseline(prices: pd.DataFrame, bench: pd.Series, horizons=(5, 21, 63)) -> dict:
+    """Average excess return of ANY day (sampled every 21 days): what 'doing nothing special' earns."""
+    df = collect(prices, bench, lambda c: pd.Series(True, index=c.index), horizons, cooldown=21)
+    return summarize(df)
+
+
+def base_rate_for(prices: pd.DataFrame, bench: pd.Series, features: dict, baseline_map: dict | None = None):
     label, cond = similar_condition(features)
     if cond is None:
         return None, {}
-    return label, summarize(collect(prices, bench, cond))
+    return label, summarize(collect(prices, bench, cond), baseline_map)

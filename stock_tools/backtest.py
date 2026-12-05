@@ -44,6 +44,23 @@ def run_backtest(prices: pd.DataFrame, bench: pd.Series, drop=0.15, window=21,
     return df, stats(df)
 
 
+def _brief(d: pd.DataFrame) -> dict:
+    return {"n": int(len(d)), "win_rate": float((d.ret > 0).mean()), "avg_return": float(d.ret.mean()),
+            "avg_excess_vs_spy": float(d.excess.mean()), "beat_spy_rate": float((d.excess > 0).mean())}
+
+
+def _split(df: pd.DataFrame) -> dict:
+    """Out-of-sample check: first 60% of entry dates vs the last 40%. A rule that only works
+    in the first part is probably overfit."""
+    if len(df) < 20:
+        return {}
+    cut = df.entry.quantile(0.6)
+    a, b = df[df.entry <= cut], df[df.entry > cut]
+    if len(a) < 5 or len(b) < 5:
+        return {}
+    return {"in_sample": _brief(a), "out_of_sample": _brief(b), "split_date": str(cut.date())}
+
+
 def stats(df: pd.DataFrame) -> dict:
     if df.empty:
         return {"n": 0}
@@ -65,6 +82,7 @@ def stats(df: pd.DataFrame) -> dict:
         "stopped_out_rate": float(df.stopped.mean()),
         "approx_max_drawdown": float(mdd),
         "by_year": by_year, "weak_evidence": bool(len(df) < 30),
+        **_split(df),
     }
 
 

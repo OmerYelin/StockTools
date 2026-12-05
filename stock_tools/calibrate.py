@@ -1,4 +1,4 @@
-"""Fill in outcomes for past recommendations and show whether confidence levels mean anything.
+"""Fill in outcomes for past rows and test whether the AI's confidence AND the quant score mean anything.
 Usage: python -m stock_tools.calibrate"""
 from __future__ import annotations
 
@@ -18,6 +18,8 @@ def main():
         print("no log yet")
         return
     log = pd.read_csv(path, parse_dates=["date"])
+    if "quant" not in log.columns:
+        log["quant"] = float("nan")
     tickers = sorted(set(log.ticker) | {config.BENCHMARK})
     close, _ = data.get_prices(tickers, years=3)
     bench = close[config.BENCHMARK]
@@ -36,17 +38,28 @@ def main():
                 ret = c.iloc[idx + h] / c.iloc[idx] - 1
                 b = bench.loc[d1] / bench.loc[d0] - 1
                 rows.append({"ticker": r.ticker, "decision": r.decision, "confidence": r.confidence,
-                             "h": h, "ret": ret, "excess": ret - b})
+                             "quant": r.quant, "h": h, "ret": ret, "excess": ret - b})
     df = pd.DataFrame(rows)
     if df.empty:
         print("not enough elapsed time yet")
         return
-    summary = (df.groupby(["decision", "confidence", "h"])
-               .agg(n=("excess", "size"), mean_excess=("excess", "mean"),
-                    beat_spy=("excess", lambda s: (s > 0).mean())).round(4).reset_index())
-    print(summary.to_string(index=False))
-    summary.to_json(os.path.join(config.OUTPUT_DIR, "calibration.json"), orient="records", indent=2)
-    print("\nRead: does 'invest_now' + High beat SPY more often than Low? If not, confidence is noise.")
+    ai = df[df.decision.isin(["invest_now", "wait", "avoid"])]
+    if not ai.empty:
+        s1 = (ai.groupby(["decision", "confidence", "h"])
+              .agg(n=("excess", "size"), mean_excess=("excess", "mean"),
+                   beat_spy=("excess", lambda s: (s > 0).mean())).round(4).reset_index())
+        s1.to_json(os.path.join(config.OUTPUT_DIR, "calibration.json"), orient="records", indent=2)
+        print("AI decisions:\n", s1.to_string(index=False))
+    q = df.dropna(subset=["quant"]).copy()
+    if not q.empty:
+        q["bucket"] = pd.cut(q.quant, [0, 40, 60, 100], labels=["weak (<=40)", "neutral", "strong (>=60)"])
+        s2 = (q.groupby(["bucket", "h"], observed=True)
+              .agg(n=("excess", "size"), mean_excess=("excess", "mean"),
+                   beat_spy=("excess", lambda s: (s > 0).mean())).round(4).reset_index())
+        s2["bucket"] = s2["bucket"].astype(str)
+        s2.to_json(os.path.join(config.OUTPUT_DIR, "calibration_quant.json"), orient="records", indent=2)
+        print("\nQuant score buckets:\n", s2.to_string(index=False))
+    print("\nRead: do higher-confidence / higher-score groups beat SPY more often? If not, they are noise.")
 
 
 if __name__ == "__main__":

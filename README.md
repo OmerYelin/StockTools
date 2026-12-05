@@ -1,42 +1,39 @@
 # Stock Research Tools (אישי)
 
-מערכת מחקר מניות אישית: נתונים, איתותי חריגות, base rates, ניתוח Gemini בכמה ריצות + סקפטיקן, גודל פוזיציה, יומן כיול ודשבורד פרטי.
+מערכת מחקר מניות אישית: נתונים, מצב שוק, ציון כמותי, איתותי חריגות, base rates מול בסיס (edge),
+ניתוח Gemini חסכוני עם סקפטיקן, גודל פוזיציה מותאם סיכון ומתאם, אירועי עולם וסקטורים, יומן כיול ודשבורד פרטי.
 כלי מחקר בלבד, לא ייעוץ השקעות.
 
-## הקמה (כ-20 דקות, הכל חינם)
-1. צור ב-GitHub repo **פרטי (Private)** והעלה אליו את כל הקבצים האלה. חשוב: פרטי, כי הפלט כולל המלצות והסכום שלך.
-2. מפתחות חינמיים:
-   - Gemini: aistudio.google.com ואז Get API key
-   - Finnhub: finnhub.io ואז Sign up ואז API key
-3. ב-GitHub: Settings > Secrets and variables > Actions
-   - Secrets: `GEMINI_API_KEY`, `FINNHUB_API_KEY`, `CAPITAL` (הסכום שאתה מוכן שהמערכת תשקול, למשל 10000)
-   - Variables: `WATCHLIST` (למשל `AAPL,MSFT,NVDA,GOOGL,AMZN,META,JPM,XOM,LLY,COST`)
-4. Actions > daily-analysis > Run workflow. אחרי דקה-שתיים יופיע `output/latest.json`.
-   מאותו רגע הוא רץ לבד כל יום חול אחרי סגירת וול סטריט.
-5. דשבורד פרטי: share.streamlit.io > New app > בחר את ה-repo (app.py) > Deploy.
-   אחר כך App settings > Sharing > "Only specific people can view this app" והוסף רק את המייל שלך.
-   ה-app לא מחזיק שום מפתח, הוא רק קורא קבצים.
+## הקמה (הכל חינם)
+1. repo **פרטי** ב-GitHub עם כל הקבצים (כולל `.github/workflows/daily.yml`).
+2. מפתחות: Gemini (aistudio.google.com) ו-Finnhub (finnhub.io).
+3. Settings > Secrets and variables > Actions:
+   - Secrets: `GEMINI_API_KEY`, `FINNHUB_API_KEY`, `CAPITAL`
+   - Variables (אופציונלי): `WATCHLIST`, `GEMINI_MODEL`, `ANALYST_RUNS`, `AI_MAX_STOCKS`
+   - Settings > Actions > General > Workflow permissions: Read and write
+4. Actions > daily-analysis > Run workflow (בפעם הראשונה ידנית, אחר כך רץ לבד בימי חול).
+5. דשבורד: share.streamlit.io > New app > `app.py`. Sharing > רק המייל שלך.
+   לצ'אט: Manage app > Settings > Secrets > `GEMINI_API_KEY = "..."`.
 
-## הרצה מקומית (אופציונלי)
-```
-pip install -r requirements.txt
-python tests/smoke_test.py                  # בדיקה שהכל תקין (offline)
-python -m stock_tools.backtest --drop 0.15 --window 21 --hold 63 --stop 0.15
-GEMINI_API_KEY=... python -m stock_tools.run_daily --only-triggered
-python -m stock_tools.calibrate
-```
+## מה השתנה בגרסה זו
+- **ציון כמותי (0-100)** לכל מניה בלי עלות AI: מומנטום, מגמה, כוח יחסי, תיקון מחיר, איכות, סיכון (heuristic, לא מותאם).
+- **מצב שוק** (risk_on / neutral / risk_off) מקטין גודל פוזיציה כשהשוק בסיכון.
+- **Edge:** base rate של המצב פחות הממוצע הלא-מותנה. edge קרוב לאפס = אין ראיה שהמצב עוזר.
+- **קשר לאירועי עולם:** אירועים מסווגים מקושרים לסקטור של המניה ונכנסים כראיה ל-AI.
+- **חיסכון בקריאות Gemini:** 2 ריצות אנליסט (שלישית רק לשבירת שוויון), סקפטיקן רק למקרי קנייה, תקציב `AI_MAX_STOCKS`.
+- **עמידות:** מעבר אוטומטי למודל אחר בחריגת מכסה, ריצה שלא קורסת, וכיבוי AI אחרי שני כשלים רצופים.
+- **מתאם:** מניה שמתואמת מעל 0.8 עם הצעה קודמת מקבלת חצי סכום.
+- **Backtest:** פיצול מדגם פנימי / מחוץ למדגם לזיהוי overfitting.
+- **כיול:** בודק גם את רמת הביטחון של ה-AI וגם את הציון הכמותי.
 
-## איך זה עובד
-- `data.py` נתונים אמיתיים בלבד. כל מספר מגיע מ-API, לא מה-AI.
-- `features.py` תנודתיות, ירידה משיא, RSI, z-score ו"למה עכשיו".
-- `base_rates.py` איך מצבים דומים הסתיימו בעבר מול SPY (כניסה ביום אחרי האיתות, בלי הצצה לעתיד).
-- `analyze.py` 3 ריצות אנליסט + סקפטיקן. טענות בלי מקור נמחקות. שערי איכות בקוד: נתונים ישנים, נזילות, דוחות קרובים.
-- `sizing.py` סכום לפי סיכון לעסקה, תקרה לפוזיציה ותקרת חשיפה, ומוקטן בביטחון נמוך.
-- `calibrate.py` בודק אחרי 5/21/63 ימים אם "High" באמת עדיף על "Low".
+## בדיקות (offline)
+```
+python tests/smoke_test.py
+python tests/e2e_test.py      # דורש: pip install -r requirements.txt
+```
 
 ## כללי אצבע
-- 3 החודשים הראשונים: ללא כסף אמיתי. השווה ל-SPY ביומן.
-- backtest על מניות גדולות של היום מוטה כלפי מעלה (survivorship bias). התייחס לתוצאות כאופטימיות.
-- מגבלות חינם: Gemini ו-Finnhub מגבילים קריאות. `--only-triggered` מנתח רק מניות עם תנועה חריגה.
-- שם המודל (`GEMINI_MODEL`) משתנה עם הזמן. אם יש שגיאה, בדוק ב-AI Studio את המודל החינמי העדכני.
-- הוראות בטיחות: לעולם אל תכניס מפתחות לקוד או לדשבורד.
+- 3 החודשים הראשונים: ללא כסף אמיתי. השווה ל-SPY ביומן ובלשונית הכיול.
+- backtest על מניות גדולות של היום מוטה כלפי מעלה (survivorship bias).
+- רשימת האירועים ההיסטוריים ב-`stock_tools/events.py` נכתבה ידנית: בדוק תאריכים.
+- לעולם אל תכניס מפתחות לקוד או לדשבורד.
