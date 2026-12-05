@@ -40,7 +40,9 @@ def main():
 
     os.makedirs(config.OUTPUT_DIR, exist_ok=True)
     wanted = [t.strip().upper() for t in a.tickers.split(",") if t.strip()]
+    print("Downloading prices for", wanted, flush=True)
     close, vol = data.get_prices(wanted + [config.BENCHMARK], years=8)
+    print("Prices ready:", close.shape, flush=True)
     tickers = [t for t in wanted if t in close.columns]
     bench = close[config.BENCHMARK]
     world = data.get_world_news()
@@ -54,6 +56,7 @@ def main():
             continue
         label, base = ((None, {}) if f.get("n_bars", 0) < 300
                        else base_rates.base_rate_for(close[tickers], bench, f))
+        print("Analyzing", t, flush=True)
         res = analyze.analyze_ticker(t, f, data.get_fundamentals(t), data.get_news(t), label, base,
                                      world, data.next_earnings_date(t), trig, use_ai=not a.no_ai)
         sz = sizing.size_position(f.get("last_price", 0), f.get("vol_ann"),
@@ -66,7 +69,7 @@ def main():
                          "decision": res["decision"], "horizon": res.get("horizon", ""),
                          "confidence": res.get("confidence", ""), "split": res.get("run_decisions", ""),
                          "trigger": "; ".join(trig), "amount_usd": sz["amount_usd"]})
-        print(f"{t}: {res['decision']} ({res.get('confidence')}) trig={trig}")
+        print(f"{t}: {res['decision']} ({res.get('confidence')}) trig={trig} {res.get('reason', '')}", flush=True)
 
     order = {"invest_now": 0, "wait": 1, "avoid": 2}
     results.sort(key=lambda r: (order.get(r["decision"], 3), r.get("confidence") != "High"))
