@@ -1,13 +1,14 @@
 name: daily-analysis
 on:
   schedule:
-    - cron: "15 22 * * 1-5"
+    - cron: "15 22 * * 1-5"   # after US market close (UTC), weekdays
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
   run:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -21,9 +22,16 @@ jobs:
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
           CAPITAL: ${{ secrets.CAPITAL }}
           WATCHLIST: ${{ vars.WATCHLIST }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}        # optional; empty = auto-pick
+          ANALYST_RUNS: ${{ vars.ANALYST_RUNS }}        # optional; default 3 (usually 2 calls)
+          AI_MAX_STOCKS: ${{ vars.AI_MAX_STOCKS }}      # optional; default 6 deep analyses per run
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+          WEBHOOK_TOKEN: ${{ secrets.WEBHOOK_TOKEN }}
       - name: Calibration
         run: python -m stock_tools.calibrate
         continue-on-error: true
+        env:
+          WATCHLIST: ${{ vars.WATCHLIST }}
       - name: Commit results
         run: |
           git config user.name "bot"
