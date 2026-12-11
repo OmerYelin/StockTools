@@ -1,0 +1,823 @@
+{
+  "date": "2026-12-11",
+  "disclaimer": "Research tool, not financial advice.",
+  "regime": {
+    "label": "risk_off",
+    "size_mult": 0.5,
+    "spy_above_ma200": false,
+    "spy_ret_63d": -0.0772521479077638,
+    "spy_vol_20d": 0.27635857747174425,
+    "spy_dd": -0.09702348156163942
+  },
+  "ai_budget": {
+    "used": 3,
+    "of": 10
+  },
+  "results": [
+    {
+      "ticker": "MSFT",
+      "decision": "wait",
+      "confidence": "Medium",
+      "horizon": "medium",
+      "move_type": "unclear",
+      "run_decisions": [
+        "wait",
+        "wait"
+      ],
+      "notes": [],
+      "ai_calls": 2,
+      "bull": [
+        {
+          "text": "Strong fundamental growth and high profitability, with earnings growth of 32.3%, revenue growth of 18.8%, profit margins of 41.2%, and return on equity of 34.2%.",
+          "evidence": [
+            "F4",
+            "F5",
+            "F6",
+            "F8"
+          ]
+        },
+        {
+          "text": "Reasonable forward valuation at forward P/E of 18.23 relative to trailing P/E of 23.05, with analyst price targets significantly above current close.",
+          "evidence": [
+            "F1",
+            "F2",
+            "F11",
+            "F12"
+          ]
+        }
+      ],
+      "bear": [
+        {
+          "text": "Significant technical deterioration with price down 17.0% over 21 days, -20.4% below 52-week high, and below its 200-day moving average.",
+          "evidence": [
+            "P2",
+            "P4",
+            "T1"
+          ]
+        },
+        {
+          "text": "Broader market regime is risk-off with SPY below its MA200, and historical base rates for a 5-day drop setup show near-zero edge (+0.1% to +0.5%) over SPY.",
+          "evidence": [
+            "R1",
+            "B5",
+            "B21",
+            "B63"
+          ]
+        },
+        {
+          "text": "Short-term relative weakness against the Technology sector ETF (XLK -8.3% over 21 days).",
+          "evidence": [
+            "S1"
+          ]
+        }
+      ],
+      "catalysts": [
+        "Next earnings report scheduled for 2027-01-27"
+      ],
+      "priced_in": "Market is pricing in short-term momentum weakness and broader tech sector drawdown during a risk-off regime, despite strong underlying profitability.",
+      "entry_condition": "Wait for broad market regime (SPY) to exit risk-off status, MSFT to reclaim its 200-day moving average, or post-earnings clarification on 2027-01-27.",
+      "main_risk": "Continued market-wide risk-off deleveraging driving further drawdowns in mega-cap tech stocks regardless of solid fundamental valuation.",
+      "change_my_mind": "A reversal in the market regime back to risk-on (SPY back above MA200) paired with MSFT reclaiming its MA200 and demonstrating positive relative strength versus XLK.",
+      "skeptic": null,
+      "dropped_unsupported_claims": 0,
+      "evidence": {
+        "P1": "MSFT last close 441.60 on 2026-12-10",
+        "P2": "Returns: 1d -3.6%, 5d -5.5%, 21d -17.0%, 63d -10.7%, 252d -9.5%",
+        "P3": "Annualized volatility 31%; today's move z-score -1.8",
+        "P4": "-20.4% from 52w high; +25.6% above 52w low; RSI14 32; above MA200: False",
+        "T1": "Triggers today: -20% below 52-week high",
+        "Q1": "Heuristic quant score 62.4/100 (neutral); components {'momentum': 0.25, 'trend': 0.35, 'rel_strength': -0.29, 'reversion': -0.2, 'quality': 1.0, 'risk': 0.0}; fundamentals coverage 5/5",
+        "R1": "Market regime risk_off: SPY above MA200 False, 63d -7.7%, 20d vol 28%, drawdown -9.7%",
+        "S1": "Versus its sector ETF XLK: 21d -8.3%, 63d +7.0%",
+        "F1": "trailingPE = 23.048018",
+        "F2": "forwardPE = 18.226988",
+        "F3": "priceToBook = 6.970687",
+        "F4": "profitMargins = 0.41169998",
+        "F5": "revenueGrowth = 0.188",
+        "F6": "earningsGrowth = 0.323",
+        "F7": "debtToEquity = 28.465",
+        "F8": "returnOnEquity = 0.34221",
+        "F9": "marketCap = 3279407546368",
+        "F10": "sector = Technology",
+        "F11": "targetMeanPrice = 636.5469",
+        "F12": "recommendationMean = 1.34483",
+        "B5": "Historical base rate after 5-day drop of at least 4%, 5 trading days later (pooled over my watchlist, survivorship-biased): n=799, mean excess vs SPY +0.3%, median +0.1%, beat SPY 51%; unconditional baseline +0.2%; EDGE (setup minus baseline) +0.1%",
+        "B21": "Historical base rate after 5-day drop of at least 4%, 21 trading days later (pooled over my watchlist, survivorship-biased): n=790, mean excess vs SPY +1.2%, median +0.8%, beat SPY 56%; unconditional baseline +1.0%; EDGE (setup minus baseline) +0.1%",
+        "B63": "Historical base rate after 5-day drop of at least 4%, 63 trading days later (pooled over my watchlist, survivorship-biased): n=776, mean excess vs SPY +3.7%, median +1.9%, beat SPY 56%; unconditional baseline +3.3%; EDGE (setup minus baseline) +0.5%",
+        "E1": "Next earnings date: 2027-01-27"
+      },
+      "base_rate": {
+        "label": "5-day drop of at least 4%",
+        "stats": {
+          "5": {
+            "n": 799,
+            "mean_excess": 0.0027751660247426484,
+            "median_excess": 0.0013129118013651686,
+            "beat_spy_rate": 0.5118898623279099,
+            "worst": -0.2005153429075317,
+            "weak_evidence": false,
+            "baseline_excess": 0.0017309382216679665,
+            "edge": 0.0010442278030746818
+          },
+          "21": {
+            "n": 790,
+            "mean_excess": 0.01188835230392153,
+            "median_excess": 0.008365076443493213,
+            "beat_spy_rate": 0.5632911392405063,
+            "worst": -0.333443122982666,
+            "weak_evidence": false,
+            "baseline_excess": 0.01044742808496459,
+            "edge": 0.001440924218956939
+          },
+          "63": {
+            "n": 776,
+            "mean_excess": 0.037282122378034625,
+            "median_excess": 0.019464458988734057,
+            "beat_spy_rate": 0.5631443298969072,
+            "worst": -0.5212376533434053,
+            "weak_evidence": false,
+            "baseline_excess": 0.03266068655589595,
+            "edge": 0.004621435822138677
+          }
+        }
+      },
+      "features": {
+        "n_bars": 2513,
+        "last_date": "2026-12-10",
+        "last_price": 441.6000061035156,
+        "ret_1d": -0.03557624762232292,
+        "ret_5d": -0.05461236121691382,
+        "ret_21d": -0.17013073767346976,
+        "ret_63d": -0.10729158614542555,
+        "ret_252d": -0.09503662386632927,
+        "vol_ann": 0.31299193857486673,
+        "z_1d": -1.8043768964421063,
+        "dd_from_52w_high": -0.20393473412501495,
+        "above_52w_low": 0.25637279076471065,
+        "rsi14": 32.28804654032653,
+        "above_ma200": false,
+        "ma50_above_ma200": true,
+        "avg_dollar_volume": 13174461332.590942
+      },
+      "triggers": [
+        "-20% below 52-week high"
+      ],
+      "quant": {
+        "score": 62.4,
+        "label": "neutral",
+        "components": {
+          "momentum": 0.25,
+          "trend": 0.35,
+          "rel_strength": -0.29,
+          "reversion": -0.2,
+          "quality": 1.0,
+          "risk": 0.0
+        },
+        "fundamentals_coverage": 5
+      },
+      "sizing": {
+        "amount_usd": 0.0,
+        "shares": 0.0,
+        "stop_pct": null,
+        "math": "No entry recommended now."
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "decision": "wait",
+      "confidence": "Medium",
+      "horizon": "medium",
+      "move_type": "real_deterioration",
+      "run_decisions": [
+        "wait",
+        "wait"
+      ],
+      "notes": [],
+      "ai_calls": 2,
+      "bull": [
+        {
+          "text": "High business quality metrics including a 50.0% profit margin, 44.3% ROE, and a modest trailing P/E ratio of 14.36.",
+          "evidence": [
+            "F1",
+            "F4",
+            "F8",
+            "Q1"
+          ]
+        },
+        {
+          "text": "Robust top-line revenue growth of 24.7% with upside relative to analyst consensus mean target price of 392.16.",
+          "evidence": [
+            "F5",
+            "F11"
+          ]
+        }
+      ],
+      "bear": [
+        {
+          "text": "Earnings growth turned negative at -26.2% despite solid revenue growth, indicating potential margin or cost pressure.",
+          "evidence": [
+            "F6"
+          ]
+        },
+        {
+          "text": "Severe technical weakness with stock trading below its MA200, down -32.3% from 52-week high, and exhibiting a weak quant score of 39.4/100.",
+          "evidence": [
+            "P4",
+            "T1",
+            "Q1"
+          ]
+        },
+        {
+          "text": "Broad market is in a risk-off regime (SPY below MA200), and GOOGL is severely underperforming its sector ETF XLC (-17.2% over 63 days).",
+          "evidence": [
+            "R1",
+            "S1"
+          ]
+        },
+        {
+          "text": "Historical base rates following a 5-day drop of >=5% provide virtually no edge over baseline market returns across 5, 21, and 63 day horizons.",
+          "evidence": [
+            "B5",
+            "B21",
+            "B63"
+          ]
+        }
+      ],
+      "catalysts": [
+        "Next earnings date scheduled for 2027-02-03"
+      ],
+      "priced_in": "The recent -32.3% drawdown from 52-week high reflects earnings contraction (-26.2%) and general sector underperformance in a risk-off market environment.",
+      "entry_condition": "Reclaim of the 200-day moving average, a shift in market regime out of risk-off, or evidence of earnings growth re-accelerating ahead of the 2027-02-03 earnings.",
+      "main_risk": "Further earnings deterioration combined with continued overall market drawdown during the current risk-off regime.",
+      "change_my_mind": "Earnings growth reversing positive above revenue growth, accompanied by a shift in overall market regime to risk-on and GOOGL technical momentum reclaiming MA200.",
+      "skeptic": null,
+      "dropped_unsupported_claims": 0,
+      "evidence": {
+        "P1": "GOOGL last close 271.98 on 2026-12-10",
+        "P2": "Returns: 1d -3.7%, 5d -6.7%, 21d -5.3%, 63d -19.6%, 252d -14.0%",
+        "P3": "Annualized volatility 41%; today's move z-score -1.4",
+        "P4": "-32.3% from 52w high; +2.6% above 52w low; RSI14 39; above MA200: False",
+        "T1": "Triggers today: -32% below 52-week high",
+        "Q1": "Heuristic quant score 39.4/100 (weak); components {'momentum': -0.26, 'trend': -0.91, 'rel_strength': -0.83, 'reversion': -0.2, 'quality': 1.0, 'risk': -0.25}; fundamentals coverage 5/5",
+        "R1": "Market regime risk_off: SPY above MA200 False, 63d -7.7%, 20d vol 28%, drawdown -9.7%",
+        "S1": "Versus its sector ETF XLC: 21d -6.9%, 63d -17.2%",
+        "F1": "trailingPE = 14.360085",
+        "F2": "forwardPE = 17.652798",
+        "F3": "priceToBook = 5.069903",
+        "F4": "profitMargins = 0.50031",
+        "F5": "revenueGrowth = 0.247",
+        "F6": "earningsGrowth = -0.262",
+        "F7": "debtToEquity = 22.187",
+        "F8": "returnOnEquity = 0.44286",
+        "F9": "marketCap = 3343722217472",
+        "F10": "sector = Communication Services",
+        "F11": "targetMeanPrice = 392.16037",
+        "F12": "recommendationMean = 1.41667",
+        "B5": "Historical base rate after 5-day drop of at least 5%, 5 trading days later (pooled over my watchlist, survivorship-biased): n=677, mean excess vs SPY +0.3%, median +0.1%, beat SPY 51%; unconditional baseline +0.2%; EDGE (setup minus baseline) +0.1%",
+        "B21": "Historical base rate after 5-day drop of at least 5%, 21 trading days later (pooled over my watchlist, survivorship-biased): n=668, mean excess vs SPY +1.2%, median +0.8%, beat SPY 55%; unconditional baseline +1.0%; EDGE (setup minus baseline) +0.2%",
+        "B63": "Historical base rate after 5-day drop of at least 5%, 63 trading days later (pooled over my watchlist, survivorship-biased): n=657, mean excess vs SPY +4.1%, median +2.1%, beat SPY 57%; unconditional baseline +3.3%; EDGE (setup minus baseline) +0.8%",
+        "E1": "Next earnings date: 2027-02-03"
+      },
+      "base_rate": {
+        "label": "5-day drop of at least 5%",
+        "stats": {
+          "5": {
+            "n": 677,
+            "mean_excess": 0.0025005022203401497,
+            "median_excess": 0.0009949034864400463,
+            "beat_spy_rate": 0.5140324963072378,
+            "worst": -0.2005153429075317,
+            "weak_evidence": false,
+            "baseline_excess": 0.0017309382216679665,
+            "edge": 0.0007695639986721832
+          },
+          "21": {
+            "n": 668,
+            "mean_excess": 0.012101880179980937,
+            "median_excess": 0.007676143022866233,
+            "beat_spy_rate": 0.5538922155688623,
+            "worst": -0.333443122982666,
+            "weak_evidence": false,
+            "baseline_excess": 0.01044742808496459,
+            "edge": 0.0016544520950163462
+          },
+          "63": {
+            "n": 657,
+            "mean_excess": 0.04067625075145966,
+            "median_excess": 0.020881393265501647,
+            "beat_spy_rate": 0.5722983257229832,
+            "worst": -0.5212376533434053,
+            "weak_evidence": false,
+            "baseline_excess": 0.03266068655589595,
+            "edge": 0.008015564195563714
+          }
+        }
+      },
+      "features": {
+        "n_bars": 2513,
+        "last_date": "2026-12-10",
+        "last_price": 271.9800109863281,
+        "ret_1d": -0.03737522913295577,
+        "ret_5d": -0.06691627098229957,
+        "ret_21d": -0.05285745667009123,
+        "ret_63d": -0.19589417271819942,
+        "ret_252d": -0.13990381311865996,
+        "vol_ann": 0.41365903916278574,
+        "z_1d": -1.434305340166056,
+        "dd_from_52w_high": -0.3231149389931304,
+        "above_52w_low": 0.026008591438355655,
+        "rsi14": 38.67405039965739,
+        "above_ma200": false,
+        "ma50_above_ma200": false,
+        "avg_dollar_volume": 10492140983.60199
+      },
+      "triggers": [
+        "-32% below 52-week high"
+      ],
+      "quant": {
+        "score": 39.4,
+        "label": "weak",
+        "components": {
+          "momentum": -0.26,
+          "trend": -0.91,
+          "rel_strength": -0.83,
+          "reversion": -0.2,
+          "quality": 1.0,
+          "risk": -0.25
+        },
+        "fundamentals_coverage": 5
+      },
+      "sizing": {
+        "amount_usd": 0.0,
+        "shares": 0.0,
+        "stop_pct": null,
+        "math": "No entry recommended now."
+      }
+    },
+    {
+      "ticker": "NVDA",
+      "decision": "wait",
+      "confidence": "Medium",
+      "horizon": "medium",
+      "move_type": "overreaction",
+      "run_decisions": [
+        "wait",
+        "wait"
+      ],
+      "notes": [],
+      "ai_calls": 2,
+      "bull": [
+        {
+          "text": "Strong fundamental growth and profitability, featuring 103.2% revenue growth, 107.7% earnings growth, and 62.5% profit margins.",
+          "evidence": [
+            "F4",
+            "F5",
+            "F6"
+          ]
+        },
+        {
+          "text": "Low valuation multiples relative to growth, with a trailing P/E of 13.5 and forward P/E of 7.5 against an analyst mean target price of 232.60.",
+          "evidence": [
+            "F1",
+            "F2",
+            "F11"
+          ]
+        }
+      ],
+      "bear": [
+        {
+          "text": "Severe negative trend and momentum, down 47.4% from 52-week high, trading below MA200, with a weak heuristic quant score of 36.2/100.",
+          "evidence": [
+            "P4",
+            "Q1"
+          ]
+        },
+        {
+          "text": "Unfavorable market regime (risk-off with SPY below MA200) coupled with heavy sector underperformance vs XLK (-16.8% over 21 days).",
+          "evidence": [
+            "R1",
+            "S1"
+          ]
+        }
+      ],
+      "catalysts": [
+        "Next earnings release scheduled for 2027-02-24."
+      ],
+      "priced_in": "Severe negative momentum, market-wide risk-off sentiment, and sector underperformance.",
+      "entry_condition": "Wait for broad market regime to exit risk-off status and NVDA price to reclaim its 200-day moving average.",
+      "main_risk": "Continued market-wide risk-off drawdown pushing high-volatility names lower regardless of low P/E ratios.",
+      "change_my_mind": "Quant score trend/momentum components turning positive alongside SPY reclaiming its MA200.",
+      "skeptic": null,
+      "dropped_unsupported_claims": 0,
+      "evidence": {
+        "P1": "NVDA last close 125.57 on 2026-12-10",
+        "P2": "Returns: 1d -5.5%, 5d -16.6%, 21d -25.5%, 63d -42.4%, 252d -31.8%",
+        "P3": "Annualized volatility 84%; today's move z-score -1.0",
+        "P4": "-47.4% from 52w high; +0.2% above 52w low; RSI14 31; above MA200: False",
+        "T1": "Triggers today: -47% below 52-week high",
+        "Q1": "Heuristic quant score 36.2/100 (weak); components {'momentum': -0.24, 'trend': -0.99, 'rel_strength': -1.0, 'reversion': -0.2, 'quality': 1.0, 'risk': -0.5}; fundamentals coverage 5/5",
+        "R1": "Market regime risk_off: SPY above MA200 False, 63d -7.7%, 20d vol 28%, drawdown -9.7%",
+        "S1": "Versus its sector ETF XLK: 21d -16.8%, 63d -24.6%",
+        "F1": "trailingPE = 13.487647",
+        "F2": "forwardPE = 7.5403514",
+        "F3": "priceToBook = 11.330987",
+        "F4": "profitMargins = 0.62535",
+        "F5": "revenueGrowth = 1.032",
+        "F6": "earningsGrowth = 1.077",
+        "F7": "debtToEquity = 14.517",
+        "F8": "returnOnEquity = 1.17364",
+        "F9": "marketCap = 3032138645504",
+        "F10": "sector = Technology",
+        "F11": "targetMeanPrice = 232.59729",
+        "F12": "recommendationMean = 1.66154",
+        "B5": "Historical base rate after 5-day drop of at least 12%, 5 trading days later (pooled over my watchlist, survivorship-biased): n=100, mean excess vs SPY +0.8%, median +0.7%, beat SPY 59%; unconditional baseline +0.2%; EDGE (setup minus baseline) +0.6%",
+        "B21": "Historical base rate after 5-day drop of at least 12%, 21 trading days later (pooled over my watchlist, survivorship-biased): n=98, mean excess vs SPY +2.1%, median +2.9%, beat SPY 60%; unconditional baseline +1.0%; EDGE (setup minus baseline) +1.0%",
+        "B63": "Historical base rate after 5-day drop of at least 12%, 63 trading days later (pooled over my watchlist, survivorship-biased): n=95, mean excess vs SPY +6.4%, median +4.8%, beat SPY 60%; unconditional baseline +3.3%; EDGE (setup minus baseline) +3.1%",
+        "E1": "Next earnings date: 2027-02-24"
+      },
+      "base_rate": {
+        "label": "5-day drop of at least 12%",
+        "stats": {
+          "5": {
+            "n": 100,
+            "mean_excess": 0.008143364903172688,
+            "median_excess": 0.007258769556559186,
+            "beat_spy_rate": 0.59,
+            "worst": -0.19641995875669227,
+            "weak_evidence": false,
+            "baseline_excess": 0.0017309382216679665,
+            "edge": 0.006412426681504721
+          },
+          "21": {
+            "n": 98,
+            "mean_excess": 0.020522434983452752,
+            "median_excess": 0.02856622955743293,
+            "beat_spy_rate": 0.6020408163265306,
+            "worst": -0.30311000030215884,
+            "weak_evidence": false,
+            "baseline_excess": 0.01044742808496459,
+            "edge": 0.010075006898488162
+          },
+          "63": {
+            "n": 95,
+            "mean_excess": 0.06379109590741233,
+            "median_excess": 0.048162367565633746,
+            "beat_spy_rate": 0.6,
+            "worst": -0.38441241608499577,
+            "weak_evidence": false,
+            "baseline_excess": 0.03266068655589595,
+            "edge": 0.031130409351516383
+          }
+        }
+      },
+      "features": {
+        "n_bars": 2513,
+        "last_date": "2026-12-10",
+        "last_price": 125.56999969482422,
+        "ret_1d": -0.054585207269993496,
+        "ret_5d": -0.1660357734828466,
+        "ret_21d": -0.2553099967395769,
+        "ret_63d": -0.42383665224978606,
+        "ret_252d": -0.3184570730151137,
+        "vol_ann": 0.8437759932838613,
+        "z_1d": -1.0269470915183951,
+        "dd_from_52w_high": -0.47429070640548043,
+        "above_52w_low": 0.0019174281115121872,
+        "rsi14": 31.076098185445844,
+        "above_ma200": false,
+        "ma50_above_ma200": false,
+        "avg_dollar_volume": 54568905696.93471
+      },
+      "triggers": [
+        "-47% below 52-week high"
+      ],
+      "quant": {
+        "score": 36.2,
+        "label": "weak",
+        "components": {
+          "momentum": -0.24,
+          "trend": -0.99,
+          "rel_strength": -1.0,
+          "reversion": -0.2,
+          "quality": 1.0,
+          "risk": -0.5
+        },
+        "fundamentals_coverage": 5
+      },
+      "sizing": {
+        "amount_usd": 0.0,
+        "shares": 0.0,
+        "stop_pct": null,
+        "math": "No entry recommended now."
+      }
+    },
+    {
+      "ticker": "LLY",
+      "decision": "no_ai",
+      "confidence": "Low",
+      "reason": "לא נבחרה לניתוח AI עמוק היום (תקציב/אין תנועה חריגה)",
+      "features": {
+        "n_bars": 2513,
+        "last_date": "2026-12-10",
+        "last_price": 1369.97998046875,
+        "ret_1d": -0.02678854187153501,
+        "ret_5d": -0.01507600664240849,
+        "ret_21d": -0.04234301991501399,
+        "ret_63d": 0.2294010068207697,
+        "ret_252d": 0.40321837309892006,
+        "vol_ann": 0.30267209363632924,
+        "z_1d": -1.4050020719111713,
+        "dd_from_52w_high": -0.05093177660633874,
+        "above_52w_low": 0.6164901970301939,
+        "rsi14": 47.90225003812907,
+        "above_ma200": true,
+        "ma50_above_ma200": true,
+        "avg_dollar_volume": 4138598559.14917
+      },
+      "triggers": [],
+      "quant": {
+        "score": 85.4,
+        "label": "strong",
+        "components": {
+          "momentum": 0.87,
+          "trend": 0.92,
+          "rel_strength": 1.0,
+          "reversion": 0.0,
+          "quality": 1.0,
+          "risk": 0.0
+        },
+        "fundamentals_coverage": 5
+      },
+      "sizing": {
+        "amount_usd": 0.0,
+        "shares": 0.0,
+        "stop_pct": null,
+        "math": "No entry recommended now."
+      }
+    },
+    {
+      "ticker": "AAPL",
+      "decision": "no_ai",
+      "confidence": "Low",
+      "reason": "לא נבחרה לניתוח AI עמוק היום (תקציב/אין תנועה חריגה)",
+      "features": {
+        "n_bars": 2513,
+        "last_date": "2026-12-10",
+        "last_price": 341.42999267578125,
+        "ret_1d": -0.030771841700855007,
+        "ret_5d": -0.01562638988715137,
+        "ret_21d": -0.019570680128171092,
+        "ret_63d": 0.028348767173954625,
+        "ret_252d": 0.23609014681306206,
+        "vol_ann": 0.206121303631509,
+        "z_1d": -2.36990468494583,
+        "dd_from_52w_high": -0.04772135734190153,
+        "above_52w_low": 0.38881021197086496,
+        "rsi14": 42.86669782796323,
+        "above_ma200": true,
+        "ma50_above_ma200": true,
+        "avg_dollar_volume": 14585548646.07605
+      },
+      "triggers": [],
+      "quant": {
+        "score": 80.6,
+        "label": "strong",
+        "components": {
+          "momentum": 0.63,
+          "trend": 0.77,
+          "rel_strength": 0.78,
+          "reversion": 0.0,
+          "quality": 1.0,
+          "risk": 0.15
+        },
+        "fundamentals_coverage": 5
+      },
+      "sizing": {
+        "amount_usd": 0.0,
+        "shares": 0.0,
+        "stop_pct": null,
+        "math": "No entry recommended now."
+      }
+    },
+    {
+      "ticker": "XOM",
+      "decision": "no_ai",
+      "confidence": "Low",
+      "reason": "לא נבחרה לניתוח AI עמוק היום (תקציב/אין תנועה חריגה)",
+      "features": {
+        "n_bars": 2513,
+        "last_date": "2026-12-10",
+        "last_price": 161.00999450683594,
+        "ret_1d": -0.014083663499735222,
+        "ret_5d": -0.0022309017862343072,
+        "ret_21d": -0.014858140593989488,
+        "ret_63d": -0.02387926906792992,
+        "ret_252d": 0.39768826691413306,
+        "vol_ann": 0.2562777445900493,
+        "z_1d": -0.8723786272262312,
+        "dd_from_52w_high": -0.13470610540168293,
+        "above_52w_low": 0.44119840191770976,
+        "rsi14": 43.105785801750386,
+        "above_ma200": true,
+        "ma50_above_ma200": true,
+        "avg_dollar_volume": 2184160637.204132
+      },
+      "triggers": [],
+      "quant": {
+        "score": 76.3,
+        "label": "strong",
+        "components": {
+          "momentum": 0.83,
+          "trend": 0.53,
+          "rel_strength": 0.49,
+          "reversion": 0.0,
+          "quality": 0.9,
+          "risk": 0.0
+        },
+        "fundamentals_coverage": 5
+      },
+      "sizing": {
+        "amount_usd": 0.0,
+        "shares": 0.0,
+        "stop_pct": null,
+        "math": "No entry recommended now."
+      }
+    },
+    {
+      "ticker": "META",
+      "decision": "no_ai",
+      "confidence": "Low",
+      "reason": "לא נבחרה לניתוח AI עמוק היום (תקציב/אין תנועה חריגה)",
+      "features": {
+        "n_bars": 2513,
+        "last_date": "2026-12-10",
+        "last_price": 649.3400268554688,
+        "ret_1d": -0.0028102586155910325,
+        "ret_5d": 0.03478831691943407,
+        "ret_21d": 0.012394973456811398,
+        "ret_63d": 0.0028122476188034984,
+        "ret_252d": -0.00824619851171493,
+        "vol_ann": 0.482923813549698,
+        "z_1d": -0.09237786840924178,
+        "dd_from_52w_high": -0.16493267090710506,
+        "above_52w_low": 0.23726477949869706,
+        "rsi14": 54.01985977666876,
+        "above_ma200": true,
+        "ma50_above_ma200": true,
+        "avg_dollar_volume": 9123587762.029114
+      },
+      "triggers": [],
+      "quant": {
+        "score": 73.1,
+        "label": "strong",
+        "components": {
+          "momentum": -0.06,
+          "trend": 0.54,
+          "rel_strength": 0.66,
+          "reversion": 0.6,
+          "quality": 1.0,
+          "risk": -0.25
+        },
+        "fundamentals_coverage": 5
+      },
+      "sizing": {
+        "amount_usd": 0.0,
+        "shares": 0.0,
+        "stop_pct": null,
+        "math": "No entry recommended now."
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "decision": "no_ai",
+      "confidence": "Low",
+      "reason": "לא נבחרה לניתוח AI עמוק היום (תקציב/אין תנועה חריגה)",
+      "features": {
+        "n_bars": 2513,
+        "last_date": "2026-12-10",
+        "last_price": 249.88999938964844,
+        "ret_1d": -0.0297417540919388,
+        "ret_5d": -0.03435350271112092,
+        "ret_21d": -0.07745411491022625,
+        "ret_63d": -0.02683230556274907,
+        "ret_252d": 0.09639347752371386,
+        "vol_ann": 0.3556989663050476,
+        "z_1d": -1.3273463068985774,
+        "dd_from_52w_high": -0.12016756194712941,
+        "above_52w_low": 0.25705522324739793,
+        "rsi14": 44.54946909912512,
+        "above_ma200": true,
+        "ma50_above_ma200": true,
+        "avg_dollar_volume": 10977932098.300323
+      },
+      "triggers": [],
+      "quant": {
+        "score": 72.6,
+        "label": "strong",
+        "components": {
+          "momentum": 0.49,
+          "trend": 0.42,
+          "rel_strength": 0.47,
+          "reversion": 0.0,
+          "quality": 1.0,
+          "risk": 0.0
+        },
+        "fundamentals_coverage": 5
+      },
+      "sizing": {
+        "amount_usd": 0.0,
+        "shares": 0.0,
+        "stop_pct": null,
+        "math": "No entry recommended now."
+      }
+    },
+    {
+      "ticker": "COST",
+      "decision": "no_ai",
+      "confidence": "Low",
+      "reason": "לא נבחרה לניתוח AI עמוק היום (תקציב/אין תנועה חריגה)",
+      "features": {
+        "n_bars": 2513,
+        "last_date": "2026-12-10",
+        "last_price": 1066.3199462890625,
+        "ret_1d": -0.013808142160404602,
+        "ret_5d": -0.026423007521981345,
+        "ret_21d": 0.02826570530481365,
+        "ret_63d": 0.2134526334199207,
+        "ret_252d": 0.24121055958388804,
+        "vol_ann": 0.18679566297805036,
+        "z_1d": -1.1734611920368698,
+        "dd_from_52w_high": -0.035039538301514406,
+        "above_52w_low": 0.29734257903350847,
+        "rsi14": 52.309128101172,
+        "above_ma200": true,
+        "ma50_above_ma200": true,
+        "avg_dollar_volume": 2731729412.841797
+      },
+      "triggers": [],
+      "quant": {
+        "score": 70.3,
+        "label": "strong",
+        "components": {
+          "momentum": 0.53,
+          "trend": 0.78,
+          "rel_strength": 0.99,
+          "reversion": 0.0,
+          "quality": -0.1,
+          "risk": 0.15
+        },
+        "fundamentals_coverage": 5
+      },
+      "sizing": {
+        "amount_usd": 0.0,
+        "shares": 0.0,
+        "stop_pct": null,
+        "math": "No entry recommended now."
+      }
+    },
+    {
+      "ticker": "JPM",
+      "decision": "no_ai",
+      "confidence": "Low",
+      "reason": "לא נבחרה לניתוח AI עמוק היום (תקציב/אין תנועה חריגה)",
+      "features": {
+        "n_bars": 2513,
+        "last_date": "2026-12-10",
+        "last_price": 303.17999267578125,
+        "ret_1d": -0.03041353958032933,
+        "ret_5d": -0.055249168876007726,
+        "ret_21d": -0.11369022076108826,
+        "ret_63d": -0.1446746697674851,
+        "ret_252d": 0.028315573347973633,
+        "vol_ann": 0.22535586022349705,
+        "z_1d": -2.142389254194718,
+        "dd_from_52w_high": -0.16563739626109952,
+        "above_52w_low": 0.08765206526962088,
+        "rsi14": 30.246004892285114,
+        "above_ma200": false,
+        "ma50_above_ma200": true,
+        "avg_dollar_volume": 2284303836.429291
+      },
+      "triggers": [],
+      "quant": {
+        "score": 60.7,
+        "label": "neutral",
+        "components": {
+          "momentum": 0.43,
+          "trend": 0.16,
+          "rel_strength": -0.59,
+          "reversion": -0.2,
+          "quality": 1.0,
+          "risk": 0.15
+        },
+        "fundamentals_coverage": 4
+      },
+      "sizing": {
+        "amount_usd": 0.0,
+        "shares": 0.0,
+        "stop_pct": null,
+        "math": "No entry recommended now."
+      }
+    }
+  ]
+}

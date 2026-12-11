@@ -38,3 +38,13 @@ date,ticker,price,decision,horizon,confidence,split,trigger,amount_usd,quant
 2026-12-10,JPM,312.69000244140625,no_ai,,Low,,,0.0,61.8
 2026-12-10,XOM,163.30999755859375,no_ai,,Low,,,0.0,76.0
 2026-12-10,LLY,1407.68994140625,no_ai,,Low,,,0.0,85.3
+2026-12-11,AAPL,341.42999267578125,no_ai,,Low,,,0.0,80.6
+2026-12-11,MSFT,441.6000061035156,wait,medium,Medium,"['wait', 'wait']",-20% below 52-week high,0.0,62.4
+2026-12-11,NVDA,125.56999969482422,wait,medium,Medium,"['wait', 'wait']",-47% below 52-week high,0.0,36.2
+2026-12-11,GOOGL,271.9800109863281,wait,medium,Medium,"['wait', 'wait']",-32% below 52-week high,0.0,39.4
+2026-12-11,AMZN,249.88999938964844,no_ai,,Low,,,0.0,72.6
+2026-12-11,META,649.3400268554688,no_ai,,Low,,,0.0,73.1
+2026-12-11,JPM,303.17999267578125,no_ai,,Low,,,0.0,60.7
+2026-12-11,XOM,161.00999450683594,no_ai,,Low,,,0.0,76.3
+2026-12-11,LLY,1369.97998046875,no_ai,,Low,,,0.0,85.4
+2026-12-11,COST,1066.3199462890625,no_ai,,Low,,,0.0,70.3
