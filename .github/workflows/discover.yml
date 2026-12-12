@@ -20,6 +20,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          WEB_RESEARCH: ${{ vars.WEB_RESEARCH }}              # set to 0 if Google Search has no free quota
           WATCHLIST: ${{ vars.WATCHLIST }}
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}          # REQUIRED by the SEC: "Your Name you@email.com"
           MIN_MCAP: ${{ vars.MIN_MCAP }}                      # optional, default 30,000,000
