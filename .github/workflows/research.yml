@@ -22,6 +22,7 @@ jobs:
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
           WATCHLIST: ${{ vars.WATCHLIST }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          WEB_RESEARCH: ${{ vars.WEB_RESEARCH }}              # set to 0 if Google Search has no free quota
           RESEARCH_MAX: ${{ vars.RESEARCH_MAX }}              # optional; default 3 stocks per run
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}          # REQUIRED by the SEC: "Your Name you@email.com"
       - name: Commit results
