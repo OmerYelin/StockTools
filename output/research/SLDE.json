@@ -1,0 +1,112 @@
+{
+  "ticker": "SLDE",
+  "date": "2026-12-12",
+  "price": 24.22,
+  "sector": "Financial Services",
+  "company": "Slide Insurance Holdings, Inc.",
+  "cik": "0001886428",
+  "filings": [
+    {
+      "form": "10-Q",
+      "filed": "2026-10-29",
+      "report_date": "2026-09-30",
+      "accession": "0001193125-26-437802",
+      "url": "https://www.sec.gov/Archives/edgar/data/1886428/000119312526437802/slde-20260930.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-07-30",
+      "report_date": "2026-06-30",
+      "accession": "0001193125-26-326333",
+      "url": "https://www.sec.gov/Archives/edgar/data/1886428/000119312526326333/slde-20260630.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-04-30",
+      "report_date": "2026-03-31",
+      "accession": "0001193125-26-197194",
+      "url": "https://www.sec.gov/Archives/edgar/data/1886428/000119312526197194/slde-20260331.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-03-02",
+      "report_date": "2025-12-31",
+      "accession": "0001193125-26-083277",
+      "url": "https://www.sec.gov/Archives/edgar/data/1886428/000119312526083277/slde-20251231.htm"
+    }
+  ],
+  "last_accession": "0001193125-26-437802",
+  "financials": {
+    "years": [
+      "2024-12-31",
+      "2025-12-31"
+    ],
+    "revenue": {
+      "2024-12-31": 846814000,
+      "2025-12-31": 1155901000
+    },
+    "gross_profit": {},
+    "operating_income": {},
+    "net_income": {
+      "2024-12-31": 201125000,
+      "2025-12-31": 443958000
+    },
+    "op_cash_flow": {
+      "2024-12-31": 553886000,
+      "2025-12-31": 797432000
+    },
+    "capex": {
+      "2024-12-31": 10088000,
+      "2025-12-31": 2857000
+    },
+    "eps_diluted": {
+      "2024-12-31": 1.66,
+      "2025-12-31": 3.36
+    },
+    "shares_diluted": {
+      "2024-12-31": 121137000,
+      "2025-12-31": 131958000
+    },
+    "cash": {
+      "2024-12-31": 493409000,
+      "2025-12-31": 1201210000
+    },
+    "debt": {
+      "2024-12-31": 39190000,
+      "2025-12-31": 33687000
+    },
+    "equity": {
+      "2024-12-31": 433159000,
+      "2025-12-31": 1113241000
+    },
+    "fcf": {
+      "2024-12-31": 543798000,
+      "2025-12-31": 794575000
+    }
+  },
+  "valuation": {
+    "price": 24.22,
+    "notes": [
+      "DCF על תזרים חופשי לא מתאים לבנקים/נדל\"ן: השתמש בהון עצמי ובמכפילים."
+    ],
+    "rev_cagr": null,
+    "fcf_yield": 0.24861368634308473,
+    "pe": 7.208333333333333,
+    "ps": 2.764962362693691,
+    "dcf": null
+  },
+  "web_notes": "",
+  "sources": [],
+  "filing_analysis": null,
+  "ai": null,
+  "errors": [
+    "web research: No usable Gemini model left (quota exhausted or key problem)",
+    "filing analysis: No usable Gemini model left (quota exhausted or key problem)",
+    "synthesis: No usable Gemini model left (quota exhausted or key problem)"
+  ],
+  "discovery": {
+    "score": 75.8,
+    "flags": [],
+    "mcap": 3196022669.3916
+  }
+}

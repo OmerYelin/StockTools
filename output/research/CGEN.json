@@ -1,0 +1,41 @@
+{
+  "ticker": "CGEN",
+  "date": "2026-12-12",
+  "price": 2.25,
+  "sector": "Healthcare",
+  "company": "COMPUGEN LTD",
+  "cik": "0001119774",
+  "filings": [],
+  "last_accession": null,
+  "financials": {
+    "years": [],
+    "revenue": {},
+    "gross_profit": {},
+    "operating_income": {},
+    "net_income": {},
+    "op_cash_flow": {},
+    "capex": {},
+    "eps_diluted": {},
+    "shares_diluted": {},
+    "cash": {},
+    "debt": {},
+    "equity": {},
+    "fcf": {}
+  },
+  "valuation": null,
+  "web_notes": "",
+  "sources": [],
+  "filing_analysis": null,
+  "ai": null,
+  "errors": [
+    "web research: Gemini failed: gemini-3.5-flash-lite: HTTP 429",
+    "synthesis: No usable Gemini model left (quota exhausted or key problem)"
+  ],
+  "discovery": {
+    "score": 78.4,
+    "flags": [
+      "נזילות נמוכה"
+    ],
+    "mcap": 211083936.75
+  }
+}
