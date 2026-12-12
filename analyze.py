@@ -60,6 +60,24 @@ def _models_to_try(kind: str = "plain") -> list[str]:
     return live
 
 
+def _quota_info(r):
+    """Short human-readable reason + suggested wait (seconds) from a Gemini 429 response."""
+    try:
+        e = r.json().get("error", {})
+    except Exception:
+        return r.text[:200].replace("\n", " "), None
+    msg = e.get("message") or ""
+    short = msg.split("\n* ", 1)[1] if "\n* " in msg else msg
+    delay = None
+    for d in e.get("details", []) or []:
+        if str(d.get("@type", "")).endswith("RetryInfo"):
+            try:
+                delay = float(str(d.get("retryDelay", "")).rstrip("s"))
+            except ValueError:
+                pass
+    return short[:260].replace("\n", " "), delay
+
+
 def _generate(body: dict, retries: int, as_json: bool, with_meta: bool = False):
     """Call Gemini; on quota/availability trouble fall back to the next model.
     Google-Search (grounded) calls have their own quota, so their failures never disable normal calls."""
@@ -82,10 +100,14 @@ def _generate(body: dict, retries: int, as_json: bool, with_meta: bool = False):
                     break
                 if r.status_code in (429, 500, 503):          # quota / overload
                     last = f"{model}: HTTP {r.status_code}"
-                    print(f"Gemini[{kind}]:", last, r.text[:300].replace("\n", " "), flush=True)
+                    info, delay = _quota_info(r) if r.status_code == 429 else (r.text[:120].replace("\n", " "), None)
+                    print(f"Gemini[{kind}]:", last, info, f"(retry in {delay:.0f}s)" if delay else "", flush=True)
+                    if delay and delay > 90:                  # long wait = per-day style limit: go to the next model now
+                        failed_hard = True
+                        break
                     failed_hard = a == retries - 1
                     if a < retries - 1:
-                        time.sleep(15 * (2 ** a))
+                        time.sleep(min(delay + 1, 60) if delay else 15 * (2 ** a))
                     continue
                 r.raise_for_status()
                 parts = r.json()["candidates"][0]["content"]["parts"]
