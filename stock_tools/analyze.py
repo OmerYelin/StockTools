@@ -24,7 +24,7 @@ _BAD = ("live", "tts", "image", "audio", "embedding", "robotics", "transcribe",
         "veo", "imagen", "computer", "deep-research", "native")
 _MODEL = None   # last model that worked
 _ORDER = None   # candidate models, best first (cached for the run)
-_DEAD = set()   # models that ran out of quota / are unavailable during this run
+_DEAD = {"plain": set(), "grounded": set()}   # models out of quota this run, tracked separately per call type
 
 
 def _headers():
@@ -48,12 +48,12 @@ def _candidates() -> list[str]:
     return ordered
 
 
-def _models_to_try() -> list[str]:
+def _models_to_try(kind: str = "plain") -> list[str]:
     global _ORDER
     if _ORDER is None:
         _ORDER = _candidates()[:4]
         print("Gemini models to try:", _ORDER, flush=True)
-    live = [m for m in _ORDER if m not in _DEAD]
+    live = [m for m in _ORDER if m not in _DEAD[kind]]
     if _MODEL in live:                      # last model that worked goes first
         live.remove(_MODEL)
         live.insert(0, _MODEL)
@@ -61,11 +61,13 @@ def _models_to_try() -> list[str]:
 
 
 def _generate(body: dict, retries: int, as_json: bool, with_meta: bool = False):
-    """Call Gemini; on quota/availability trouble fall back to the next model."""
+    """Call Gemini; on quota/availability trouble fall back to the next model.
+    Google-Search (grounded) calls have their own quota, so their failures never disable normal calls."""
     global _MODEL
-    models = _models_to_try()
+    kind = "grounded" if body.get("tools") else "plain"
+    models = _models_to_try(kind)
     if not models:
-        raise RuntimeError("No usable Gemini model left (quota exhausted or key problem)")
+        raise RuntimeError(f"No usable Gemini model left for {kind} calls (quota exhausted or key problem)")
     last = None
     for model in models:
         failed_hard = False
@@ -80,7 +82,7 @@ def _generate(body: dict, retries: int, as_json: bool, with_meta: bool = False):
                     break
                 if r.status_code in (429, 500, 503):          # quota / overload
                     last = f"{model}: HTTP {r.status_code}"
-                    print("Gemini:", last, flush=True)
+                    print(f"Gemini[{kind}]:", last, r.text[:300].replace("\n", " "), flush=True)
                     failed_hard = a == retries - 1
                     if a < retries - 1:
                         time.sleep(15 * (2 ** a))
@@ -104,8 +106,8 @@ def _generate(body: dict, retries: int, as_json: bool, with_meta: bool = False):
                 print("Gemini:", last, flush=True)
                 time.sleep(3)
         if failed_hard:
-            _DEAD.add(model)
-            print(f"Gemini: giving up on {model} for this run", flush=True)
+            _DEAD[kind].add(model)
+            print(f"Gemini[{kind}]: giving up on {model} for this run", flush=True)
     raise RuntimeError(f"Gemini failed: {last}")
 
 

@@ -76,6 +76,8 @@ def build_extra(t, f, q, regime, fund, close, classified, rs=None) -> dict:
 
 
 def main():
+    from . import __version__
+    print("stock_tools version", __version__, flush=True)
     ap = argparse.ArgumentParser()
     ap.add_argument("--tickers", default=",".join(config.WATCHLIST))
     ap.add_argument("--only-triggered", action="store_true",

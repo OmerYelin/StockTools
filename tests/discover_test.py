@@ -86,4 +86,14 @@ assert picks.tickers() == [done[0]]
 r0 = research.load(done[0]); r0["ai"]["thesis_status"] = "broken"; research.save(done[0], r0)
 assert discover.update_picks(recs) == [] and picks.tickers() == []
 print("research + promotion + demotion ok")
+# failed research (ai=None) is retried, and a failure never overwrites a good file
+junk_t = recs[-1]["ticker"]
+research.save(junk_t, {"ticker": junk_t, "date": pd.Timestamp.today().date().isoformat(), "ai": None, "errors": ["quota"]})
+calls.clear()
+with mock.patch.object(research, "research_ticker", fake_research), mock.patch.object(data, "get_fundamentals", lambda t: {}):
+    discover.research_top([recs[-1]], 1)
+assert calls == [junk_t], "failed research file was not retried"
+good = research.load(junk_t); assert good["ai"]
+assert research.save_if_better(junk_t, {"ticker": junk_t, "ai": None, "errors": ["x"]}) is False and research.load(junk_t)["ai"]
+print("retry-after-failure ok")
 print("DISCOVER OK")

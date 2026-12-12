@@ -47,3 +47,4 @@ DISCOVERY_MIN_ADV = _f("DISCOVERY_MIN_ADV", 300000)   # min average daily $ volu
 DISCOVERY_SHORTLIST = int(os.getenv("DISCOVERY_SHORTLIST") or 30)
 DISCOVERY_RESEARCH_MAX = int(os.getenv("DISCOVERY_RESEARCH_MAX") or 2)   # deep AI dives per weekly run
 DISCOVERY_PICKS_MAX = int(os.getenv("DISCOVERY_PICKS_MAX") or 8)         # max discovered stocks tracked daily
+WEB_RESEARCH = (os.getenv("WEB_RESEARCH") or "1") != "0"   # 0 = skip Google-Search research (if it has no free quota)

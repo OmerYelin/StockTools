@@ -209,14 +209,14 @@ def research_top(records: list[dict], max_n: int) -> list[str]:
         if len(done) >= max_n or fails >= 2:
             break
         t, prev = r["ticker"], research.load(r["ticker"])
-        if prev and research.age_days(prev) < config.RESEARCH_MAX_AGE_DAYS:
-            continue
+        if prev and prev.get("ai") and research.age_days(prev) < config.RESEARCH_MAX_AGE_DAYS:
+            continue                                   # fresh AND successful: skip (failed files are retried)
         print(f"Deep research on discovered stock {t} (score {r['score']})", flush=True)
         try:
             sector = data.get_fundamentals(t).get("sector")
             res = research.research_ticker(t, r["price"], sector, [], prev)
             res["discovery"] = {"score": r["score"], "flags": r["flags"], "mcap": r["mcap"]}
-            research.save(t, res)
+            research.save_if_better(t, res)
             done.append(t)
             print(f"{t}: stance={(res.get('ai') or {}).get('stance')} errors={res['errors']}", flush=True)
         except Exception as e:
@@ -246,6 +246,8 @@ def update_picks(records: list[dict]) -> list[dict]:
 
 
 def main():
+    from . import __version__
+    print("stock_tools version", __version__, flush=True)
     ap = argparse.ArgumentParser()
     ap.add_argument("--top", type=int, default=config.DISCOVERY_SHORTLIST)
     ap.add_argument("--research-max", type=int, default=config.DISCOVERY_RESEARCH_MAX)

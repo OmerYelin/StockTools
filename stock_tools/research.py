@@ -75,6 +75,15 @@ def save(t: str, res: dict) -> None:
         json.dump(res, fh, indent=2, ensure_ascii=False, default=str)
 
 
+def save_if_better(t: str, res: dict) -> bool:
+    """Never let a failed run (no AI result) overwrite a good earlier research file."""
+    old = load(t)
+    if res.get("ai") is None and old and old.get("ai"):
+        return False
+    save(t, res)
+    return True
+
+
 def load(t: str) -> dict | None:
     try:
         with open(_path(t)) as fh:
@@ -137,6 +146,8 @@ def research_ticker(t: str, price: float, sector: str | None, peer_pes: list, pr
 
     web, sources = "", []
     try:
+        if not config.WEB_RESEARCH:
+            raise RuntimeError("web research disabled (WEB_RESEARCH=0)")
         web, sources = analyze.gemini_grounded(WEB_PROMPT.format(name=name, ticker=t, today=dt.date.today().isoformat()))
         time.sleep(config.SECONDS_BETWEEN_CALLS)
     except Exception as e:
@@ -184,6 +195,8 @@ def _price(t: str):
 
 
 def main():
+    from . import __version__
+    print("stock_tools version", __version__, flush=True)
     ap = argparse.ArgumentParser()
     ap.add_argument("--tickers", default=",".join(config.WATCHLIST))
     ap.add_argument("--max", type=int, default=config.RESEARCH_MAX)
@@ -199,8 +212,8 @@ def main():
     for t in tickers:
         prev = load(t)
         reason, key = None, None
-        if not prev:
-            reason, key = "new", (0, 0)
+        if not prev or not prev.get("ai"):                 # missing, or an earlier run failed: (re)try
+            reason, key = ("new" if not prev else "retry"), (0, 0)
         else:
             if age_days(prev) > config.RESEARCH_MAX_AGE_DAYS:
                 reason, key = "stale", (2, -age_days(prev))
@@ -236,7 +249,8 @@ def main():
                 print("stopping research run (repeated failures)", flush=True)
                 break
             continue
-        save(t, res)
+        if not save_if_better(t, res):
+            print(f"{t}: research failed again, keeping the previous file", flush=True)
         print(f"{t}: stance={(res.get('ai') or {}).get('stance')} status={(res.get('ai') or {}).get('thesis_status')} "
               f"errors={res['errors']}", flush=True)
 
