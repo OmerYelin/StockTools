@@ -1,0 +1,35 @@
+name: weekly-discovery
+on:
+  schedule:
+    - cron: "0 10 * * 0"      # Sunday morning UTC (SEC data refreshed, markets closed)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Discover new stocks
+        run: python -m stock_tools.discover
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          WATCHLIST: ${{ vars.WATCHLIST }}
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}          # REQUIRED by the SEC: "Your Name you@email.com"
+          MIN_MCAP: ${{ vars.MIN_MCAP }}                      # optional, default 30,000,000
+          MAX_MCAP: ${{ vars.MAX_MCAP }}                      # optional, default 20,000,000,000
+          DISCOVERY_EXCHANGES: ${{ vars.DISCOVERY_EXCHANGES }} # optional, default "Nasdaq,NYSE,NYSE American"
+          DISCOVERY_RESEARCH_MAX: ${{ vars.DISCOVERY_RESEARCH_MAX }}  # optional, default 2 deep dives per run
+      - name: Commit results
+        run: |
+          git config user.name "bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add output
+          git diff --cached --quiet || git commit -m "weekly discovery"
+          git push

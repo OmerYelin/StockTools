@@ -1,0 +1,33 @@
+name: weekly-research
+on:
+  schedule:
+    - cron: "0 18 * * 6"      # Saturday evening UTC: markets closed, quota fresh
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Deep research
+        run: python -m stock_tools.research
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          WATCHLIST: ${{ vars.WATCHLIST }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          RESEARCH_MAX: ${{ vars.RESEARCH_MAX }}              # optional; default 3 stocks per run
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}          # REQUIRED by the SEC: "Your Name you@email.com"
+      - name: Commit results
+        run: |
+          git config user.name "bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add output
+          git diff --cached --quiet || git commit -m "weekly research"
+          git push
