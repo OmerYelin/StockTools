@@ -97,15 +97,88 @@
   },
   "web_notes": "",
   "sources": [],
-  "filing_analysis": null,
-  "ai": null,
+  "filing_analysis": {
+    "business_summary": "Slide Insurance Holdings, Inc. is a technology-enabled coastal specialty property and casualty insurer launched in 2021, focusing on single-family, condominium, and commercial residential policies along the Atlantic seaboard. The company acquires policies through inorganic block transactions, renewals, independent agent networks, and a direct-to-consumer channel. It vertically controls underwriting, actuarial modeling, claims processing, and reinsurance placement to capitalize on capacity retreats by large national carriers.",
+    "moat": "A proprietary dataset representing approximately $8.9 trillion in Total Insured Value (TIV) combined with automated risk-selection technology (including its Violet platform and aerial imagery AI) and fully internalized claims and exposure management capabilities.",
+    "growth_drivers": [
+      "Market displacement and supply-demand imbalance resulting from national carriers retreating from coastal property markets like Florida.",
+      "Inorganic bulk policy acquisitions and subsequent policy renewals.",
+      "Expansion into new states via acquisitions, such as Slide Specialty Insurance Company's licenses in NY, NJ, RI, and SC.",
+      "Growth in direct-to-consumer (DTC) distribution and agency recruitment through participation in Citizens depopulation programs."
+    ],
+    "risks_from_filing": [
+      {
+        "text": "our limited operating history, which make our business and future prospects difficult to evaluate",
+        "section": "Item 1A"
+      },
+      {
+        "text": "if reinsurance is unavailable at current levels and prices, and the counterparty risk we are subject to as a result",
+        "section": "Item 1A"
+      },
+      {
+        "text": "weather conditions (including severity and frequency of storms, hurricanes, tornadoes, wildfires and hail)",
+        "section": "Item 1A"
+      },
+      {
+        "text": "failure to establish accurate reserves, failure to adjust claims accurately, the denial of claims or our failure to accurately and timely pay claims",
+        "section": "Item 1A"
+      }
+    ],
+    "accounting_flags": [
+      "Significant unrealized losses on available-for-sale securities accumulating in AOCI ($(26,421) thousand as of September 30, 2026, compared to $7,165 thousand gain at year-end 2025).",
+      "Restricted cash and cash equivalents tied to variable interest entities more than doubled from $480,972 thousand to $1,015,713 thousand.",
+      "Allowance for credit losses on premiums receivable more than doubled from $3,294 thousand to $7,283 thousand as of September 30, 2026."
+    ],
+    "mdna_takeaways": [
+      "Net income for the nine months ended September 30, 2026 reached $412.6 million, an increase from $273.6 million in the prior-year period.",
+      "Gross premiums written grew to $1,429.4 million for the nine months ended September 30, 2026, compared to $1,177.0 million for the comparable 2025 period.",
+      "Losses and loss adjustment expenses incurred rose substantially to $101.3 million in Q3 2026 from $33.2 million in Q3 2025."
+    ],
+    "management_tone": "confident",
+    "missing": [
+      "Actual narrative text of Item 7 (MD&A) from the 10-K was omitted and replaced with duplicate Business section text.",
+      "Actual narrative discussion of Item 2 (MD&A) from the 10-Q was omitted, containing only financial statements.",
+      "The body of Item 1A (Risk Factors) was not provided beyond the preliminary forward-looking statements list."
+    ]
+  },
+  "ai": {
+    "stance": "fair",
+    "confidence": "Medium",
+    "horizon": "medium",
+    "thesis": "Slide Insurance Holdings is a rapidly growing, technology-enabled coastal property and casualty insurer capitalizing on the retreat of national carriers from high-risk coastal markets like Florida. The business demonstrated robust financial growth in 2025, generating $1.16B in revenue, $0.44B in net income, and expanding equity to $1.11B with minimal debt ($0.03B). However, trading at an apparent low P/E of 7.21x reflects substantial underwriting catastrophe exposure, a very short operating history since 2021, surging loss expenses (Q3 2026 losses reached $101.3M vs. $33.2M prior), and reliance on reinsurance capacity. Given these heightened volatility drivers and incomplete narrative disclosures in SEC filings, the risk-reward profile is currently balanced rather than definitively mispriced.",
+    "bull": [
+      "Rapid top-line and earnings expansion, with revenue increasing from $0.85B in 2024 to $1.16B in 2025 and diluted EPS doubling from $1.66 to $3.36.",
+      "Strong balance sheet liquidity with $1.20B in cash against just $0.03B in debt as of 2025, supported by positive cash flows.",
+      "Substantial growth runway via Citizens depopulation programs, bulk policy acquisitions, and geographic expansion into NY, NJ, RI, and SC."
+    ],
+    "bear": [
+      "Extreme vulnerability to severe weather events (hurricanes, storms) concentrated in Atlantic coastal and Florida property markets.",
+      "High dependence on reinsurance availability, cost, and counterparty creditworthiness to offload catastrophic exposures.",
+      "Underwriting and reserving risk highlighted by losses and loss adjustment expenses jumping to $101.3M in Q3 2026 from $33.2M in Q3 2025.",
+      "Balance sheet quality flags, including doubling restricted cash in VIEs ($1.02B), rising AOCI unrealized losses (-$26.4M), and doubling credit loss allowances on premiums receivable."
+    ],
+    "priced_in": "The current price of $24.22 (P/E of 7.21x and P/S of 2.76x) prices in significant cyclical catastrophe discounts, recognizing that high earnings can be rapidly wiped out by a severe hurricane season or hardening reinsurance rates.",
+    "valuation_comment": "Slide trades at a 7.21x trailing P/E and a 24.86% FCF yield, but standard DCF modeling is not applicable for insurance institutions due to regulatory capital requirements and cash float dynamics. Traditional low insurance multiples reflect severe tail risk and underwriting cyclicality rather than an outright market mispricing. Incomplete MD&A narrative in filings also limits visibility into true normalized combined ratios.",
+    "kill_criteria": [
+      "Net combined ratio exceeding 105% over consecutive quarters absent an extraordinary catastrophic event.",
+      "Reinsurance capacity constraints or price spikes leading to sharp margin compression or balance sheet impairment.",
+      "Adverse prior-year reserve development exceeding 10% of total equity ($111M).",
+      "Material regulatory sanctions or license revocation in core markets."
+    ],
+    "watch_items": [
+      "Trend in losses and loss adjustment expenses (LAE) following the spike to $101.3M in Q3 2026.",
+      "Evolution of restricted cash in variable interest entities (which reached $1.02B as of Q3 2026).",
+      "Reinsurance renewal terms and retention limits for the upcoming coastal hurricane season."
+    ],
+    "what_would_make_me_wrong": "Slide's proprietary Violet AI risk-selection platform could prove structurally superior through major storm seasons, maintaining low loss ratios and sustaining return on equity above 30%, which would justify a significant multiple re-rating towards top-tier specialty underwriters.",
+    "thesis_status": "new",
+    "status_reason": "Initial research file established."
+  },
   "errors": [
-    "web research: No usable Gemini model left (quota exhausted or key problem)",
-    "filing analysis: No usable Gemini model left (quota exhausted or key problem)",
-    "synthesis: No usable Gemini model left (quota exhausted or key problem)"
+    "web research: No usable Gemini model left for grounded calls (quota exhausted or key problem)"
   ],
   "discovery": {
-    "score": 75.8,
+    "score": 75.9,
     "flags": [],
     "mcap": 3196022669.3916
   }

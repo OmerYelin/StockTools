@@ -26,13 +26,37 @@
   "web_notes": "",
   "sources": [],
   "filing_analysis": null,
-  "ai": null,
+  "ai": {
+    "stance": "avoid",
+    "confidence": "Low",
+    "horizon": "short",
+    "thesis": "Compugen Ltd (CGEN) cannot be evaluated because all financial statements, SEC filing analyses, valuation outputs, and research notes are entirely unavailable. Without fundamental visibility into the company's balance sheet, cash runway, clinical pipeline, or revenue profile, any investment entails unquantifiable risk. A conservative stance of avoid is warranted until basic regulatory filings and financial metrics can be verified.",
+    "bull": [
+      "Potential upside cannot be determined or verified due to complete lack of fundamental and clinical data."
+    ],
+    "bear": [
+      "Complete absence of financial disclosures leaves cash burn, balance sheet strength, and dilution risk unquantifiable.",
+      "Lack of filing analysis prevents verification of ongoing business operations, commercial agreements, or legal liabilities."
+    ],
+    "priced_in": "Expectations implied by the current market price cannot be assessed due to the absence of financial and operational inputs.",
+    "valuation_comment": "Valuation is null. No DCF modeling, trading multiples, or peer comparisons could be computed because SEC XBRL financial data was unavailable.",
+    "kill_criteria": [
+      "Availability of verified SEC filings demonstrating an adequate cash runway and positive operational metrics.",
+      "Provision of financial statements allowing standard fundamental and valuation analysis."
+    ],
+    "watch_items": [
+      "Availability of annual or interim SEC filings (Form 20-F or 10-K/10-Q).",
+      "Cash, cash equivalents, and marketable securities balances to calculate current cash runway."
+    ],
+    "what_would_make_me_wrong": "The provision of verified financial data showing strong capitalization, low cash burn, and significant commercial or clinical milestones that justify a positive valuation.",
+    "thesis_status": "new",
+    "status_reason": "Initial assessment established with all underlying financial, filing, and valuation inputs unavailable."
+  },
   "errors": [
-    "web research: Gemini failed: gemini-3.5-flash-lite: HTTP 429",
-    "synthesis: No usable Gemini model left (quota exhausted or key problem)"
+    "web research: Gemini failed: gemini-3.5-flash-lite: HTTP 429"
   ],
   "discovery": {
-    "score": 78.4,
+    "score": 78.3,
     "flags": [
       "נזילות נמוכה"
     ],
