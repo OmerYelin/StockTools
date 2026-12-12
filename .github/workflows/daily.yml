@@ -16,7 +16,7 @@ jobs:
           python-version: "3.11"
       - run: pip install -r requirements.txt
       - name: Daily analysis
-        run: python -m stock_tools.run_daily ${{ github.event_name == 'schedule' && '--only-triggered' || '' }}
+        run: timeout 45m python -m stock_tools.run_daily ${{ github.event_name == 'schedule' && '--only-triggered' || '' }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
@@ -33,6 +33,7 @@ jobs:
         env:
           WATCHLIST: ${{ vars.WATCHLIST }}
       - name: Commit results
+        if: always()
         run: |
           git config user.name "bot"
           git config user.email "bot@users.noreply.github.com"
