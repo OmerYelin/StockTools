@@ -60,7 +60,7 @@ def _models_to_try() -> list[str]:
     return live
 
 
-def _generate(body: dict, retries: int, as_json: bool):
+def _generate(body: dict, retries: int, as_json: bool, with_meta: bool = False):
     """Call Gemini; on quota/availability trouble fall back to the next model."""
     global _MODEL
     models = _models_to_try()
@@ -96,6 +96,8 @@ def _generate(body: dict, retries: int, as_json: bool):
                 if _MODEL != model:
                     print(f"Using Gemini model: {model}", flush=True)
                 _MODEL = model
+                if with_meta:
+                    return out, r.json()["candidates"][0].get("groundingMetadata", {})
                 return out
             except (ValueError, KeyError, IndexError, requests.RequestException) as e:
                 last = f"{model}: {e}"
@@ -252,7 +254,7 @@ def consensus(runs: list[dict], skeptic: dict | None) -> dict:
             "run_decisions": [r["decision"] for r in runs]}
 
 
-def hard_gates(f: dict, earnings, today: dt.date | None = None):
+def hard_gates(f: dict, earnings, today: dt.date | None = None, min_adv: float | None = None):
     today = today or dt.date.today()
     blocks, downgrade = [], []
     if f.get("n_bars", 0) < config.MIN_BARS:
@@ -262,7 +264,7 @@ def hard_gates(f: dict, earnings, today: dt.date | None = None):
         if (today - last).days > config.MAX_STALE_DAYS:
             blocks.append(f"price data is stale (last {last})")
         adv = f.get("avg_dollar_volume")
-        if adv is not None and adv < config.MIN_AVG_DOLLAR_VOLUME:
+        if adv is not None and adv < (min_adv if min_adv is not None else config.MIN_AVG_DOLLAR_VOLUME):
             blocks.append("low liquidity")
     if earnings and 0 <= (earnings - today).days <= config.EARNINGS_BLOCK_DAYS:
         downgrade.append(f"earnings on {earnings}: too close to enter")
@@ -270,9 +272,9 @@ def hard_gates(f: dict, earnings, today: dt.date | None = None):
 
 
 def analyze_ticker(ticker, f, fund, news, base_label, base, world, earnings, triggers,
-                   use_ai: bool = True, extra: dict | None = None) -> dict:
+                   use_ai: bool = True, extra: dict | None = None, min_adv: float | None = None) -> dict:
     """Cost control: 2 analyst runs (a 3rd only to break a tie) + a skeptic ONLY for buy cases."""
-    blocks, downgrade = hard_gates(f, earnings)
+    blocks, downgrade = hard_gates(f, earnings, min_adv=min_adv)
     if blocks:
         return {"ticker": ticker, "decision": "no_recommendation", "confidence": "Low",
                 "reason": "; ".join(blocks)}
@@ -367,3 +369,19 @@ def classify_world_events(world: list[dict]) -> list[dict]:
             "sectors_down": [x for x in e.get("sectors_down", []) if x in SECTOR_ETFS],
         })
     return res
+
+
+def gemini_grounded(prompt: str, system: str = "", retries: int = 2):
+    """Gemini with Google Search: the model researches the web itself. Returns (text, sources)."""
+    body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "tools": [{"google_search": {}}], "generationConfig": {"temperature": 0.2}}
+    if system:
+        body["systemInstruction"] = {"parts": [{"text": system}]}
+    text, meta = _generate(body, retries, False, with_meta=True)
+    sources, seen = [], set()
+    for ch in meta.get("groundingChunks", []) or []:
+        w = ch.get("web") or {}
+        if w.get("uri") and w["uri"] not in seen:
+            seen.add(w["uri"])
+            sources.append({"title": w.get("title", ""), "uri": w["uri"]})
+    return text, sources

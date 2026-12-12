@@ -11,7 +11,7 @@ import os
 
 import requests
 
-from . import analyze, base_rates, config, data, events, features, quant, sizing
+from . import analyze, base_rates, config, data, events, features, picks, quant, research, sizing
 
 
 def append_rows(rows, path, key_fields):
@@ -32,7 +32,7 @@ def append_rows(rows, path, key_fields):
         w.writerows(new)
 
 
-def build_extra(t, f, q, regime, fund, close, classified) -> dict:
+def build_extra(t, f, q, regime, fund, close, classified, rs=None) -> dict:
     """Extra evidence lines: quant score, market regime, sector-relative performance, relevant events."""
     ex = {"Q1": f"Heuristic quant score {q['score']}/100 ({q['label']}); components {q['components']}; "
                 f"fundamentals coverage {q['fundamentals_coverage']}/5",
@@ -55,6 +55,23 @@ def build_extra(t, f, q, regime, fund, close, classified) -> dict:
                 k += 1
                 ex[f"V{k}"] = (f"World event ({e['type']}, importance {e['importance']}): {e['headline']} "
                                f"-> AI estimate: sector {etf} {side} (uncertain)")
+    if rs and rs.get("ai"):
+        ai, val, age = rs["ai"], rs.get("valuation") or {}, research.age_days(rs)
+        ex["D1"] = (f"Deep research file ({rs['date']}, {age} days old{', STALE' if age > 60 else ''}): stance {ai.get('stance')}, "
+                    f"thesis status {ai.get('thesis_status')}. Thesis: {str(ai.get('thesis'))[:500]}")
+        if val.get("dcf"):
+            d = val["dcf"]
+            ex["D2"] = (f"Valuation computed from SEC filings: DCF per share low/base/high "
+                        f"{d['low']['value_per_share']}/{d['base']['value_per_share']}/{d['high']['value_per_share']} vs price "
+                        f"{val.get('price')} (base margin of safety {val.get('margin_of_safety_base', 0):+.0%}); "
+                        f"FCF yield {val.get('fcf_yield', 0):.1%}; P/E {val.get('pe')}; DCF is assumption-sensitive")
+        elif val:
+            ex["D2"] = f"Valuation (no DCF): P/E {val.get('pe')}, P/S {val.get('ps')}, notes {val.get('notes')}"
+        if ai.get("kill_criteria"):
+            ex["D3"] = "Thesis kill criteria: " + "; ".join(map(str, ai["kill_criteria"][:4]))
+        risks = [r.get("text") for r in ((rs.get("filing_analysis") or {}).get("risks_from_filing") or [])[:3]]
+        if risks:
+            ex["D4"] = "Key risks from the 10-K: " + "; ".join(map(str, risks))
     return ex
 
 
@@ -64,10 +81,15 @@ def main():
     ap.add_argument("--only-triggered", action="store_true",
                     help="deep AI analysis only for stocks with an unusual move")
     ap.add_argument("--no-ai", action="store_true")
+    ap.add_argument("--no-picks", action="store_true", help="do not add discovered stocks to the run")
     a = ap.parse_args()
 
     os.makedirs(config.OUTPUT_DIR, exist_ok=True)
     wanted = [t.strip().upper() for t in a.tickers.split(",") if t.strip()]
+    extra_t = [] if a.no_picks else [t for t in picks.tickers() if t not in wanted][:config.DISCOVERY_PICKS_MAX]
+    wanted += extra_t
+    if extra_t:
+        print("Discovered stocks added to tracking:", extra_t, flush=True)
     universe = wanted + [config.BENCHMARK] + list(events.SECTOR_ETFS)
     print("Downloading prices for", universe, flush=True)
     close, vol = data.get_prices(universe, years=10)
@@ -132,8 +154,13 @@ def main():
             try:
                 res = analyze.analyze_ticker(
                     t, f, fund, pre[t]["news"], label, base, world, pre[t]["earnings"], trig,
-                    use_ai=ai_ok, extra=build_extra(t, f, q, regime, fund, close, classified))
+                    use_ai=ai_ok, extra=build_extra(t, f, q, regime, fund, close, classified, research.load(t)),
+                    min_adv=config.DISCOVERY_MIN_ADV if t in extra_t else None)
                 res["base_rate"] = {"label": label, "stats": base}
+                rs = research.load(t)
+                if rs and (rs.get("ai") or {}).get("thesis_status") == "broken" and res["decision"] == "invest_now":
+                    res["decision"] = "wait"
+                    res.setdefault("notes", []).append("תזת המחקר העמוק סומנה כשבורה: הורדה ל-wait")
                 ai_fails = 0
             except Exception as e:   # one failing stock must never kill the whole run
                 ai_fails += 1
@@ -144,6 +171,7 @@ def main():
                     ai_ok = False
                     print("AI switched off for the rest of this run (quota?).", flush=True)
         res.update(base_info)
+        res["source"] = "discovery" if t in extra_t else "watchlist"
         results.append(res)
         print(f"{t}: {res['decision']} ({res.get('confidence')}) quant={q['score']} trig={trig} "
               f"{res.get('reason', '')}", flush=True)
@@ -163,7 +191,8 @@ def main():
                 cmult, note = 0.5, f"הקטנה: מתאם {cmax:.2f} עם פוזיציה שכבר נבחרה"
         sz = sizing.size_position(f["last_price"], f.get("vol_ann"), r.get("confidence", "Low"),
                                   r["decision"], current_exposure=exposure,
-                                  regime_mult=regime.get("size_mult", 1.0) * cmult)
+                                  regime_mult=regime.get("size_mult", 1.0) * cmult * (0.5 if r.get("source") == "discovery" else 1.0),
+                                  adv=f.get("avg_dollar_volume"))
         if note:
             sz["math"] += f" | {note}"
         r["sizing"] = sz

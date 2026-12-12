@@ -12,11 +12,24 @@ from stock_tools import analyze, calibrate, data, events, run_daily, config
 
 rng = np.random.default_rng(7)
 idx = pd.bdate_range(end=pd.Timestamp.today().normalize(), periods=2700)
-cols = list(config.WATCHLIST) + ["SPY"] + list(events.SECTOR_ETFS)
+cols = list(config.WATCHLIST) + ["NEW1", "SPY"] + list(events.SECTOR_ETFS)
 close = pd.DataFrame({c: 100 * np.exp(np.cumsum(rng.normal(0.0003, 0.015, len(idx)))) for c in cols}, index=idx)
 close.iloc[-5:, 0] *= np.linspace(0.99, 0.88, 5)           # AAA drops ~12% in 5 days -> trigger
 vol = pd.DataFrame(5e6, index=idx, columns=close.columns)
 calls = {"n": 0}
+os.makedirs("output", exist_ok=True)
+json.dump({"picks": [{"ticker": "NEW1", "name": "New One Inc", "since": "2026-12-01", "stance": "attractive", "score": 70, "mcap": 80e6, "flags": ["מיקרו-קאפ: סיכון גבוה"], "reason": "x"}]},
+          open("output/discovery_picks.json", "w"))
+
+# a deep-research file whose thesis is BROKEN for AAA (the AI will say invest_now: code must veto it)
+os.makedirs("output/research", exist_ok=True)
+json.dump({"ticker": "AAA", "date": pd.Timestamp.today().date().isoformat(), "company": "AAA Corp", "price": 100.0,
+           "ai": {"stance": "avoid", "confidence": "Medium", "thesis": "Margins collapsing.", "thesis_status": "broken",
+                  "kill_criteria": ["gross margin < 30%"], "bull": [], "bear": ["x"], "watch_items": []},
+           "valuation": {"price": 100.0, "dcf": {"low": {"value_per_share": 60}, "base": {"value_per_share": 80}, "high": {"value_per_share": 110}},
+                         "margin_of_safety_base": -0.2, "fcf_yield": 0.02, "pe": 30, "notes": []},
+           "filing_analysis": {"risks_from_filing": [{"text": "competition", "section": "Item 1A"}]}, "errors": []},
+          open("output/research/AAA.json", "w"))
 
 
 def fake_json(prompt, temperature=0.3, retries=3):
@@ -41,17 +54,23 @@ with mock.patch.object(data, "get_prices", lambda tk, years=6: (close[[c for c i
      mock.patch("time.sleep", lambda *_: None), mock.patch.object(sys, "argv", ["x"]):
     run_daily.main()
     d = json.load(open("output/latest.json"))
-    assert len(d["results"]) == 8, len(d["results"])
-    assert d["regime"]["label"] and d["ai_budget"] == {"used": 4, "of": 8}, d["ai_budget"]
+    assert len(d["results"]) == 9, len(d["results"])
+    assert d["regime"]["label"] and d["ai_budget"] == {"used": 4, "of": 9}, d["ai_budget"]
     ai = [r for r in d["results"] if r["decision"] != "no_ai"]
     assert len(ai) == 4 and ai[0]["ticker"] == "AAA" or any(r["ticker"] == "AAA" and r["decision"] != "no_ai" for r in d["results"])
     buys = [r for r in d["results"] if r["decision"] == "invest_now"]
     assert buys and all(r["sizing"]["amount_usd"] > 0 for r in buys), "no sized buys"
     assert all(r["dropped_unsupported_claims"] == 1 for r in buys)       # the unsupported claim was removed
     assert calls["n"] <= 1 + 4 * 3, calls                                  # events + <=3 calls per AI stock
+    aaa = next(r for r in d["results"] if r["ticker"] == "AAA")
+    assert aaa["decision"] == "wait" and any("שבורה" in n for n in aaa["notes"]), (aaa["decision"], aaa.get("notes"))
+    assert all(k in aaa["evidence"] for k in ("D1", "D2", "D3")), list(aaa["evidence"])
+    new1 = next(r for r in d["results"] if r["ticker"] == "NEW1")
+    assert new1["source"] == "discovery" and all(r["source"] == "watchlist" for r in d["results"] if r["ticker"] != "NEW1")
+    print("research evidence + broken-thesis veto + discovery picks ok")
     ev = json.load(open("output/events.json"))["events"][0]
     assert ev["sectors_down"] == ["XLU"], ev                                # invalid sector code filtered
-    log = pd.read_csv("output/log.csv"); assert len(log) == 8 and "quant" in log.columns
+    log = pd.read_csv("output/log.csv"); assert len(log) == 9 and "quant" in log.columns
     assert os.path.exists("output/prices.csv")
     print("run_daily ok:", {r["ticker"]: r["decision"] for r in d["results"]}, "AI calls:", calls["n"])
 
@@ -62,6 +81,12 @@ with mock.patch.object(data, "get_prices", lambda tk, years=6: (close[[c for c i
     assert os.path.exists("output/calibration_quant.json"), "quant calibration missing"
     print("calibrate ok")
 
+json.dump({"date": "2026-12-06", "meta": {"universe": 5000, "fundamentals": 4200, "candidates": 400, "with_market": 380, "shortlist": 2, "year": 2025},
+           "criteria": {"min_mcap": 30e6}, "shortlist": [
+    {"ticker": "NEW1", "name": "New One Inc", "exchange": "Nasdaq", "score": 70.1, "mcap": 80e6, "price": 4.2, "revenue": 50e6, "rev_growth": 0.3,
+     "fcf_yield": 0.08, "ps": 1.6, "pe": 12.0, "ret_6m": 0.1, "flags": ["מיקרו-קאפ: סיכון גבוה"]},
+    {"ticker": "NEW2", "name": "New Two", "exchange": "NYSE", "score": 65.0, "mcap": 900e6, "price": 20.0, "revenue": 400e6, "rev_growth": 0.1,
+     "fcf_yield": None, "ps": 2.0, "pe": None, "ret_6m": -0.1, "flags": []}]}, open("output/discovery.json", "w"))
 from streamlit.testing.v1 import AppTest
 at = AppTest.from_file(os.path.join(ROOT, "app.py"), default_timeout=180).run()
 assert not at.exception, [e.value for e in at.exception]

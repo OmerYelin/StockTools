@@ -14,7 +14,7 @@ try:  # expose Streamlit Secrets to the stock_tools config
 except Exception:
     pass
 
-from stock_tools import analyze, backtest, config, events as ev, features  # noqa: E402
+from stock_tools import analyze, backtest, config, events as ev, features, picks, research  # noqa: E402
 
 st.set_page_config(page_title="מחקר מניות", layout="wide")
 st.markdown("""<style>
@@ -75,8 +75,11 @@ def need_prices():
     st.info("עדיין אין קובץ מחירים. הרץ את daily-analysis ב-GitHub (Run workflow) ורענן.")
 
 
-t1, t2, t3, t4, t5, t6 = st.tabs(["המלצות", "גרפים", "Backtest", "אירועים וסקטורים",
-                                  "שאל את ה-AI", "יומן וכיול"])
+t1, tR, tD, t2, t3, t4, t5, t6 = st.tabs(["המלצות", "מחקר עמוק", "גילוי מניות", "גרפים", "Backtest",
+                                          "אירועים וסקטורים", "שאל את ה-AI", "יומן וכיול"])
+STANCE_HE = {"attractive": "🟢 אטרקטיבית", "fair": "🟡 הוגנת", "expensive": "🟠 יקרה", "avoid": "🔴 להימנע"}
+STATUS_HE = {"new": "חדשה", "intact": "התזה עומדת", "weakened": "התזה נחלשה", "broken": "התזה נשברה"}
+research_all = research.load_all()
 
 # ---------------------------------------------------------------- recommendations
 with t1:
@@ -96,7 +99,8 @@ with t1:
         rows = []
         for r in latest["results"]:
             f, q = r.get("features", {}), r.get("quant", {})
-            rows.append({"מניה": r["ticker"], "החלטה": LABELS.get(r["decision"], r["decision"]),
+            rows.append({"מניה": r["ticker"] + (" 🔎" if r.get("source") == "discovery" else ""),
+                         "החלטה": LABELS.get(r["decision"], r["decision"]),
                          "ביטחון": CONF_HE.get(r.get("confidence"), ""), "ציון כמותי": q.get("score"),
                          "21 ימים": pct(f.get("ret_21d")), "מהשיא": pct(f.get("dd_from_52w_high"), 0),
                          "טריגרים": "; ".join(r.get("triggers", []))})
@@ -147,6 +151,160 @@ with t1:
                     with st.expander("הראיות שנעשה בהן שימוש"):
                         for k, v in r["evidence"].items():
                             st.write(f"`{k}` {v}")
+
+# ---------------------------------------------------------------- deep research
+with tR:
+    st.caption("תיק מחקר לכל מניה: דוחות SEC מלאים, מחקר רשת של ה-AI עם מקורות, והערכת שווי שמחושבת בקוד. "
+               "מתעדכן כשיוצא דוח חדש או אחרי 30 יום.")
+    if not research_all:
+        st.info("עדיין אין תיקי מחקר. הרץ ב-GitHub את weekly-research (Actions, Run workflow).")
+    else:
+        rows = []
+        for tk_, R_ in sorted(research_all.items()):
+            ai_, v_ = R_.get("ai") or {}, R_.get("valuation") or {}
+            rows.append({"מניה": tk_, "עמדה": STANCE_HE.get(ai_.get("stance"), "-"),
+                         "סטטוס תזה": STATUS_HE.get(ai_.get("thesis_status"), "-"),
+                         "מרווח ביטחון (DCF בסיס)": pct(v_.get("margin_of_safety_base"), 0) if v_.get("dcf") else "n/a",
+                         "FCF yield": pct(v_.get("fcf_yield")) if v_.get("fcf_yield") is not None else "n/a",
+                         "גיל (ימים)": research.age_days(R_)})
+        table(pd.DataFrame(rows))
+        tk = st.selectbox("תיק מחקר", sorted(research_all), key="research_pick")
+        R = research_all[tk]
+        ai, val = R.get("ai") or {}, R.get("valuation") or {}
+        age = research.age_days(R)
+        st.subheader(f"{tk} - {R.get('company', '')}")
+        st.write(f"**עמדה:** {STANCE_HE.get(ai.get('stance'), '-')} | **ביטחון:** {CONF_HE.get(ai.get('confidence'), '-')} | "
+                 f"**סטטוס תזה:** {STATUS_HE.get(ai.get('thesis_status'), '-')} | **עודכן:** {R.get('date')} (לפני {age} ימים)")
+        if age > 60:
+            st.warning("התיק ישן: ייתכן שהמצב השתנה.")
+        for e_ in R.get("errors", []):
+            st.warning(f"חלק מהמחקר נכשל: {e_}")
+        if ai:
+            st.markdown("### התזה")
+            st.write(ai.get("thesis", ""))
+            if ai.get("status_reason"):
+                st.write(f"**מה השתנה מאז התזה הקודמת:** {ai['status_reason']}")
+            a_, b_ = st.columns(2)
+            with a_:
+                st.write("**בעד**")
+                for x in ai.get("bull", []):
+                    st.write(f"- {x}")
+            with b_:
+                st.write("**נגד**")
+                for x in ai.get("bear", []):
+                    st.write(f"- {x}")
+            st.write(f"**מה כבר מגולם במחיר:** {ai.get('priced_in', '')}")
+            st.write(f"**מה מבדיל בין זול ליקר, לפי ההערכה:** {ai.get('valuation_comment', '')}")
+            st.write("**תנאי שבירה של התזה (kill criteria):**")
+            for x in ai.get("kill_criteria", []):
+                st.write(f"- {x}")
+            st.write("**מה לבדוק בדוח הבא:**")
+            for x in ai.get("watch_items", []):
+                st.write(f"- {x}")
+            if ai.get("what_would_make_me_wrong"):
+                st.write(f"**מה יוכיח שטעיתי:** {ai['what_would_make_me_wrong']}")
+        if val:
+            st.markdown("### הערכת שווי (מחושבת בקוד מדוחות SEC)")
+            m = st.columns(5)
+            m[0].metric("מחיר", f"{val.get('price', 0):.2f}")
+            if val.get("dcf"):
+                d = val["dcf"]
+                m[1].metric("DCF נמוך", d["low"]["value_per_share"])
+                m[2].metric("DCF בסיס", d["base"]["value_per_share"], pct(val.get("margin_of_safety_base"), 0))
+                m[3].metric("DCF גבוה", d["high"]["value_per_share"])
+                figv = go.Figure(go.Bar(x=["נמוך", "בסיס", "גבוה"], y=[d["low"]["value_per_share"],
+                                                                      d["base"]["value_per_share"], d["high"]["value_per_share"]]))
+                figv.add_hline(y=val["price"], line_dash="dash", annotation_text="מחיר נוכחי")
+                figv.update_layout(title="שווי למניה לפי תרחישים מול המחיר", height=300, margin=dict(l=10, r=10, t=40, b=10))
+                show(figv)
+            m[4].metric("FCF yield", pct(val.get("fcf_yield")) if val.get("fcf_yield") is not None else "n/a")
+            if val.get("pe") is not None:
+                st.write(f"P/E: {val['pe']:.1f}" + (f" | מול חציון עמיתים ברשימה ({val['peer_median_pe']:.1f}): {pct(val['pe_vs_peers'], 0)}"
+                                                    if val.get("peer_median_pe") else ""))
+            if val.get("assumptions"):
+                st.caption("הנחות: " + val["assumptions"])
+            for n_ in val.get("notes", []):
+                st.caption(n_)
+        fin = R.get("financials")
+        if fin and fin.get("years"):
+            st.markdown("### נתונים פיננסיים שנתיים (מיליארדי דולר)")
+            rowsf = {}
+            for k_, lab in (("revenue", "הכנסות"), ("operating_income", "רווח תפעולי"), ("net_income", "רווח נקי"),
+                            ("op_cash_flow", "תזרים תפעולי"), ("fcf", "תזרים חופשי"), ("cash", "מזומן"), ("debt", "חוב")):
+                if fin.get(k_):
+                    rowsf[lab] = {y[:4]: round(v / 1e9, 2) for y, v in fin[k_].items()}
+            if rowsf:
+                table(pd.DataFrame(rowsf).T)
+        fa = R.get("filing_analysis")
+        if fa:
+            st.markdown("### מהדוחות (10-K / 10-Q)")
+            st.write(f"**העסק:** {fa.get('business_summary', '')}")
+            st.write(f"**חפיר (moat):** {fa.get('moat', '')}")
+            st.write(f"**טון ההנהלה:** {fa.get('management_tone', '')}")
+            for title, key in (("מנועי צמיחה", "growth_drivers"), ("דגלים בחשבונאות", "accounting_flags"),
+                               ("נקודות מה-MD&A", "mdna_takeaways")):
+                if fa.get(key):
+                    st.write(f"**{title}:**")
+                    for x in fa[key]:
+                        st.write(f"- {x}")
+            if fa.get("risks_from_filing"):
+                st.write("**סיכונים מהדוח:**")
+                for x in fa["risks_from_filing"]:
+                    st.write(f"- {x.get('text')} ({x.get('section', '')})")
+        if R.get("web_notes"):
+            with st.expander("מחקר רשת של ה-AI (לא מאומת: בדוק במקורות)"):
+                st.write(R["web_notes"])
+                for s_ in R.get("sources", []):
+                    st.markdown(f"- [{s_.get('title') or s_['uri']}]({s_['uri']})")
+        if R.get("filings"):
+            with st.expander("דוחות שנקראו"):
+                for f_ in R["filings"]:
+                    st.markdown(f"- {f_['form']} מתאריך {f_['filed']}: [קישור ל-SEC]({f_['url']})")
+
+# ---------------------------------------------------------------- discovery
+with tD:
+    st.caption("המערכת סורקת בעצמה את כל החברות הרשומות בבורסות (כולל קטנות מאוד), מסננת לפי דוחות ושוק, "
+               "חוקרת לעומק את המובילות, ומקדמת למעקב יומי את אלה שנראות אטרקטיביות. 🔎 = נמצאה על ידי המערכת.")
+    st.warning("מניות קטנות מסוכנות יותר: נזילות נמוכה, תנודתיות גבוהה, ופחות מידע. גם סינון טוב מוצא 'זולות מסיבה'. "
+               "הסכומים המוצעים להן מוקטנים אוטומטית. בדוק כל אחת בעצמך לפני שמשקיעים.")
+    pk = picks.load()
+    st.subheader("מניות שהמערכת מצאה ועוקבת אחריהן")
+    if pk:
+        table(pd.DataFrame([{"מניה": p["ticker"], "חברה": p.get("name"), "עמדה": STANCE_HE.get(p.get("stance"), "-"),
+                             "ציון": p.get("score"), "שווי שוק ($M)": round((p.get("mcap") or 0) / 1e6),
+                             "מאז": p.get("since"), "תזה": p.get("reason"), "דגלים": "; ".join(p.get("flags", []))} for p in pk]))
+    else:
+        st.info("עדיין לא קודמה אף מניה. מניה מקודמת אחרי מחקר עמוק שמסיק שהיא 'אטרקטיבית' (ראה את הרשימה למטה).")
+    disc = load_json("discovery.json")
+    if not disc:
+        st.info("עדיין לא רצה סריקה. ב-GitHub: Actions, weekly-discovery, Run workflow.")
+    else:
+        m = disc.get("meta", {})
+        c = st.columns(4)
+        c[0].metric("חברות שנסרקו", m.get("universe"))
+        c[1].metric("עם נתונים פיננסיים", m.get("fundamentals"))
+        c[2].metric("אחרי סינון דוחות", m.get("candidates"))
+        c[3].metric("ברשימה המובילה", m.get("shortlist"))
+        st.caption(f"סריקה מתאריך {disc.get('date')} | שנת דוחות {m.get('year')} | קריטריונים: {disc.get('criteria')}")
+        sl = disc.get("shortlist", [])
+        if sl:
+            lo = int(min(r["mcap"] for r in sl) / 1e6)
+            hi = int(max(r["mcap"] for r in sl) / 1e6) + 1
+            rng_ = st.slider("טווח שווי שוק ($M)", lo, hi, (lo, hi)) if hi > lo else (lo, hi)
+            rows_ = []
+            for r in sl:
+                if not rng_[0] <= r["mcap"] / 1e6 <= rng_[1]:
+                    continue
+                rs_ = (research_all.get(r["ticker"]) or {}).get("ai") or {}
+                rows_.append({"מניה": r["ticker"], "חברה": r["name"], "ציון": r["score"],
+                              "שווי שוק ($M)": round(r["mcap"] / 1e6), "מחיר": r["price"],
+                              "צמיחת הכנסות": pct(r.get("rev_growth"), 0), "FCF yield": pct(r.get("fcf_yield")),
+                              "P/S": r.get("ps"), "P/E": r.get("pe"), "6 חודשים": pct(r.get("ret_6m"), 0),
+                              "מחקר עמוק": STANCE_HE.get(rs_.get("stance"), "טרם נחקרה"),
+                              "דגלים": "; ".join(r.get("flags", []))})
+            table(pd.DataFrame(rows_))
+            st.caption("הציון: שווי 30%, איכות 30%, צמיחה 25%, מומנטום 15%, פחות קנסות לדילול, חוב ותזרים שלילי. "
+                       "זו היוריסטיקה שלא הותאמה, והכיול יבדוק אם היא מנבאת. לתיק המחקר המלא עבור ללשונית 'מחקר עמוק'.")
 
 # ---------------------------------------------------------------- charts
 with t2:
@@ -351,6 +509,15 @@ def build_context() -> str:
         if r.get("reason"):
             line += f", הערה: {r['reason']}"
         lines.append(line)
+    for p_ in picks.load():
+        lines.append(f"מניה שהמערכת גילתה {p_['ticker']} ({p_.get('name')}): עמדה={p_.get('stance')}, ציון={p_.get('score')}, "
+                     f"שווי שוק={p_.get('mcap')}, דגלים={p_.get('flags')}")
+    for tk_, R_ in research_all.items():
+        ai_, v_ = R_.get("ai") or {}, R_.get("valuation") or {}
+        if ai_:
+            lines.append(f"מחקר עמוק {tk_} ({R_.get('date')}): עמדה={ai_.get('stance')}, סטטוס תזה={ai_.get('thesis_status')}, "
+                         f"מרווח ביטחון DCF={v_.get('margin_of_safety_base')}, תזה: {str(ai_.get('thesis'))[:300]}, "
+                         f"kill: {ai_.get('kill_criteria')}")
     for e in events_now.get("events", [])[:15]:
         lines.append(f"אירוע ({e['type']}, {e['importance']}): {e['headline']} | עולים: {e['sectors_up']} יורדים: {e['sectors_down']}")
     return "\n".join(lines)[:14000]

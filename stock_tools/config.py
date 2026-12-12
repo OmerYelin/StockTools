@@ -33,3 +33,17 @@ MIN_AVG_DOLLAR_VOLUME = 5_000_000
 EARNINGS_BLOCK_DAYS = 5
 
 OUTPUT_DIR = (os.getenv("OUTPUT_DIR") or "output")
+
+# Deep research
+RESEARCH_MAX = int(os.getenv("RESEARCH_MAX") or 3)        # stocks researched per weekly run
+RESEARCH_MAX_AGE_DAYS = int(os.getenv("RESEARCH_MAX_AGE_DAYS") or 30)
+
+# Discovery (finding NEW stocks from the whole market)
+DISCOVERY_EXCHANGES = [x.strip() for x in (os.getenv("DISCOVERY_EXCHANGES") or "Nasdaq,NYSE,NYSE American").split(",") if x.strip()]
+MIN_MCAP = _f("MIN_MCAP", 30e6)             # tiny stocks allowed, but not shells
+MAX_MCAP = _f("MAX_MCAP", 20e9)             # focus on small/mid caps (the big ones are on your watchlist)
+MIN_REVENUE = _f("MIN_REVENUE", 10e6)
+DISCOVERY_MIN_ADV = _f("DISCOVERY_MIN_ADV", 300000)   # min average daily $ volume (tradability)
+DISCOVERY_SHORTLIST = int(os.getenv("DISCOVERY_SHORTLIST") or 30)
+DISCOVERY_RESEARCH_MAX = int(os.getenv("DISCOVERY_RESEARCH_MAX") or 2)   # deep AI dives per weekly run
+DISCOVERY_PICKS_MAX = int(os.getenv("DISCOVERY_PICKS_MAX") or 8)         # max discovered stocks tracked daily
