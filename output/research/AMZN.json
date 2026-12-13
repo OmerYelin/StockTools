@@ -1,0 +1,256 @@
+{
+  "ticker": "AMZN",
+  "date": "2026-12-13",
+  "price": 252.39,
+  "sector": "Consumer Cyclical",
+  "company": "AMAZON COM INC",
+  "cik": "0001018724",
+  "filings": [
+    {
+      "form": "10-Q",
+      "filed": "2026-10-30",
+      "report_date": "2026-09-30",
+      "accession": "0001018724-26-000040",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-07-31",
+      "report_date": "2026-06-30",
+      "accession": "0001018724-26-000026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-04-30",
+      "report_date": "2026-03-31",
+      "accession": "0001018724-26-000014",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-02-06",
+      "report_date": "2025-12-31",
+      "accession": "0001018724-26-000004",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+    }
+  ],
+  "last_accession": "0001018724-26-000040",
+  "financials": {
+    "years": [
+      "2020-12-31",
+      "2021-12-31",
+      "2022-12-31",
+      "2023-12-31",
+      "2024-12-31",
+      "2025-12-31"
+    ],
+    "revenue": {
+      "2020-12-31": 386064000000,
+      "2021-12-31": 469822000000,
+      "2022-12-31": 513983000000,
+      "2023-12-31": 574785000000,
+      "2024-12-31": 637959000000,
+      "2025-12-31": 716924000000
+    },
+    "gross_profit": {},
+    "operating_income": {
+      "2020-12-31": 22899000000,
+      "2021-12-31": 24879000000,
+      "2022-12-31": 12248000000,
+      "2023-12-31": 36852000000,
+      "2024-12-31": 68593000000,
+      "2025-12-31": 79975000000
+    },
+    "net_income": {
+      "2020-12-31": 21331000000,
+      "2021-12-31": 33364000000,
+      "2022-12-31": -2722000000,
+      "2023-12-31": 30425000000,
+      "2024-12-31": 59248000000,
+      "2025-12-31": 77670000000
+    },
+    "op_cash_flow": {
+      "2020-12-31": 66064000000,
+      "2021-12-31": 46327000000,
+      "2022-12-31": 46752000000,
+      "2023-12-31": 84946000000,
+      "2024-12-31": 115877000000,
+      "2025-12-31": 139514000000
+    },
+    "capex": {
+      "2020-12-31": 40140000000,
+      "2021-12-31": 61053000000,
+      "2022-12-31": 63645000000,
+      "2023-12-31": 52729000000,
+      "2024-12-31": 82999000000,
+      "2025-12-31": 131819000000
+    },
+    "eps_diluted": {
+      "2020-12-31": 2.09,
+      "2021-12-31": 3.24,
+      "2022-12-31": -0.27,
+      "2023-12-31": 2.9,
+      "2024-12-31": 5.53,
+      "2025-12-31": 7.17
+    },
+    "shares_diluted": {
+      "2020-12-31": 10198000000,
+      "2021-12-31": 10296000000,
+      "2022-12-31": 10189000000,
+      "2023-12-31": 10492000000,
+      "2024-12-31": 10721000000,
+      "2025-12-31": 10827000000
+    },
+    "cash": {
+      "2020-12-31": 42122000000,
+      "2021-12-31": 36220000000,
+      "2022-12-31": 53888000000,
+      "2023-12-31": 73387000000,
+      "2024-12-31": 78779000000,
+      "2025-12-31": 86810000000
+    },
+    "debt": {
+      "2020-12-31": 33174000000,
+      "2021-12-31": 50553000000,
+      "2022-12-31": 70542000000,
+      "2023-12-31": 67182000000,
+      "2024-12-31": 58000000000,
+      "2025-12-31": 68836000000
+    },
+    "equity": {
+      "2020-12-31": 93404000000,
+      "2021-12-31": 138245000000,
+      "2022-12-31": 146043000000,
+      "2023-12-31": 201875000000,
+      "2024-12-31": 285970000000,
+      "2025-12-31": 411065000000
+    },
+    "fcf": {
+      "2020-12-31": 25924000000,
+      "2021-12-31": -14726000000,
+      "2022-12-31": -16893000000,
+      "2023-12-31": 32217000000,
+      "2024-12-31": 32878000000,
+      "2025-12-31": 7695000000
+    }
+  },
+  "valuation": {
+    "price": 252.39,
+    "notes": [
+      "DCF רגיש מאוד להנחות: להתייחס לטווח ולא למספר בודד."
+    ],
+    "rev_cagr": 0.11143723551067208,
+    "fcf_yield": 0.0028159720750423954,
+    "pe": 35.20083682008368,
+    "ps": 3.811598621332247,
+    "dcf": {
+      "low": {
+        "growth": 0.0557,
+        "discount_rate": 0.11,
+        "value_per_share": 32.2
+      },
+      "base": {
+        "growth": 0.1114,
+        "discount_rate": 0.1,
+        "value_per_share": 45.04
+      },
+      "high": {
+        "growth": 0.1449,
+        "discount_rate": 0.09,
+        "value_per_share": 59.31
+      }
+    },
+    "margin_of_safety_base": -0.8215460200483379,
+    "assumptions": "FCF בסיס 24.26B$ (ממוצע 3 שנים), מניות 10827M, מזומן-חוב 18.0B$, צמיחה דועכת ל-2.5% ב-10 שנים, היוון 9%/10%/11%."
+  },
+  "web_notes": "",
+  "sources": [],
+  "filing_analysis": {
+    "business_summary": "Amazon.com, Inc. is a global technology and retail company organized into three segments: North America, International, and Amazon Web Services (AWS). It serves consumers through online and physical stores, proprietary electronic devices, and subscription services such as Amazon Prime. The company also offers programs for third-party sellers, cloud computing and AI/ML technology services via AWS, creator publishing platforms, and digital advertising services.",
+    "moat": "Intellectual property including trademarks, patents, copyrights, trade secrets, and proprietary technologies, alongside an extensive global fulfillment and customer service network; however, the filing notes intense competition and low barriers to entry facilitated by the internet and artificial intelligence.",
+    "growth_drivers": [
+      "Expansion of AWS cloud computing, storage, database, analytics, and artificial intelligence/machine learning services",
+      "International expansion of physical, e-commerce, and cloud operations",
+      "Growth of subscription services, including Amazon Prime delivery and digital media benefits",
+      "Advertising services for sellers, vendors, publishers, and authors",
+      "Development and adoption of automation, artificial intelligence, and new electronic devices"
+    ],
+    "risks_from_filing": [
+      {
+        "text": "Our businesses are rapidly evolving and intensely competitive, and we have many competitors across geographies, including cross-border competition, and in different industries, including physical, e-commerce, and omnichannel retail, e-commerce services, web and infrastructure computing services, electronic devices, digital content, advertising, grocery, healthcare, communications, and transportation and logistics services.",
+        "section": "Item 1A"
+      },
+      {
+        "text": "Profitability or other intended benefits, if any, in our newer activities (including development and adoption of automation, artificial intelligence, and machine learning technologies for customer and internal use), may not meet our expectations, and we may not be successful enough in these newer activities to recoup our investments in them, which investments are often significant. Failure to realize the benefits of amounts we invest in new technologies, products, or services could result in the value of those investments being written down or written off.",
+        "section": "Item 1A"
+      },
+      {
+        "text": "Our international activities are significant to our revenues and profits, and we plan to further expand internationally. In certain international market segments, we have relatively little operating experience and may not benefit from any first-to-market advantages or otherwise succeed.",
+        "section": "Item 1A"
+      },
+      {
+        "text": "The People’s Republic of China ('PRC') and India regulate Amazon’s and its affiliates’ businesses and operations in country through regulations and license requirements that may restrict (i) foreign investment in and operation of the internet, IT infrastructure, data centers, retail, delivery, and other sectors, (ii) internet content, and (iii) the sale of media and other products and services.",
+        "section": "Item 1A"
+      }
+    ],
+    "accounting_flags": [
+      "Large non-operating upward valuation adjustments of $62.85 billion in the nine months ended September 30, 2026 relating to equity investments in private companies, primarily nonvoting preferred stock in Anthropic, PBC.",
+      "Significant increase in long-term debt from $65.65 billion at December 31, 2025 to $173.13 billion at September 30, 2026, with proceeds from long-term debt of $115.10 billion during the nine months ended September 30, 2026.",
+      "Substantial increase in 'Other assets' on the balance sheet from $122.61 billion at December 31, 2025 to $358.78 billion at September 30, 2026.",
+      "Consolidation of variable interest entities (VIEs) where the company is deemed the primary beneficiary, including entities in India, healthcare services, and video content production.",
+      "Energy contracts to secure electricity supply extending up to 20 years accounted for as derivative instruments measured at fair value."
+    ],
+    "mdna_takeaways": [
+      "Item 7 MD&A narrative was omitted from the 10-K excerpt and Item 2 MD&A narrative was omitted from the 10-Q excerpt; only financial statements were supplied.",
+      "Total net sales increased to $584.07 billion for the nine months ended September 30, 2026 compared to $503.54 billion for the nine months ended September 30, 2025.",
+      "Operating income expanded from $55.00 billion to $79.39 billion for the nine months ended September 30, 2026.",
+      "Net income more than doubled to $113.59 billion for the nine months ended September 30, 2026, heavily impacted by $68.36 billion in net other non-operating income.",
+      "Purchases of property and equipment escalated significantly to $175.67 billion for the nine months ended September 30, 2026 compared to $92.30 billion in the prior period."
+    ],
+    "management_tone": "neutral",
+    "missing": [
+      "Form 10-K Item 7 Management's Discussion and Analysis narrative text is entirely missing (replaced by the table of contents and Item 1 text).",
+      "Form 10-Q Item 2 Management's Discussion and Analysis narrative text is missing (only Item 1 financial statements are provided).",
+      "Item 8 Note 10 Segment Information net sales breakdown details.",
+      "The remaining portions of Item 1A Risk Factors (the section cuts off during the discussion of Indian and Chinese legal risks)."
+    ]
+  },
+  "ai": {
+    "stance": "expensive",
+    "confidence": "Medium",
+    "horizon": "medium",
+    "thesis": "Amazon continues to show top-line growth and operating scale across AWS, advertising, and retail, with revenue reaching $716.92B and operating income reaching $79.97B in 2025. However, free cash flow collapsed to $7.70B in 2025 (FCF yield of 0.28%) due to massive capital expenditure, which further escalated to $175.67B in 9M 2026 alongside a substantial surge in long-term debt. Trading at $252.39 with a P/E of 35.20 and an 82% premium over DCF base fair value ($45.04), the market prices in perfection and aggressive future cash generation while underwriting severe capital intensity and execution risk.",
+    "bull": [
+      "AWS and digital advertising provide high-margin growth vectors with durable structural tailwinds.",
+      "Operating cash flow remains robust, expanding to $139.51B in 2025 and supporting internal funding for massive infrastructure.",
+      "Strategic equity stakes (such as in Anthropic) generated large unrealized upward valuation adjustments, showing upside in AI ecosystem positioning."
+    ],
+    "bear": [
+      "Severe capital expenditure pressure collapsed annual FCF to $7.70B in 2025, yielding an ultra-thin FCF yield of 0.28%.",
+      "Balance sheet risk is increasing, marked by proceeds of $115.10B in long-term debt during 9M 2026 and total long-term debt reaching $173.13B.",
+      "DCF model shows a base-case value of $45.04 (high of $59.31), implying a negative 82% margin of safety against the current $252.39 market price.",
+      "Item 1A warns that investments in AI, automation, and infrastructure may fail to generate expected profitability or recoup massive capital deployed."
+    ],
+    "priced_in": "The market prices in seamless monetization of hyper-scale AI/infrastructure investments, sustained double-digit revenue expansion, and an eventual rebound in free cash flow margins well beyond historical levels.",
+    "valuation_comment": "At $252.39, AMZN trades at 35.20x P/E and 3.81x P/S. The 3-stage DCF yields a range of $32.20 (low) to $59.31 (high) with a base value of $45.04, reflecting a base margin of safety of -82.15%. A key limitation of the DCF model is its reliance on historical average FCF ($24.26B), which is heavily penalized by Amazon's cyclical infrastructure capex cycles, potentially understating long-term steady-state cash generation.",
+    "kill_criteria": [
+      "Consolidated revenue growth decelerating below 7% annually.",
+      "Failure of operating cash flow to cover annual purchases of property and equipment, resulting in multi-year structural negative FCF.",
+      "Impairment or write-down of aggressive private equity valuations or AI-related infrastructure assets.",
+      "Total debt-to-operating cash flow deteriorating persistently above 2.0x without clear FCF conversion."
+    ],
+    "watch_items": [
+      "Capital expenditure run-rate and property/equipment additions in upcoming 10-Q filings.",
+      "Net operating cash flow conversion and FCF recovery from the $7.70B 2025 low.",
+      "Details on long-term debt issuance terms, interest expense burden, and leverage covenants.",
+      "Disclosure of full MD&A segment operating performance once filed."
+    ],
+    "what_would_make_me_wrong": "A rapid tapering of capex leading to an immediate inflection in FCF toward $100B+, combined with accelerating high-margin AWS and advertising revenue that justifies a premium multiple.",
+    "thesis_status": "new",
+    "status_reason": "Initial research coverage initiated based on SEC financial data and valuation model."
+  },
+  "errors": [
+    "web research: web research disabled (WEB_RESEARCH=0)"
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "ticker": "AAPL",
+  "date": "2026-12-13",
+  "price": 338.65,
+  "sector": "Technology",
+  "company": "Apple Inc.",
+  "cik": "0000320193",
+  "filings": [
+    {
+      "form": "10-K",
+      "filed": "2026-11-03",
+      "report_date": "2026-09-26",
+      "accession": "0000320193-26-000026",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-07-31",
+      "report_date": "2026-06-27",
+      "accession": "0000320193-26-000020",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-05-01",
+      "report_date": "2026-03-28",
+      "accession": "0000320193-26-000013",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-01-30",
+      "report_date": "2025-12-27",
+      "accession": "0000320193-26-000006",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000006/aapl-20251227.htm"
+    }
+  ],
+  "last_accession": "0000320193-26-000026",
+  "financials": {
+    "years": [
+      "2021-09-25",
+      "2022-09-24",
+      "2023-09-30",
+      "2024-09-28",
+      "2025-09-27",
+      "2026-09-26"
+    ],
+    "revenue": {
+      "2021-09-25": 365817000000,
+      "2022-09-24": 394328000000,
+      "2023-09-30": 383285000000,
+      "2024-09-28": 391035000000,
+      "2025-09-27": 416161000000,
+      "2026-09-26": 478834000000
+    },
+    "gross_profit": {
+      "2021-09-25": 152836000000,
+      "2022-09-24": 170782000000,
+      "2023-09-30": 169148000000,
+      "2024-09-28": 180683000000,
+      "2025-09-27": 195201000000,
+      "2026-09-26": 233602000000
+    },
+    "operating_income": {
+      "2021-09-25": 108949000000,
+      "2022-09-24": 119437000000,
+      "2023-09-30": 114301000000,
+      "2024-09-28": 123216000000,
+      "2025-09-27": 133050000000,
+      "2026-09-26": 158063000000
+    },
+    "net_income": {
+      "2021-09-25": 94680000000,
+      "2022-09-24": 99803000000,
+      "2023-09-30": 96995000000,
+      "2024-09-28": 93736000000,
+      "2025-09-27": 112010000000,
+      "2026-09-26": 132175000000
+    },
+    "op_cash_flow": {
+      "2021-09-25": 104038000000,
+      "2022-09-24": 122151000000,
+      "2023-09-30": 110543000000,
+      "2024-09-28": 118254000000,
+      "2025-09-27": 111482000000,
+      "2026-09-26": 145097000000
+    },
+    "capex": {
+      "2021-09-25": 11085000000,
+      "2022-09-24": 10708000000,
+      "2023-09-30": 10959000000,
+      "2024-09-28": 9447000000,
+      "2025-09-27": 12715000000,
+      "2026-09-26": 9041000000
+    },
+    "eps_diluted": {
+      "2021-09-25": 5.61,
+      "2022-09-24": 6.11,
+      "2023-09-30": 6.13,
+      "2024-09-28": 6.08,
+      "2025-09-27": 7.46,
+      "2026-09-26": 8.98
+    },
+    "shares_diluted": {
+      "2021-09-25": 16864919000,
+      "2022-09-24": 16325819000,
+      "2023-09-30": 15812547000,
+      "2024-09-28": 15408095000,
+      "2025-09-27": 15004697000,
+      "2026-09-26": 14720306000
+    },
+    "cash": {
+      "2021-09-25": 34940000000,
+      "2022-09-24": 23646000000,
+      "2023-09-30": 29965000000,
+      "2024-09-28": 29943000000,
+      "2025-09-27": 35934000000,
+      "2026-09-26": 36305000000
+    },
+    "debt": {
+      "2021-09-25": 109106000000,
+      "2022-09-24": 110087000000,
+      "2023-09-30": 105103000000,
+      "2024-09-28": 96662000000,
+      "2025-09-27": 90678000000,
+      "2026-09-26": 78114000000
+    },
+    "equity": {
+      "2021-09-25": 63090000000,
+      "2022-09-24": 50672000000,
+      "2023-09-30": 62146000000,
+      "2024-09-28": 56950000000,
+      "2025-09-27": 73733000000,
+      "2026-09-26": 112093000000
+    },
+    "fcf": {
+      "2021-09-25": 92953000000,
+      "2022-09-24": 111443000000,
+      "2023-09-30": 99584000000,
+      "2024-09-28": 108807000000,
+      "2025-09-27": 98767000000,
+      "2026-09-26": 136056000000
+    }
+  },
+  "valuation": {
+    "price": 338.65,
+    "notes": [
+      "DCF רגיש מאוד להנחות: להתייחס לטווח ולא למספר בודד."
+    ],
+    "rev_cagr": 0.04974022934310507,
+    "fcf_yield": 0.027292906080238453,
+    "pe": 37.71158129175946,
+    "ps": 10.41077205649557,
+    "peer_median_pe": 18.157234,
+    "pe_vs_peers": 1.0769452710561236,
+    "dcf": {
+      "low": {
+        "growth": 0.0249,
+        "discount_rate": 0.11,
+        "value_per_share": 90.94
+      },
+      "base": {
+        "growth": 0.0497,
+        "discount_rate": 0.1,
+        "value_per_share": 114.77
+      },
+      "high": {
+        "growth": 0.0647,
+        "discount_rate": 0.09,
+        "value_per_share": 141.8
+      }
+    },
+    "margin_of_safety_base": -0.6610955263546434,
+    "assumptions": "FCF בסיס 114.54B$ (ממוצע 3 שנים), מניות 14720M, מזומן-חוב -41.8B$, צמיחה דועכת ל-2.5% ב-10 שנים, היוון 9%/10%/11%."
+  },
+  "web_notes": "",
+  "sources": [],
+  "filing_analysis": {
+    "business_summary": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories, and sells a variety of related services. Its product lineup includes the iPhone, Mac, iPad, Apple Watch, and Apple Vision Pro, alongside service offerings such as AppleCare, Cloud Services, advertising, and digital content platforms like the App Store. The company sells its offerings through direct retail and online channels as well as indirect distribution channels across five reportable geographic segments.",
+    "moat": "An integrated end-to-end solution combining proprietary hardware, operating systems (iOS, macOS, watchOS, visionOS), software applications, and services, supported by a broad global portfolio of intellectual property rights.",
+    "growth_drivers": [
+      "Introduction and expansion of artificial intelligence technologies, infrastructure, and features, including Apple Intelligence and Siri AI",
+      "Expansion of market opportunities across smartphones, personal computers, tablets, wearables, and accessories",
+      "Growth in subscription-based digital content and services, including App Store, Apple Music, Apple TV, AppleCare, and Cloud Services"
+    ],
+    "risks_from_filing": [
+      {
+        "text": "The Company’s operations and performance depend significantly on global and regional economic conditions.",
+        "section": "Item 1A"
+      }
+    ],
+    "accounting_flags": [
+      "Certain prior period amounts in the condensed consolidated financial statements were reclassified to conform to the current period's presentation."
+    ],
+    "mdna_takeaways": [
+      "Total net sales increased to $109.4 billion for the three months ended June 27, 2026, compared to $94.0 billion in the prior-year quarter, led by growth in iPhone net sales from $44.6 billion to $54.3 billion.",
+      "Nine-month net income grew to $101.5 billion in fiscal 2026 from $84.5 billion in fiscal 2025.",
+      "Operating cash flow reached $117.0 billion for the first nine months of fiscal 2026, with $62.1 billion used for common stock repurchases."
+    ],
+    "management_tone": "cautious",
+    "missing": [
+      "Complete Item 1A Risk Factors text (truncated after the opening section)",
+      "Item 7 Management's Discussion and Analysis narrative from the Form 10-K",
+      "Item 2 Management's Discussion and Analysis narrative from the Form 10-Q (only financial statements and notes were provided)"
+    ]
+  },
+  "ai": {
+    "stance": "expensive",
+    "confidence": "Medium",
+    "horizon": "medium",
+    "thesis": "Apple operates an exceptional business model centered on its tightly integrated hardware, operating system, and high-margin services ecosystem. While financial performance remains robust with fiscal 2026 revenue reaching $478.83B and free cash flow expanding to $136.06B, the current valuation reflects extreme optimism. At $338.65 per share, the stock trades at 37.7x earnings—more than double the peer median P/E of 18.16x—and well above DCF-derived intrinsic values. With historical top-line CAGR around 5.0% and an FCF yield of just 2.73%, the risk/reward skew is unfavorable at current price levels.",
+    "bull": [
+      "Continued expansion and monetization of high-margin services (App Store, Cloud Services, Apple Music, AppleCare).",
+      "Adoption of Apple Intelligence and hardware upgrades driving an accelerated replacement cycle across iPhone and Mac lineups.",
+      "Unrivaled cash flow generation ($136.06B FCF in 2026) supporting ongoing aggressive share repurchases and balance sheet deleveraging."
+    ],
+    "bear": [
+      "Substantial valuation premium with a P/E of 37.71 vs. peer median of 18.16 and P/S exceeding 10.4x.",
+      "DCF base case valuation of $114.77 implies a negative margin of safety of approximately -66.1%.",
+      "Dependence on global consumer macroeconomic conditions and potential hardware upgrade saturation."
+    ],
+    "priced_in": "The current price of $338.65 implies accelerated, double-digit multi-year earnings growth and sustained market share expansion driven by AI integration, far exceeding the company's historical 5-year revenue CAGR of ~4.97%.",
+    "valuation_comment": "The valuation appears stretched across multiple metrics: the DCF model yields a fair value range between $90.94 (bear, 2.5% growth, 11% WACC) and $141.80 (bull, 6.5% growth, 9% WACC), with the base case at $114.77 indicating a -66.1% margin of safety. AAPL's P/E of 37.71 is at a 107.7% premium relative to the peer median (18.16). While Apple warrants a quality premium due to its ecosystem moat, standard DCF models may underestimate long-term pricing power and terminal cash returns, though not sufficiently to close the gap to $338.65.",
+    "kill_criteria": [
+      "Sustained deceleration of Services revenue growth below 5% year-over-year.",
+      "Operating margin compression below 25% due to hardware cost escalation or regulatory headwinds.",
+      "Free cash flow falling below $95B annually over a rolling two-year period."
+    ],
+    "watch_items": [
+      "iPhone revenue trajectory following major product and Apple Intelligence rollouts.",
+      "Services segment revenue growth and gross margin sustainability.",
+      "Capital allocation pacing, specifically quarterly common stock repurchase volumes."
+    ],
+    "what_would_make_me_wrong": "An unprecedented supercycle driven by Apple Intelligence that accelerates revenue growth well above 12-15% annually while structurally expanding operating margins past 35%.",
+    "thesis_status": "new",
+    "status_reason": "Initial research coverage established based on SEC financial data and valuation model."
+  },
+  "errors": [
+    "web research: web research disabled (WEB_RESEARCH=0)"
+  ]
+}

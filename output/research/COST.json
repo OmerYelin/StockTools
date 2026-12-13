@@ -1,0 +1,237 @@
+{
+  "ticker": "COST",
+  "date": "2026-12-13",
+  "price": 1048.88,
+  "sector": "Consumer Defensive",
+  "company": "COSTCO WHOLESALE CORP /NEW",
+  "cik": "0000909832",
+  "filings": [
+    {
+      "form": "10-K",
+      "filed": "2026-10-07",
+      "report_date": "2026-08-30",
+      "accession": "0000909832-26-000093",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-06-03",
+      "report_date": "2026-05-10",
+      "accession": "0000909832-26-000051",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000051/cost-20260510.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-03-11",
+      "report_date": "2026-02-15",
+      "accession": "0000909832-26-000029",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000029/cost-20260215.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2025-12-17",
+      "report_date": "2025-11-23",
+      "accession": "0000909832-25-000169",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000169/cost-20251123.htm"
+    }
+  ],
+  "last_accession": "0000909832-26-000093",
+  "financials": {
+    "years": [
+      "2021-08-29",
+      "2022-08-28",
+      "2023-09-03",
+      "2024-09-01",
+      "2025-08-31",
+      "2026-08-30"
+    ],
+    "revenue": {
+      "2021-08-29": 195929000000,
+      "2022-08-28": 226954000000,
+      "2023-09-03": 242290000000,
+      "2024-09-01": 254453000000,
+      "2025-08-31": 275235000000,
+      "2026-08-30": 303154000000
+    },
+    "gross_profit": {},
+    "operating_income": {
+      "2021-08-29": 6708000000,
+      "2022-08-28": 7793000000,
+      "2023-09-03": 8114000000,
+      "2024-09-01": 9285000000,
+      "2025-08-31": 10383000000,
+      "2026-08-30": 11685000000
+    },
+    "net_income": {
+      "2021-08-29": 5007000000,
+      "2022-08-28": 5844000000,
+      "2023-09-03": 6292000000,
+      "2024-09-01": 7367000000,
+      "2025-08-31": 8099000000,
+      "2026-08-30": 9226000000
+    },
+    "op_cash_flow": {
+      "2021-08-29": 8958000000,
+      "2022-08-28": 7392000000,
+      "2023-09-03": 11068000000,
+      "2024-09-01": 11339000000,
+      "2025-08-31": 13335000000,
+      "2026-08-30": 15817000000
+    },
+    "capex": {
+      "2021-08-29": 3588000000,
+      "2022-08-28": 3891000000,
+      "2023-09-03": 4323000000,
+      "2024-09-01": 4710000000,
+      "2025-08-31": 5498000000,
+      "2026-08-30": 6435000000
+    },
+    "eps_diluted": {
+      "2021-08-29": 11.27,
+      "2022-08-28": 13.14,
+      "2023-09-03": 14.16,
+      "2024-09-01": 16.56,
+      "2025-08-31": 18.21,
+      "2026-08-30": 20.76
+    },
+    "shares_diluted": {
+      "2021-08-29": 444346000,
+      "2022-08-28": 444757000,
+      "2023-09-03": 444452000,
+      "2024-09-01": 444759000,
+      "2025-08-31": 444803000,
+      "2026-08-30": 444427000
+    },
+    "cash": {
+      "2021-08-29": 11258000000,
+      "2022-08-28": 10203000000,
+      "2023-09-03": 13700000000,
+      "2024-09-01": 9906000000,
+      "2025-08-31": 14161000000,
+      "2026-08-30": 20207000000
+    },
+    "debt": {
+      "2021-08-29": 7531000000,
+      "2022-08-28": 6484000000,
+      "2023-09-03": 5377000000,
+      "2024-09-01": 5794000000,
+      "2025-08-31": 5713000000,
+      "2026-08-30": 3914000000
+    },
+    "equity": {
+      "2021-08-29": 17564000000,
+      "2022-08-28": 20642000000,
+      "2023-09-03": 25058000000,
+      "2024-09-01": 23622000000,
+      "2025-08-31": 29164000000,
+      "2026-08-30": 35803000000
+    },
+    "fcf": {
+      "2021-08-29": 5370000000,
+      "2022-08-28": 3501000000,
+      "2023-09-03": 6745000000,
+      "2024-09-01": 6629000000,
+      "2025-08-31": 7837000000,
+      "2026-08-30": 9382000000
+    }
+  },
+  "valuation": {
+    "price": 1048.88,
+    "notes": [
+      "DCF רגיש מאוד להנחות: להתייחס לטווח ולא למספר בודד."
+    ],
+    "rev_cagr": 0.07505668815961197,
+    "fcf_yield": 0.0201265431511677,
+    "pe": 50.52408477842004,
+    "ps": 1.5376692762094515,
+    "dcf": {
+      "low": {
+        "growth": 0.0375,
+        "discount_rate": 0.11,
+        "value_per_share": 263.43
+      },
+      "base": {
+        "growth": 0.0751,
+        "discount_rate": 0.1,
+        "value_per_share": 336.1
+      },
+      "high": {
+        "growth": 0.0976,
+        "discount_rate": 0.09,
+        "value_per_share": 417.03
+      }
+    },
+    "margin_of_safety_base": -0.6795629623979864,
+    "assumptions": "FCF בסיס 7.95B$ (ממוצע 3 שנים), מניות 444M, מזומן-חוב 16.3B$, צמיחה דועכת ל-2.5% ב-10 שנים, היוון 9%/10%/11%."
+  },
+  "web_notes": "",
+  "sources": [],
+  "filing_analysis": {
+    "business_summary": "Costco Wholesale Corporation operates a global network of membership warehouses and e-commerce sites based on offering low prices on a limited selection of branded and private-label products across diverse categories. Its model drives high sales volumes and rapid inventory turnover, allowing profitable operation at significantly lower gross margins than traditional retailers. In addition to core merchandise, the company provides warehouse ancillary services such as gasoline, pharmacy, optical, and food courts, as well as complementary travel and business delivery services.",
+    "moat": "High-barrier membership warehouse model characterized by massive purchasing power, high member renewal rates (92.3% in U.S./Canada, 89.8% worldwide), significant sales penetration from Executive members (75.2%), low shrinkage, and exclusive private-label brand equity (Kirkland Signature).",
+    "growth_drivers": [
+      "Continued warehouse footprint expansion worldwide (increasing from 890 warehouses in 2024 to 939 in 2026)",
+      "Growth in paid memberships and increasing penetration of higher-tier Executive memberships",
+      "Expansion of digitally-enabled sales, e-commerce platforms, and ancillary services such as gasoline stations and Costco Travel",
+      "Increased sales penetration and product development of high-margin Kirkland Signature private-label items"
+    ],
+    "risks_from_filing": [
+      {
+        "text": "High dependence on financial and operational performance of U.S. and Canadian operations (86% of net sales and 83% of operating income in 2026), and specifically California operations (26% of U.S. net sales in 2026).",
+        "section": "Item 1A"
+      },
+      {
+        "text": "Potential failure or challenges in implementing growth strategies, including expanding into new and existing markets, warehouse opening targets, cannibalization of existing locations, and integrating acquisitions.",
+        "section": "Item 1A"
+      }
+    ],
+    "accounting_flags": [
+      "Upcoming adoption and evaluation of FASB ASU 2023-09 (income tax rate reconciliation and taxes paid disclosures) and ASU 2024-03 (disaggregated disclosures of costs and expenses on the income statement)."
+    ],
+    "mdna_takeaways": [
+      "Net sales grew to $69,154 million for the 12 weeks ended May 10, 2026, compared to $61,965 million in the prior-year period.",
+      "Membership fee revenue grew from $1,240 million to $1,373 million for the 12-week period ended May 10, 2026.",
+      "Operating income rose to $2,815 million and net income grew to $2,192 million ($4.93 diluted EPS) for the third quarter of fiscal 2026.",
+      "Operating cash flow reached $11,133 million for the 36 weeks ended May 10, 2026, supporting capital expenditures of $4,228 million in additions to property and equipment."
+    ],
+    "management_tone": "neutral",
+    "missing": [
+      "Item 7 (MD&A discussion text) was truncated/omitted from both the 10-K and 10-Q excerpts, providing only the financial statement tables for the 10-Q and table-of-contents listings for the 10-K.",
+      "Item 1A (Risk Factors) full narrative text was cut off after the first two risks."
+    ]
+  },
+  "ai": {
+    "stance": "expensive",
+    "confidence": "Medium",
+    "horizon": "long",
+    "thesis": "Costco operates an elite global warehouse club model protected by vast purchasing scale, exclusive private-label brand equity, and industry-leading membership renewal rates (92.3% in U.S./Canada). However, at $1,048.88, the stock trades at an extreme valuation of 50.5x diluted earnings and a meager 2.0% FCF yield. Despite pristine balance sheet strength ($16.3B in net cash in 2026) and consistent mid-to-high single-digit revenue compounding, the current price sits over 200% above fundamental DCF estimates ($336.10 base value), offering no margin of safety.",
+    "bull": [
+      "Unrivaled customer loyalty with U.S./Canada membership renewal rates at 92.3% and Executive members driving 75.2% of sales.",
+      "Impeccable balance sheet health with cash expanding to $20.21B against only $3.91B in total debt in 2026.",
+      "Consistent warehouse network expansion from 890 units in 2024 to 939 in 2026 supporting reliable top-line and membership fee compounding."
+    ],
+    "bear": [
+      "Excessive valuation at 50.5x P/E and a 2.0% FCF yield, leaving zero margin of safety against potential multiple compression.",
+      "Severe geographic concentration risk, with the U.S. and Canada generating 86% of sales and California alone accounting for 26% of U.S. sales.",
+      "Base DCF intrinsic value of $336.10 indicates a negative 68.0% margin of safety relative to the current market price."
+    ],
+    "priced_in": "Uninterrupted double-digit EPS growth, flawless execution of warehouse expansion without store cannibalization, and sustained willingness by the market to value a mature retailer at a tech-like 50x multiple.",
+    "valuation_comment": "At $1,048.88, the stock trades far above the DCF valuation range of $263.43 (low, 11% discount rate, 3.75% growth) to $417.03 (high, 9% discount rate, 9.76% growth), with a base value of $336.10. While standard DCF models often fail to capture the premium commanded by Costco's recurring membership fee durability and reinvestment moat, the P/E of 50.5x remains historically and fundamentally stretched.",
+    "kill_criteria": [
+      "U.S./Canada membership renewal rate falling below 90.0% or worldwide renewal dropping below 87.0%.",
+      "Operating margin falling below 3.0% or operating income declining year-over-year.",
+      "Annual free cash flow contracting below $6.0B on an ongoing basis."
+    ],
+    "watch_items": [
+      "Quarterly membership fee revenue growth and Executive member mix progression.",
+      "Warehouse unit expansion pace toward the 939 target and cannibalization indicators in core U.S. markets.",
+      "Impact of adopting FASB ASU 2024-03 on disaggregated expense transparency."
+    ],
+    "what_would_make_me_wrong": "Costco successfully accelerates international expansion and digital/e-commerce penetration such that earnings compound well above 15% annually, justifying an enduring premium multiple.",
+    "thesis_status": "new",
+    "status_reason": "Initial research coverage initiated."
+  },
+  "errors": [
+    "web research: web research disabled (WEB_RESEARCH=0)"
+  ]
+}
