@@ -1,0 +1,194 @@
+{
+  "ticker": "JCAP",
+  "date": "2026-12-14",
+  "price": 19.03,
+  "sector": "Financial Services",
+  "company": "Jefferson Capital, Inc. / DE",
+  "cik": "0002046042",
+  "filings": [
+    {
+      "form": "10-Q",
+      "filed": "2026-11-12",
+      "report_date": "2026-09-30",
+      "accession": "0001104659-26-126267",
+      "url": "https://www.sec.gov/Archives/edgar/data/2046042/000110465926126267/jcap-20260930x10q.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-08-13",
+      "report_date": "2026-06-30",
+      "accession": "0001104659-26-095946",
+      "url": "https://www.sec.gov/Archives/edgar/data/2046042/000110465926095946/jcap-20260630x10q.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-05-14",
+      "report_date": "2026-03-31",
+      "accession": "0001104659-26-061206",
+      "url": "https://www.sec.gov/Archives/edgar/data/2046042/000110465926061206/jcap-20260331x10q.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-03-13",
+      "report_date": "2025-12-31",
+      "accession": "0001104659-26-027199",
+      "url": "https://www.sec.gov/Archives/edgar/data/2046042/000110465926027199/jcap-20251231x10k.htm"
+    }
+  ],
+  "last_accession": "0001104659-26-126267",
+  "financials": {
+    "years": [
+      "2023-12-31",
+      "2024-12-31",
+      "2025-12-31"
+    ],
+    "revenue": {
+      "2023-12-31": 323072000,
+      "2024-12-31": 433341000,
+      "2025-12-31": 613289000
+    },
+    "gross_profit": {},
+    "operating_income": {
+      "2023-12-31": 164051000,
+      "2024-12-31": 220267000,
+      "2025-12-31": 316495000
+    },
+    "net_income": {
+      "2023-12-31": 111519000,
+      "2024-12-31": 128891000,
+      "2025-12-31": 187965000
+    },
+    "op_cash_flow": {
+      "2023-12-31": 120219000,
+      "2024-12-31": 168209000,
+      "2025-12-31": 268813000
+    },
+    "capex": {},
+    "eps_diluted": {
+      "2025-12-31": 5.64
+    },
+    "shares_diluted": {
+      "2025-12-31": 30015000
+    },
+    "cash": {
+      "2023-12-31": 14371000,
+      "2024-12-31": 35506000,
+      "2025-12-31": 23231000
+    },
+    "debt": {
+      "2025-12-31": 1753800000
+    },
+    "equity": {
+      "2023-12-31": 303589000,
+      "2024-12-31": 382529000,
+      "2025-12-31": 476135000
+    },
+    "fcf": {
+      "2023-12-31": 120219000.0,
+      "2024-12-31": 168209000.0,
+      "2025-12-31": 268813000.0
+    }
+  },
+  "valuation": {
+    "price": 19.03,
+    "notes": [
+      "DCF על תזרים חופשי לא מתאים לבנקים/נדל\"ן: השתמש בהון עצמי ובמכפילים."
+    ],
+    "rev_cagr": 0.3777896801521472,
+    "fcf_yield": 0.4706229824306624,
+    "pe": 3.3741134751773054,
+    "ps": 0.9313479452590867,
+    "dcf": null
+  },
+  "web_notes": "",
+  "sources": [],
+  "filing_analysis": {
+    "business_summary": "Jefferson Capital, Inc. is a provider of debt recovery solutions and debt servicing across consumer receivables, including credit card, automotive, telecom, and utility debt. The company primarily acquires portfolios of nonperforming or charged-off consumer receivables at deep discounts to face value and works with individuals toward repayment and financial recovery. Operating across the United States, Canada, the United Kingdom, and Latin America, its core business lines are distressed nonperforming loan recovery and insolvency servicing.",
+    "moat": "Scale advantages, established qualification barriers, and proprietary behavioral/valuation models that allow accurate portfolio pricing and enable compliance with stringent regulatory demands that limit smaller competitors.",
+    "growth_drivers": [
+      "Increased deployment volume via forward flow contracts and spot market acquisitions of nonperforming loan portfolios.",
+      "Expansion into whole-portfolio transactions combining performing, delinquent, and charged-off accounts (e.g., Bluestem and Conn's acquisitions).",
+      "Geographic expansion and collection capabilities testing in international markets, particularly Latin America and the United Kingdom."
+    ],
+    "risks_from_filing": [
+      {
+        "text": "A deterioration in the economic or inflationary environment in the countries in which we operate could have an adverse effect on our business and results of operations.",
+        "section": "Item 1A"
+      },
+      {
+        "text": "We may not be able to continually replace our nonperforming loans with additional portfolios sufficient to operate efficiently and profitably, and/or we may not be able to purchase nonperforming loans at appropriate prices.",
+        "section": "Item 1A"
+      },
+      {
+        "text": "Our expected collections from the Conn’s Portfolio Purchase may not be realized, or our expenses from the full-time equivalents ('FTE') that were formerly employed by Conn’s may be higher than we anticipated, which may adversely impact our financial results.",
+        "section": "Item 1A"
+      },
+      {
+        "text": "We are dependent on our data gathering systems and proprietary consumer profiles, and if access to such data was lost or became public, our business could be materially and adversely affected.",
+        "section": "Item 1A"
+      },
+      {
+        "text": "The JCF Stockholders control us, and their interests may conflict with ours or yours in the future, including with respect to matters that involve corporate opportunities.",
+        "section": "Item 1A"
+      }
+    ],
+    "accounting_flags": [
+      "High client concentration: top five clients accounted for 45.2% of purchases in 2025, and credit card receivables are purchased from only two issuers.",
+      "Significant reliance on management estimates and proprietary behavioral models to calculate Estimated Remaining Collections (ERC) and value acquired portfolios.",
+      "Exposure to potential goodwill impairment and risk of inadequacy in loss contingency accruals."
+    ],
+    "mdna_takeaways": [
+      "Total Estimated Remaining Collections (ERC) increased 23.3% year-over-year to $3,610.8 million as of September 30, 2026, supported by $185.8 million from the Bluestem acquisition.",
+      "Deployments rose 37.3% to $619.9 million for the nine months ended September 30, 2026, compared to $451.5 million in the prior year period, driven by aggressive buying in the U.S. and Latin America.",
+      "Total collections expanded 23.4% to $929.9 million for the nine-month period ended September 30, 2026, with the Bluestem portfolio contributing $127.7 million to U.S. collections."
+    ],
+    "management_tone": "confident",
+    "missing": [
+      "Audited financial statements and supplemental data (Item 8).",
+      "Net income, operating expenses, and cash flow results from both the 10-K and 10-Q MD&A sections.",
+      "Full detailed text of Item 1A Risk Factors beyond the summary bullet points.",
+      "Debt balance, leverage ratios, and liquidity position details."
+    ]
+  },
+  "ai": {
+    "stance": "fair",
+    "confidence": "Low",
+    "horizon": "medium",
+    "thesis": "Jefferson Capital operates as a purchaser and servicer of nonperforming consumer debt, showing strong recent revenue growth from $0.32B in 2023 to $0.61B in 2025. However, this growth has been fueled by heavy balance sheet leverage, with debt standing at $1.75B against just $0.48B of equity and $0.02B in cash. While headline multiples appear remarkably low at a 3.4x P/E, this discount appropriately prices in severe customer concentration, reliance on subjective Estimated Remaining Collections (ERC) accounting, and macroeconomic risk facing consumer repayments. Missing audited statements and detailed liquidity disclosures reinforce a cautious stance.",
+    "bull": [
+      "Rapid top-line expansion with a 37.8% revenue CAGR over the 2023-2025 period and expanding collections across U.S. and Latin American markets.",
+      "Headline valuation appears deeply discounted at a 3.37x P/E and a 0.93x P/S multiple.",
+      "Demonstrated ability to source and scale large whole-portfolio acquisitions such as Bluestem and Conn's."
+    ],
+    "bear": [
+      "Substantial financial leverage with $1.75B in debt against only $0.02B in cash and $0.48B in equity, creating high vulnerability to refinancing terms and interest rates.",
+      "High client concentration risk, with the top five clients comprising 45.2% of purchases in 2025 and credit card portfolios sourced from only two issuers.",
+      "Earnings quality depends heavily on proprietary valuation models and management assumptions for Estimated Remaining Collections (ERC)."
+    ],
+    "priced_in": "Severe macro and regulatory overhang, potential consumer default stress, and significant refinancing risk stemming from high debt levels.",
+    "valuation_comment": "At a 3.37x P/E and 0.93x P/S, the market values JCAP at a typical distressed-debt buyer discount. DCF based on free cash flow is unreliable due to the balance sheet-heavy financial nature of debt buying; equity-based and net asset multiples are more appropriate. Valuation reflects legitimate leverage and asset-quality risks rather than clear mispricing.",
+    "kill_criteria": [
+      "Material downward revisions or impairments to Estimated Remaining Collections (ERC) exceeding 10%.",
+      "Loss of either of the two key credit card debt originators.",
+      "Liquidity shortfall or covenant violations on the $1.75B debt load."
+    ],
+    "watch_items": [
+      "Maturity schedule, interest costs, and covenant terms on the $1.75B debt balance once full Item 8 audited filings are available.",
+      "Collection yields and integration costs related to the Conn's and Bluestem portfolio purchases.",
+      "Purchasing volumes and pricing trends across forward flow contracts."
+    ],
+    "what_would_make_me_wrong": "Rapid organic de-leveraging through strong cash realization on acquired portfolios alongside diversification of debt purchase sources could warrant substantial multiple expansion.",
+    "thesis_status": "new",
+    "status_reason": "Initial research file established."
+  },
+  "errors": [
+    "web research: web research disabled (WEB_RESEARCH=0)"
+  ],
+  "discovery": {
+    "score": 69.3,
+    "flags": [
+      "מינוף גבוה"
+    ],
+    "mcap": 571185470.6097
+  }
+}

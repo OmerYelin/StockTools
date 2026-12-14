@@ -1,6 +1,6 @@
 {
   "ticker": "JXN",
-  "date": "2026-12-12",
+  "date": "2026-12-14",
   "price": 110.0,
   "sector": "Financial Services",
   "company": "Jackson Financial Inc.",
@@ -125,12 +125,74 @@
   },
   "web_notes": "",
   "sources": [],
-  "filing_analysis": null,
-  "ai": null,
+  "filing_analysis": {
+    "business_summary": "Jackson Financial Inc. is a U.S. retirement financial services company that offers a suite of retail annuities—including variable, registered index-linked (RILA), fixed index, fixed, and payout annuities—alongside institutional products and closed life and annuity blocks. The company generates revenue primarily from fee income, investment spread income, and insurance premiums across its operating segments. It administers roughly 82% of its in-force policies on an in-house platform and distributes products through independent broker-dealers, wirehouses, banks, and registered investment advisors.",
+    "moat": "A scalable, efficient in-house policy administration platform supporting approximately 82% of in-force policies with a low statutory operating expense-to-asset ratio of 27 basis points, combined with a leading distribution network and differentiated variable annuity features.",
+    "growth_drivers": [
+      "Demographic trends driven by an aging U.S. population transitioning into retirement",
+      "Expansion of RILA (registered index-linked annuities) and fixed index annuity sales",
+      "Favorable legislative reforms, including the SECURE Act and SECURE 2.0, expanding access to annuities within retirement plans",
+      "Growth in institutional product sales and third-party assets managed by PPM America"
+    ],
+    "risks_from_filing": [],
+    "accounting_flags": [
+      "Measurement of Market Risk Benefits (MRBs) at fair value using the attributed fee method and internally developed models with significant policyholder behavior assumptions",
+      "Uncertainty around Corporate Alternative Minimum Tax (CAMT) liability estimates, where forthcoming U.S. Treasury Final Regulations could materially change provisions",
+      "Subjective judgment and unobservable inputs required for fair value measurement and credit loss allowances on illiquid debt securities, ABS, RMBS, and mortgage loans",
+      "Reinsurance accounting judgment regarding whether contracts sufficiently transfer insurance risk rather than being treated as deposits",
+      "Reported net income volatility arising because hedging instruments do not directly offset GAAP market risk benefit liability movements"
+    ],
+    "mdna_takeaways": [
+      "Total retail annuity sales rose to $19.7 billion in 2025 (up from $17.8 billion in 2024), driven primarily by strong RILA and fixed index annuity growth.",
+      "Retail annuities net flows remained negative at $(10.8) billion in 2025 due to elevated variable annuity surrenders on mature policies exiting surrender charge periods with out-of-the-money guarantees.",
+      "Total AUM expanded to $351.1 billion at year-end 2025, supported by positive equity market performance and growth in institutional assets.",
+      "GAAP net income dropped to a loss of $(17) million in 2025 from $902 million in 2024, despite adjusted operating earnings increasing to $1,614 million from $1,443 million.",
+      "The Brooke Re captive reinsurance transaction executed in Q1 2024 helps moderate the impact of the statutory cash surrender value floor during rising equity or interest rate environments."
+    ],
+    "management_tone": "confident",
+    "missing": [
+      "Item 1A Risk Factors substantive disclosure text is omitted (only the table of contents entry is provided).",
+      "Full consolidated financial statements (balance sheet, income statement, cash flows, and notes) are not provided.",
+      "Segment-level operating results and quantitative quarterly performance from the Form 10-Q excerpt are truncated."
+    ]
+  },
+  "ai": {
+    "stance": "fair",
+    "confidence": "Medium",
+    "horizon": "medium",
+    "thesis": "Jackson Financial is a leading U.S. retirement annuity provider with an efficient, low-cost in-house policy administration platform and expanding sales in RILA and fixed index products. The business trades at a discount to book value (equity of $9.95B in 2025 against an implied market cap under $8B), reflecting substantial GAAP earnings volatility caused by Market Risk Benefit fair value adjustments and hedging mismatches. While adjusted operating earnings remained robust at $1.614B in 2025, persistent retail annuity net outflows of $(10.8)B and heavy reliance on captive reinsurance structure Brooke Re introduce structural uncertainty. At $110.0 per share, the risk-reward profile is balanced, warranting a neutral stance pending stabilization of net flows and regulatory clarity.",
+    "bull": [
+      "Total retail annuity sales expanded to $19.7B in 2025 from $17.8B in 2024, driven by strong adoption of RILA and fixed index annuities.",
+      "Efficient scalable in-house administration platform covers ~82% of in-force policies with a low statutory operating expense-to-asset ratio of 27 basis points.",
+      "Adjusted operating earnings grew from $1,443M in 2024 to $1,614M in 2025, while total AUM reached $351.1B supported by equity markets.",
+      "Strong balance sheet liquidity with $5.70B in cash against $2.03B in debt as of 2025."
+    ],
+    "bear": [
+      "Severe GAAP earnings volatility, with 2025 net income dropping to $0.03B (diluted EPS of -$0.24) due to non-economic mark-to-market and hedging timing mismatches on Market Risk Benefits.",
+      "Persistent negative retail annuity net flows of $(10.8)B in 2025 as legacy variable annuity policies exit surrender charge periods.",
+      "Accounting and regulatory complexity regarding captive reinsurance (Brooke Re) and potential exposure to Corporate Alternative Minimum Tax (CAMT) final rules.",
+      "Item 1A Risk Factors disclosure was omitted from the filing excerpts, limiting full visibility into operational and legal tail risks."
+    ],
+    "priced_in": "The current price of $110.0 reflects a low multiple of operating earnings and a discount to GAAP equity of $9.95B, pricing in continued retail net outflows and high quarterly GAAP net income swings.",
+    "valuation_comment": "Traditional free cash flow yield (73.5%) and DCF models are not meaningful or appropriate for life and annuity insurance institutions due to operating cash flow distortions from policyholder deposit flows. Trading at a P/S of 1.17 and below its 2025 book equity of $9.95B, the company appears statistically inexpensive on normalized earnings ($1.614B adjusted operating earnings), but valuation multiples remain depressed across peers due to MRB accounting noise and surrender risks.",
+    "kill_criteria": [
+      "Retail annuity net outflows accelerating beyond $(15)B annually.",
+      "Regulatory or accounting disallowance of statutory capital benefits derived from the Brooke Re captive reinsurance structure.",
+      "Material adverse changes or tax liabilities stemming from final U.S. Treasury CAMT regulations.",
+      "Total statutory operating expense ratio deteriorating significantly above 27 basis points."
+    ],
+    "watch_items": [
+      "Net retail flows and surrender volume trends in mature variable annuity blocks in upcoming 10-Q/10-K filings.",
+      "Impact of Brooke Re transactions on statutory capital and reserve requirements.",
+      "GAAP vs. adjusted operating earnings divergence resulting from Market Risk Benefits and derivative hedging movements.",
+      "Clarification and disclosure of complete Item 1A Risk Factors in future filings."
+    ],
+    "what_would_make_me_wrong": "An inflection of retail annuity flows into sustained positive territory alongside reduced GAAP net income volatility would demonstrate stronger franchise durability, making the current valuation multiple excessively cheap.",
+    "thesis_status": "new",
+    "status_reason": "Initial research coverage initiated based on SEC filings."
+  },
   "errors": [
-    "web research: Gemini failed: gemini-3.5-flash-lite: HTTP 429",
-    "filing analysis: No usable Gemini model left (quota exhausted or key problem)",
-    "synthesis: No usable Gemini model left (quota exhausted or key problem)"
+    "web research: web research disabled (WEB_RESEARCH=0)"
   ],
   "discovery": {
     "score": 74.7,

@@ -1,6 +1,6 @@
 {
   "ticker": "PLMR",
-  "date": "2026-12-12",
+  "date": "2026-12-14",
   "price": 163.18,
   "sector": "Financial Services",
   "company": "Palomar Holdings, Inc.",
@@ -134,12 +134,77 @@
   },
   "web_notes": "",
   "sources": [],
-  "filing_analysis": null,
-  "ai": null,
+  "filing_analysis": {
+    "business_summary": "Palomar Holdings, Inc. is a specialty property and casualty insurance company providing admitted and excess and surplus lines products to individuals and businesses across Earthquake, Casualty, Inland Marine and Other Property, Crop, and Fronting/Surety lines. The company leverages proprietary data analytics and automated underwriting platforms, such as its Palomar Automated Submission System (PASS), to price risks granularly. Its operations are distributed through retail agents, program administrators, wholesale brokers, and carrier partnerships, supported by a comprehensive reinsurance risk transfer program.",
+    "moat": "Proprietary analytics and automated technology platform (PASS) enabling granular geocode-level pricing, combined with state-approved admitted products that are difficult for competitors to replicate.",
+    "growth_drivers": [
+      "Expansion in existing specialty markets and gaining market share in underserved segments such as earthquake and commercial lines",
+      "Product line expansion into new and uncorrelated specialty offerings including Crop, E&S Casualty, Surety, and Environmental Liability",
+      "Strategic acquisitions to accelerate market entry and scale, such as Gray Surety (renamed Palomar Casualty & Surety Company), First Indemnity of America, and Advanced AgProtection",
+      "Fee income generation through quota share reinsurance treaties, fronting, and ceding commission arrangements"
+    ],
+    "risks_from_filing": [
+      {
+        "text": "The provided filing excerpt for Item 1A duplicates Item 1 (Business) text and omits the substantive Risk Factors disclosures.",
+        "section": "Item 1A"
+      }
+    ],
+    "accounting_flags": [
+      "Consolidation of Laulima Exchange as a variable interest entity (VIE) where the Company is the primary beneficiary",
+      "Significant increase in goodwill and intangible assets from $61.1 million to $228.4 million following acquisitions",
+      "Substantial expansion of accumulated other comprehensive loss from $(2.5) million to $(66.3) million due to net unrealized losses on available-for-sale securities",
+      "Incurrence of $315.0 million in total debt ($294.0 million net term loan and $21.0 million line of credit borrowings) to finance acquisitions"
+    ],
+    "mdna_takeaways": [
+      "Gross written premiums grew 32% to $2.03 billion for the nine months ended September 30, 2026, compared to $1.54 billion in the prior-year period.",
+      "Net income rose to $160.9 million for the nine months ended September 30, 2026, up from $140.9 million in the prior-year period.",
+      "Losses and loss adjustment expenses more than doubled to $337.7 million for the nine-month period ended September 30, 2026, compared to $157.7 million in the prior-year period.",
+      "Interest expense increased significantly to $13.2 million for the nine months ended September 30, 2026, reflecting debt incurred for the Gray Surety acquisition."
+    ],
+    "management_tone": "confident",
+    "missing": [
+      "Item 1A substantive risk factors (text duplicated Item 1 Business description)",
+      "Item 7 MD&A from the 10-K (text duplicated Item 1 Business description)",
+      "Detailed notes to the condensed consolidated financial statements in the 10-Q beyond Note 1"
+    ]
+  },
+  "ai": {
+    "stance": "fair",
+    "confidence": "Medium",
+    "horizon": "medium",
+    "thesis": "Palomar Holdings is a high-growth specialty property and casualty insurer leveraging proprietary automated underwriting (PASS) across earthquake, casualty, crop, and surety lines. The company has demonstrated exceptional top-line and earnings compounding, delivering a ~37% revenue CAGR from 2020 through 2025 with diluted EPS growing from $0.24 to $7.17. However, the business is transitioning into more casualty and acquisition-driven growth, which has introduced $315 million of funded debt, doubled loss and loss adjustment expenses, and elevated goodwill. At a P/E of 22.8x and a price-to-sales multiple above 5.1x—lofty for the P&C sector—the current valuation fairly balances outstanding operating momentum against increased underwriting volatility and balance sheet leverage.",
+    "bull": [
+      "Sustained organic and acquisition-driven revenue compounding with a 37.1% CAGR from 2020 ($0.17B) to 2025 ($0.88B).",
+      "Strong underwriting profitability and operating leverage driving 2025 diluted EPS to $7.17 and net income to $0.20B.",
+      "Diversification beyond core earthquake risk into uncorrelated specialty lines (Crop, E&S Casualty, Surety) supported by fronting and fee-generation treaties.",
+      "Proprietary tech-enabled risk selection and pricing platform (PASS) provides an operational advantage in granular admitted pricing."
+    ],
+    "bear": [
+      "Substantial increase in balance sheet risk with $315 million in debt incurred to finance acquisitions alongside a surge in goodwill/intangibles to $228.4 million.",
+      "Underwriting loss volatility is expanding, with losses and loss adjustment expenses more than doubling in 9M 2026 to $337.7 million.",
+      "High catastrophe exposure inherent in earthquake and specialty property lines, which can cause severe earnings drawdowns despite reinsurance programs.",
+      "Rich valuation for an insurer at ~22.8x earnings and a P/S of 5.1x, leaving little margin of safety for adverse reserve development."
+    ],
+    "priced_in": "The market prices in sustained 20%+ premium growth, pristine underwriting discipline in newly acquired casualty and surety books, and minimal catastrophic loss events impacting net retention.",
+    "valuation_comment": "Traditional DCF on free cash flow is omitted as standard cash flow modeling is unsuited for insurance balance sheets and statutory capital dynamics. At a price of $163.18, PLMR trades at a trailing P/E of 22.76x and a P/S of 5.12x. Relative to book value ($0.94B equity in 2025), PLMR trades at an elevated price-to-book multiple (~4.8x), reflecting its high ROE (~21%) but leaving the stock fully priced relative to historical specialty P&C peer medians.",
+    "kill_criteria": [
+      "Combined ratio deteriorating sustainably above 95% or significant adverse reserve development in newly acquired casualty/surety lines.",
+      "Material catastrophic loss event exhausting reinsurance tower attachments and impairing regulatory capital surplus.",
+      "Debt-to-equity ratio escalating further or interest coverage dropping below 5x due to rising debt service costs.",
+      "Organic gross written premium growth decelerating below 15% year-over-year."
+    ],
+    "watch_items": [
+      "Loss and loss adjustment expense ratio progression in casualty and crop segments.",
+      "Integration progress and earnings accretion from Gray Surety and Advanced AgProtection.",
+      "Accumulated other comprehensive loss trend and unrealized losses on the available-for-sale fixed income portfolio.",
+      "Debt paydown pace on the $294 million net term loan and credit facility borrowings."
+    ],
+    "what_would_make_me_wrong": "Underwriting margins could expand further if casualty diversification smooths loss volatility while reinsurance cessions generate superior fee income, justifying multiple expansion above 25x earnings.",
+    "thesis_status": "new",
+    "status_reason": "Initial research file initiated based on 2020-2025 financial disclosures and recent SEC filings."
+  },
   "errors": [
-    "web research: Gemini failed: gemini-3.5-flash-lite: HTTP 429",
-    "filing analysis: No usable Gemini model left (quota exhausted or key problem)",
-    "synthesis: No usable Gemini model left (quota exhausted or key problem)"
+    "web research: web research disabled (WEB_RESEARCH=0)"
   ],
   "discovery": {
     "score": 71.6,

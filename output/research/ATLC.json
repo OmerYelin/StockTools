@@ -1,6 +1,6 @@
 {
   "ticker": "ATLC",
-  "date": "2026-12-12",
+  "date": "2026-12-14",
   "price": 77.57,
   "sector": "Financial Services",
   "company": "Atlanticus Holdings Corp",
@@ -126,15 +126,101 @@
   },
   "web_notes": "",
   "sources": [],
-  "filing_analysis": null,
-  "ai": null,
+  "filing_analysis": {
+    "business_summary": "Atlanticus Holdings Corporation is a financial technology company that enables bank partners to provide credit solutions—including private label and general purpose credit cards—to underserved consumers who typically have FICO scores below 700. Operating primarily through its Credit as a Service (CaaS) and Auto Finance segments, Atlanticus acts as a program manager providing underwriting technology, analytics, customer servicing, and loan administration. The company purchases the consumer receivables originated by its bank partners and generates revenue through finance charges, fees, and retail merchant fees.",
+    "moat": "Proprietary predictive analytics and machine learning decisioning platform supported by infrastructure and data developed over 30 years servicing $50 billion in consumer loans, along with established bank partner integrations.",
+    "growth_drivers": [
+      "Acquisition of Mercury Financial LLC, which added $3.2 billion in gross credit card receivables and 1.3 million customers.",
+      "Targeting the large addressable market of over 100 million 'Everyday Americans' with FICO scores below 700.",
+      "Expansion of retail, healthcare, and point-of-sale merchant partnerships for private label credit products (Fortiva and Curae brands).",
+      "Scaling of general purpose credit card programs (Aspire, Imagine, Mercury, and Fortiva).",
+      "Expansion of the Auto Finance segment into new and existing markets."
+    ],
+    "risks_from_filing": [
+      {
+        "text": "general economic and business conditions, including conditions affecting interest rates, trade policies (tariffs and other trade measures), consumer income, creditworthiness, consumer confidence, spending and savings levels, employment levels, our revenue, and our defaults and charge-offs",
+        "section": "Item 1A"
+      },
+      {
+        "text": "an increase or decrease in credit losses, or increased delinquencies, including increases due to a worsening of general economic conditions in the credit environment",
+        "section": "Item 1A"
+      },
+      {
+        "text": "the extent to which federal, state, local and foreign governmental laws and regulations, or interpretations thereof, applicable to our various business lines and the products we service for others limit or prohibit the operation of our businesses",
+        "section": "Item 1A"
+      },
+      {
+        "text": "integration risk associated with our recent acquisition of Mercury Financial LLC (“Mercury”)",
+        "section": "Item 1A"
+      },
+      {
+        "text": "hallucinations in our models",
+        "section": "Item 1A"
+      },
+      {
+        "text": "security breaches involving our files and infrastructure could lead to unauthorized disclosure of confidential information or result in a temporary or permanent shutdown of our services",
+        "section": "Item 1A"
+      }
+    ],
+    "accounting_flags": [
+      "Substantial negative fair value marks on acquired loans: 'Changes in fair value of loans' reduced earnings by $1.18 billion for the first nine months of 2026 ($671.98 million in 9M 2025).",
+      "Significant reliance on Variable Interest Entities (VIEs), which represent $6.68 billion of the $6.90 billion total loans at fair value and $5.75 billion of notes payable as of September 30, 2026.",
+      "Non-operating earnings boosts in 2026, including a $27.5 million pre-tax gain on the sale of a word mark and a $20.1 million gain on the sale of discontinued operations.",
+      "Commitment to acquire receivables at prices that may exceed fair value, creating day-one fair value losses offset by merchant fees."
+    ],
+    "mdna_takeaways": [
+      "Total revenue and other income expanded substantially to $2.18 billion for the nine months ended September 30, 2026, compared to $1.20 billion in the prior-year period, largely driven by the Mercury acquisition.",
+      "Net income attributable to common shareholders increased significantly to $182.3 million for the first nine months of 2026 versus $79.0 million in 9M 2025.",
+      "Interest expense rose more than 107% year-over-year to $363.5 million for 9M 2026 from $175.2 million for 9M 2025 due to higher outstanding borrowing balances.",
+      "Net cash provided by operating activities strengthened to $816.5 million for 9M 2026 compared to $371.7 million in 9M 2025."
+    ],
+    "management_tone": "cautious",
+    "missing": [
+      "Full narrative text for Item 1A (Risk Factors) was omitted from the filing extract, leaving only the cautionary bullet points.",
+      "Item 7 (10-K MD&A narrative) was omitted and replaced by duplicated Item 1 / forward-looking text.",
+      "Item 2 (10-Q MD&A narrative) discussion and analysis of financial condition was omitted, containing only financial statements."
+    ]
+  },
+  "ai": {
+    "stance": "fair",
+    "confidence": "Medium",
+    "horizon": "medium",
+    "thesis": "Atlanticus Holdings provides technology, underwriting, and loan servicing to bank partners serving non-prime consumers (FICO < 700), scaling rapidly via organic expansion and the acquisition of Mercury Financial. Revenue grew from $0.56B in 2020 to $1.97B in 2025, but net income has remained comparatively muted at $0.12B in 2025 due to substantial negative fair-value marks on consumer receivables and escalating interest expenses. At a P/E of 13.0x and P/S of 0.76x, the valuation appropriately discounts the structural credit risks, reliance on variable interest entities (VIEs), and subprime default exposure. While operating cash generation is robust, complex accounting adjustments and cyclical vulnerability warrant a neutral, fair-value stance.",
+    "bull": [
+      "High top-line expansion with a 5-year revenue CAGR of 27.4%, scaling from $0.56B in 2020 to $1.97B in 2025.",
+      "Transformational acquisition of Mercury Financial added $3.2B in gross credit card receivables and 1.3M customers, driving substantial scale in Credit as a Service.",
+      "Operating cash flow grew consistently to $0.64B in 2025, with cash balances increasing to $0.62B.",
+      "Massive addressable market consisting of over 100 million consumers with FICO scores below 700 needing credit access."
+    ],
+    "bear": [
+      "Underlying net income conversion remains low relative to top-line growth ($0.12B in 2025 vs $1.97B revenue) due to high interest expenses and severe loan fair value write-downs.",
+      "Significant reliance on VIE structures ($6.68B of $6.90B total loans at fair value) and $5.75B in notes payable introduce financing fragility in tighter credit markets.",
+      "Heightened exposure to non-prime consumer credit defaults, charge-offs, and macroeconomic downturns.",
+      "Non-operating items (e.g., gain on sale of word mark and discontinued operations) temporarily boosted 2026 earnings figures."
+    ],
+    "priced_in": "The current price of $77.57 and a 13.0x P/E multiple imply that the market expects steady low-double-digit earnings growth and sustained asset performance, balancing rapid portfolio expansion against ongoing high loan-loss provisions and elevated borrowing costs.",
+    "valuation_comment": "Traditional DCF was not calculated as it is unsuitable for financial and credit-originating institutions with high leverage. The stock trades at a trailing P/E of 13.0x and P/S of 0.76x based on 2025 financials, alongside an equity base of $0.61B against an implied market cap near $1.5B (P/B around 2.5x). While FCF yield appears exceptionally high at 42.9%, this metric is distorted by operating cash flow accounting for credit portfolios and VIEs, making P/E and book value multiples more reliable benchmarks.",
+    "kill_criteria": [
+      "A sustained deterioration in credit performance leading to net charge-offs exceeding 15% of the managed loan portfolio.",
+      "An annual net income drop below $0.08B driven by persistent negative fair value marks on loans.",
+      "Disruption or refinancing failure in the $5.75B VIE notes payable structure or loss of key bank issuing partners.",
+      "Total equity declining below $0.45B."
+    ],
+    "watch_items": [
+      "Changes in fair value of loans and provision trends in upcoming 10-Q filings.",
+      "Interest expense trends relative to total revenue expansion.",
+      "Integration milestones and loan quality metrics for the acquired Mercury Financial portfolio.",
+      "Total borrowings and debt covenants within the VIE structures."
+    ],
+    "what_would_make_me_wrong": "Underwriting models successfully mitigate credit losses through an economic downturn while the Mercury acquisition produces larger-than-expected operating leverage, allowing net income margins to expand toward historical highs and driving significant multiple expansion.",
+    "thesis_status": "new",
+    "status_reason": "Initial research file initialization."
+  },
   "errors": [
-    "web research: No usable Gemini model left (quota exhausted or key problem)",
-    "filing analysis: No usable Gemini model left (quota exhausted or key problem)",
-    "synthesis: No usable Gemini model left (quota exhausted or key problem)"
+    "web research: web research disabled (WEB_RESEARCH=0)"
   ],
   "discovery": {
-    "score": 72.3,
+    "score": 72.2,
     "flags": [],
     "mcap": 1487404744.1483
   }

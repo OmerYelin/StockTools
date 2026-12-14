@@ -1,6 +1,6 @@
 {
   "ticker": "RIGL",
-  "date": "2026-12-12",
+  "date": "2026-12-14",
   "price": 40.81,
   "sector": "Healthcare",
   "company": "RIGEL PHARMACEUTICALS INC",
@@ -163,12 +163,84 @@
   },
   "web_notes": "",
   "sources": [],
-  "filing_analysis": null,
-  "ai": null,
+  "filing_analysis": {
+    "business_summary": "Rigel Pharmaceuticals, Inc. is a commercial-stage biotechnology company focused on developing and delivering novel therapies for hematologic disorders and cancer by targeting critical signaling pathways. The company's commercial portfolio includes TAVALISSE for chronic immune thrombocytopenia, REZLIDHIA for relapsed/refractory acute myeloid leukemia with an IDH1 mutation, GAVRETO for RET fusion-positive non-small cell lung and thyroid cancers, and VEPPANU for ESR1-mutated breast cancer. In addition, Rigel is advancing clinical programs, including R289 for lower-risk myelodysplastic syndrome, alongside strategic partnered initiatives.",
+    "moat": "Intellectual property rights, patent protections, and regulatory market exclusivities (including FDA Orphan Drug and Fast Track designations), although vulnerable to generic competition and potential patent challenges.",
+    "growth_drivers": [
+      "Commercial revenue growth and market penetration of approved products TAVALISSE, REZLIDHIA, and GAVRETO.",
+      "Commercial launch of newly in-licensed VEPPANU (vepdegestrant) beginning August 2026.",
+      "Advancement of R289 (IRAK1/4 inhibitor) through Phase 1b clinical trials for lower-risk MDS toward Phase 2 dose selection.",
+      "Clinical collaborations with MD Anderson Cancer Center and CONNECT evaluating olutasidenib in expanded hematologic and neuro-oncology indications."
+    ],
+    "risks_from_filing": [
+      {
+        "text": "Our prospects are highly dependent on our existing commercial products. To the extent that the commercial success of our products in the US and respective territories outside of the US is diminished or halted, our business, financial condition and results of operations may be adversely affected, and the price of our common stock may decline.",
+        "section": "Item 1A"
+      },
+      {
+        "text": "We may not be able to successfully develop or commercialize our product candidates if problems arise in the clinical testing and/or approval process. There is a high risk that drug discovery and development efforts might not generate successful product candidates.",
+        "section": "Item 1A"
+      },
+      {
+        "text": "We lack the capability to manufacture compounds for clinical development and we intend to rely on third parties for commercial supply, manufacturing and distribution, if any, of our product candidates which receive regulatory approval and we may be unable to obtain required material or product in a timely manner, at an acceptable cost or at a quality level required to receive regulatory approval.",
+        "section": "Item 1A"
+      },
+      {
+        "text": "Our success is dependent on securing intellectual property rights and data exclusivity and other regulatory rights (such as orphan exclusivity, pediatric extensions and supplementary protection certificate) held by us and third parties, and our interest in such rights is complex and uncertain.",
+        "section": "Item 1A"
+      }
+    ],
+    "accounting_flags": [
+      "One-time release of a $40.0 million cost share liability recognized into contract revenues from collaboration in Q2 2025 following the decision not to opt in to ocadusertib co-funding with Lilly.",
+      "Reversal of a previously reported clinical response for R289 after finding uncaptured blood transfusions in a subsequent data cutoff date.",
+      "Extinguishment of a term loan and related fees ($55.25 million) in 2026 resulting in a loss on debt extinguishment of $0.21 million."
+    ],
+    "mdna_takeaways": [
+      "Total product sales grew to $194.2 million for the nine months ended September 30, 2026, compared to $166.6 million for the same period in 2025.",
+      "Operating profitability decreased for the nine months ended September 30, 2026 ($52.6 million operating income vs. $102.3 million in 2025), primarily because 2025 benefited from $57.9 million in collaboration revenues including the $40.0 million liability release.",
+      "Cash, cash equivalents, and short-term investments totaled approximately $99.3 million as of September 30, 2026, down from $155.0 million as of December 31, 2025, largely driven by intangible asset acquisition payments and term loan repayments."
+    ],
+    "management_tone": "confident",
+    "missing": [
+      "Full narrative text for Item 7 MD&A from the Form 10-K (the provided excerpt repeats the business overview and index).",
+      "Full narrative text for Item 2 MD&A from the Form 10-Q (only interim condensed financial statements and Note 1 were provided).",
+      "Detailed narrative body of Item 1A Risk Factors (only the executive Risk Factor Summary from the introductory section was provided)."
+    ]
+  },
+  "ai": {
+    "stance": "fair",
+    "confidence": "Low",
+    "horizon": "medium",
+    "thesis": "Rigel Pharmaceuticals is a commercial-stage biotechnology company focused on hematology and oncology therapies, currently marketing TAVALISSE, REZLIDHIA, and GAVRETO, with VEPPANU scheduled for commercial launch in August 2026. Although the stock screens as optically cheap at $40.81 with an apparent P/E of 2.09 and a DCF base case of $89.84, historical 2025 profitability ($0.37B net income, $19.48 diluted EPS) is heavily distorted by non-recurring events, including a $40.0 million cost-share liability release recognized into revenue. Furthermore, 9M 2026 operating income dropped sharply to $52.6 million from $102.3 million in the prior period, highlighting normalized earnings contraction. Given these accounting distortions, pipeline execution stumbles (such as a reversed clinical response in R289), and missing 10-K/10-Q MD&A narrative sections, a conservative stance is warranted.",
+    "bull": [
+      "Expanding commercial oncology portfolio with total product sales growing to $194.2 million for the nine months ended September 30, 2026, compared to $166.6 million in the prior-year period.",
+      "Near-term commercial catalyst with the planned launch of in-licensed VEPPANU for ESR1-mutated breast cancer starting August 2026.",
+      "Valuation models reflect substantial nominal discount, with the base DCF value per share at $89.84 and a 9.84% FCF yield based on $0.08B FCF."
+    ],
+    "bear": [
+      "Reported 2025 net income of $0.37B and EPS of $19.48 are heavily inflated by one-off items, including a $40.0 million liability release, resulting in operating income falling significantly in 2026.",
+      "Pipeline execution risk highlighted by the reversal of a reported clinical response for R289 in lower-risk MDS due to previously uncaptured blood transfusions.",
+      "Total reliance on third-party contract manufacturers for clinical and commercial supply, exposing the business to single-point-of-failure supply chain disruptions."
+    ],
+    "priced_in": "The current share price of $40.81 implies that the market is heavily discounting 2025 peak earnings as unsustainable and pricing in post-one-off margin contraction alongside execution risks in the pipeline.",
+    "valuation_comment": "Code DCF estimates range from $62.63 (low) to $89.84 (base) and $127.75 (high), all well above the current price of $40.81. However, the model notes DCF is highly sensitive to assumptions. Multiples like P/E (2.09) are not representative of normalized operating performance due to the $40.0 million one-time liability release in 2025. In addition, critical MD&A narratives from the 10-K and 10-Q were missing from input files, limiting full visibility into underlying cash generation.",
+    "kill_criteria": [
+      "Annual operating cash flow turning negative (<$0.00B).",
+      "Failure or clinical hold in the R289 Phase 1b/2 clinical program in lower-risk MDS.",
+      "Year-over-year contraction in core commercial product sales across TAVALISSE and REZLIDHIA.",
+      "Unsuccessful or materially delayed commercial rollout of VEPPANU post-August 2026."
+    ],
+    "watch_items": [
+      "Commercial uptake trajectory and revenue contribution of VEPPANU following its August 2026 launch.",
+      "Normalized quarterly operating margins excluding non-recurring collaboration settlements or liability releases.",
+      "Phase 2 dose selection data and updated response rates for R289 in lower-risk MDS."
+    ],
+    "what_would_make_me_wrong": "If commercial execution on VEPPANU drives sustainable, recurring high-margin revenue and R289 overcomes clinical reporting setbacks to deliver robust Phase 2 efficacy, Rigel's normalized free cash flow could validate the higher-end DCF target of $127.75.",
+    "thesis_status": "new",
+    "status_reason": "none"
+  },
   "errors": [
-    "web research: No usable Gemini model left (quota exhausted or key problem)",
-    "filing analysis: No usable Gemini model left (quota exhausted or key problem)",
-    "synthesis: No usable Gemini model left (quota exhausted or key problem)"
+    "web research: web research disabled (WEB_RESEARCH=0)"
   ],
   "discovery": {
     "score": 70.5,
