@@ -1,0 +1,10 @@
+[
+  {
+    "decision":"wait",
+    "confidence":"Medium",
+    "h":5,
+    "n":2,
+    "mean_excess":-0.0234,
+    "beat_spy":0.0
+  }
+]

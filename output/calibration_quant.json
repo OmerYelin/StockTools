@@ -1,0 +1,23 @@
+[
+  {
+    "bucket":"weak (<=40)",
+    "h":5,
+    "n":1,
+    "mean_excess":-0.023,
+    "beat_spy":0.0
+  },
+  {
+    "bucket":"neutral",
+    "h":5,
+    "n":1,
+    "mean_excess":-0.0238,
+    "beat_spy":0.0
+  },
+  {
+    "bucket":"strong (>=60)",
+    "h":5,
+    "n":8,
+    "mean_excess":-0.0145,
+    "beat_spy":0.25
+  }
+]
