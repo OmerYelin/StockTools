@@ -2,22 +2,22 @@
   {
     "bucket":"weak (<=40)",
     "h":5,
-    "n":1,
-    "mean_excess":-0.023,
+    "n":2,
+    "mean_excess":-0.0324,
     "beat_spy":0.0
   },
   {
     "bucket":"neutral",
     "h":5,
-    "n":1,
-    "mean_excess":-0.0238,
+    "n":2,
+    "mean_excess":-0.0235,
     "beat_spy":0.0
   },
   {
     "bucket":"strong (>=60)",
     "h":5,
-    "n":8,
-    "mean_excess":-0.0145,
+    "n":16,
+    "mean_excess":-0.014,
     "beat_spy":0.25
   }
 ]
