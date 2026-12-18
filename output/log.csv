@@ -88,3 +88,13 @@ date,ticker,price,decision,horizon,confidence,split,trigger,amount_usd,quant
 2026-12-17,XOM,146.89999389648438,wait,medium,Medium,"['wait', 'wait']",5-day move -10.0% exceeds 2 sigma band (+/-7.6%); -21% below 52-week high,0.0,67.2
 2026-12-17,LLY,1331.1099853515625,no_ai,,Low,,,0.0,83.8
 2026-12-17,COST,1013.510009765625,wait,medium,Medium,"['wait', 'wait']",5-day move -6.3% exceeds 2 sigma band (+/-5.7%),0.0,70.3
+2026-12-18,AAPL,326.57000732421875,wait,medium,Medium,"['wait', 'wait']",5-day move -7.3% exceeds 2 sigma band (+/-6.2%),0.0,71.8
+2026-12-18,MSFT,422.2900085449219,wait,medium,Medium,"['wait', 'wait']",-24% below 52-week high,0.0,48.5
+2026-12-18,NVDA,123.27999877929688,wait,medium,Medium,"['wait', 'wait']",-48% below 52-week high,0.0,19.4
+2026-12-18,GOOGL,266.0,wait,medium,Medium,"['wait', 'wait']",-34% below 52-week high,0.0,23.8
+2026-12-18,AMZN,250.2899932861328,no_ai,,Low,,,0.0,66.8
+2026-12-18,META,677.9099731445312,no_ai,,Low,,,0.0,62.3
+2026-12-18,JPM,292.010009765625,no_ai,,Low,,,0.0,46.5
+2026-12-18,XOM,146.89999389648438,wait,medium,Medium,"['wait', 'wait']",5-day move -10.0% exceeds 2 sigma band (+/-7.6%); -21% below 52-week high,0.0,60.3
+2026-12-18,LLY,1331.1099853515625,no_ai,,Low,,,0.0,79.8
+2026-12-18,COST,1013.510009765625,wait,medium,Medium,"['wait', 'wait']",5-day move -6.3% exceeds 2 sigma band (+/-5.7%),0.0,76.6
