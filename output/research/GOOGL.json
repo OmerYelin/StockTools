@@ -1,0 +1,239 @@
+{
+  "ticker": "GOOGL",
+  "date": "2026-12-19",
+  "price": 279.92,
+  "sector": "Communication Services",
+  "company": "Alphabet Inc.",
+  "cik": "0001652044",
+  "filings": [
+    {
+      "form": "10-Q",
+      "filed": "2026-10-29",
+      "report_date": "2026-09-30",
+      "accession": "0001652044-26-000084",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-07-23",
+      "report_date": "2026-06-30",
+      "accession": "0001652044-26-000071",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-04-30",
+      "report_date": "2026-03-31",
+      "accession": "0001652044-26-000048",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-02-05",
+      "report_date": "2025-12-31",
+      "accession": "0001652044-26-000018",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+    }
+  ],
+  "last_accession": "0001652044-26-000084",
+  "financials": {
+    "years": [
+      "2020-12-31",
+      "2021-12-31",
+      "2022-12-31",
+      "2023-12-31",
+      "2024-12-31",
+      "2025-12-31"
+    ],
+    "revenue": {
+      "2020-12-31": 182527000000,
+      "2021-12-31": 257637000000,
+      "2022-12-31": 282836000000,
+      "2023-12-31": 307394000000,
+      "2024-12-31": 350018000000,
+      "2025-12-31": 402836000000
+    },
+    "gross_profit": {},
+    "operating_income": {
+      "2020-12-31": 41224000000,
+      "2021-12-31": 78714000000,
+      "2022-12-31": 74842000000,
+      "2023-12-31": 84293000000,
+      "2024-12-31": 112390000000,
+      "2025-12-31": 129039000000
+    },
+    "net_income": {
+      "2020-12-31": 40269000000,
+      "2021-12-31": 76033000000,
+      "2022-12-31": 59972000000,
+      "2023-12-31": 73795000000,
+      "2024-12-31": 100118000000,
+      "2025-12-31": 132170000000
+    },
+    "op_cash_flow": {
+      "2020-12-31": 65124000000,
+      "2021-12-31": 91652000000,
+      "2022-12-31": 91495000000,
+      "2023-12-31": 101746000000,
+      "2024-12-31": 125299000000,
+      "2025-12-31": 164713000000
+    },
+    "capex": {
+      "2020-12-31": 22281000000,
+      "2021-12-31": 24640000000,
+      "2022-12-31": 31485000000,
+      "2023-12-31": 32251000000,
+      "2024-12-31": 52535000000,
+      "2025-12-31": 91447000000
+    },
+    "eps_diluted": {
+      "2020-12-31": 2.93,
+      "2021-12-31": 5.61,
+      "2022-12-31": 4.56,
+      "2023-12-31": 5.8,
+      "2024-12-31": 8.04,
+      "2025-12-31": 10.81
+    },
+    "shares_diluted": {
+      "2022-12-31": 13159000000,
+      "2023-12-31": 12722000000,
+      "2024-12-31": 12447000000,
+      "2025-12-31": 12230000000
+    },
+    "cash": {
+      "2020-12-31": 26465000000,
+      "2021-12-31": 20945000000,
+      "2022-12-31": 21879000000,
+      "2023-12-31": 24048000000,
+      "2024-12-31": 23466000000,
+      "2025-12-31": 30708000000
+    },
+    "debt": {
+      "2020-12-31": 15319000000,
+      "2021-12-31": 15440000000,
+      "2022-12-31": 15312000000,
+      "2023-12-31": 13000000000,
+      "2024-12-31": 12000000000,
+      "2025-12-31": 49085000000
+    },
+    "equity": {
+      "2020-12-31": 222544000000,
+      "2021-12-31": 251635000000,
+      "2022-12-31": 256144000000,
+      "2023-12-31": 283379000000,
+      "2024-12-31": 325084000000,
+      "2025-12-31": 415265000000
+    },
+    "fcf": {
+      "2020-12-31": 42843000000,
+      "2021-12-31": 67012000000,
+      "2022-12-31": 60010000000,
+      "2023-12-31": 69495000000,
+      "2024-12-31": 72764000000,
+      "2025-12-31": 73266000000
+    }
+  },
+  "valuation": {
+    "price": 279.92,
+    "notes": [
+      "DCF רגיש מאוד להנחות: להתייחס לטווח ולא למספר בודד."
+    ],
+    "rev_cagr": 0.11822709300933298,
+    "fcf_yield": 0.02140139560958545,
+    "pe": 25.8945420906568,
+    "ps": 8.49830104558679,
+    "peer_median_pe": 20.036572,
+    "pe_vs_peers": 0.292363887927376,
+    "dcf": {
+      "low": {
+        "growth": 0.0591,
+        "discount_rate": 0.11,
+        "value_per_share": 79.64
+      },
+      "base": {
+        "growth": 0.1182,
+        "discount_rate": 0.1,
+        "value_per_share": 115.3
+      },
+      "high": {
+        "growth": 0.1537,
+        "discount_rate": 0.09,
+        "value_per_share": 155.01
+      }
+    },
+    "margin_of_safety_base": -0.5880965990282938,
+    "assumptions": "FCF בסיס 71.84B$ (ממוצע 3 שנים), מניות 12230M, מזומן-חוב -18.4B$, צמיחה דועכת ל-2.5% ב-10 שנים, היוון 9%/10%/11%."
+  },
+  "web_notes": "",
+  "sources": [],
+  "filing_analysis": {
+    "business_summary": "Alphabet is a collection of businesses, primarily Google—which is organized into Google Services and Google Cloud—along with non-Google moonshot ventures reported as Other Bets. Google Services encompasses major platforms including Search, YouTube, Android, Chrome, and Pixel devices, generating revenue principally through performance and brand advertising as well as subscriptions. Google Cloud offers enterprise cloud solutions, developer platforms, and AI-optimized infrastructure.",
+    "moat": "Proprietary AI-optimized technical infrastructure (including custom Tensor Processing Units and specialized GPUs), a portfolio of ubiquitous products (including 15 products with over 500 million users and seven with over two billion users), and advanced proprietary AI research and models (Gemini).",
+    "growth_drivers": [
+      "Integration of generative AI and Gemini models across core products such as Search (AI Overviews, AI Mode) and Google Workspace",
+      "Expansion of Google Cloud enterprise subscriptions and consumption-based AI infrastructure and developer platform (Vertex AI) usage",
+      "Growth in consumer subscriptions including YouTube TV, YouTube Music and Premium, NFL Sunday Ticket, and Google One",
+      "Commercial scaling and geographic expansion of Other Bets, including Waymo's autonomous ride-hailing service"
+    ],
+    "risks_from_filing": [
+      {
+        "text": "Full substantive disclosures for Item 1A Risk Factors were omitted from the excerpt provided (the text duplicates Item 1 Business and the Table of Contents).",
+        "section": "Item 1A"
+      }
+    ],
+    "accounting_flags": [
+      "Large net gain on debt and equity securities of $126,755 million in the nine months ended September 30, 2026, which dramatically elevated net income relative to operating income",
+      "Substantial increase in non-current deferred income tax liabilities to $27,833 million from $919 million, with a $33,077 million deferred tax adjustment in operating cash flows",
+      "Significant rise in long-term debt from $46,547 million to $125,102 million alongside the issuance of $19,034 million in mandatory convertible preferred stock",
+      "Complete cessation of share repurchases ($0 in 9M 2026 vs. $39,810 million in 9M 2025) while raising $42,870 million through common stock issuance"
+    ],
+    "mdna_takeaways": [
+      "Total revenues grew to $357,269 million for the nine months ended September 30, 2026, compared to $289,007 million for the same period in 2025",
+      "Operating income rose to $121,042 million for the nine months ended September 30, 2026, up from $93,105 million in the prior-year period",
+      "Capital expenditures more than doubled, with purchases of property and equipment expanding to $131,953 million in the first nine months of 2026 compared to $63,596 million in 2025",
+      "Cash, cash equivalents, and marketable securities expanded to $265,098 million as of September 30, 2026, bolstered by substantial financing cash inflows"
+    ],
+    "management_tone": "confident",
+    "missing": [
+      "Item 1A Risk Factors substantive narrative (the filing excerpt provided under this heading repeats the Item 1 text)",
+      "Item 7 MD&A narrative from the 10-K (the filing excerpt provided under this heading repeats the Item 1 text)",
+      "Item 2 MD&A analytical narrative from the 10-Q (only interim financial statements are provided, with the cash flows statement truncated)"
+    ]
+  },
+  "ai": {
+    "stance": "expensive",
+    "confidence": "Medium",
+    "horizon": "medium",
+    "thesis": "Alphabet maintains an unmatched competitive moat through ubiquitous consumer platforms (seven products with over 2 billion users) and proprietary AI infrastructure spanning TPUs and Gemini models. While top-line revenue expanded reliably to $402.84B in 2025 and operating income reached $129.04B, free cash flow generation has plateaued near $73B due to a massive acceleration in capital expenditures. At $279.92 per share, the stock trades at an elevated 25.89x P/E (a 29.2% premium to peer median) and a lean 2.14% FCF yield. Without an inflection in free cash flow conversion or multiple expansion across peers, current prices leave minimal margin of safety against potential capex overruns and rising debt levels.",
+    "bull": [
+      "Google Cloud and AI platform (Vertex AI) enterprise adoption accelerating high-margin subscription and consumption revenue.",
+      "Search resilience and monetization enhancements driven by Gemini-powered AI Overviews and AI Mode.",
+      "Scaling consumer subscription services (YouTube TV, Music/Premium, Google One) and commercialization of Other Bets like Waymo."
+    ],
+    "bear": [
+      "Massive capex escalation keeps free cash flow stagnant (~$73.27B in 2025 vs. $72.76B in 2024) despite substantial operating cash flow expansion.",
+      "Debt load jumped sharply from $12.00B in 2024 to $49.09B in 2025, alongside notable financing shifts noted in recent interim filings.",
+      "Market valuation trades significantly above intrinsic DCF ranges, leaving the stock vulnerable to any compression in advertising multiples."
+    ],
+    "priced_in": "Sustained double-digit top-line growth (12%+ CAGR), enduring search market dominance, rapid cloud profit expansion, and high future ROIC on unprecedented AI infrastructure capex.",
+    "valuation_comment": "At $279.92, GOOGL trades well above the DCF valuation range (base case of $115.30 and high case of $155.01), reflecting a negative base margin of safety of -58.8%. The stock commands a 25.89x P/E compared to a peer median of 20.04x and a modest 2.14% FCF yield. Note that DCF models are highly sensitive to capex and discount rate assumptions; using a three-year average FCF of $71.84B penalizes the valuation due to the recent capex surge, which could understate value if AI infrastructure investments generate high-margin returns.",
+    "kill_criteria": [
+      "Year-over-year revenue growth decelerating below 7% over two consecutive quarters.",
+      "Free cash flow conversion falling below 40% of operating cash flow due to unchecked capex.",
+      "Sustained loss of core search market share or ad revenue contraction.",
+      "Total debt-to-equity ratio deteriorating significantly past historical conservative ranges."
+    ],
+    "watch_items": [
+      "Full disclosure and recovery of Item 1A Risk Factors and detailed MD&A analysis missing from provided excerpts.",
+      "Capital expenditure cadence and property/equipment additions relative to Cloud revenue growth.",
+      "Net debt trajectory and the rationale behind recent debt issuance and cessation of share repurchases noted in interim filings.",
+      "FCF conversion trends as operating cash flow grows toward $165B+."
+    ],
+    "what_would_make_me_wrong": "If the surge in AI capital expenditures yields immediate, high-margin operating cash flows that re-accelerate FCF toward $100B+, justifying both a premium multiple and the current market price.",
+    "thesis_status": "new",
+    "status_reason": "Initial coverage; no previous thesis exists."
+  },
+  "errors": [
+    "web research: web research disabled (WEB_RESEARCH=0)"
+  ]
+}

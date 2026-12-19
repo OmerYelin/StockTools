@@ -1,0 +1,172 @@
+{
+  "ticker": "JPM",
+  "date": "2026-12-19",
+  "price": 300.9,
+  "sector": "Financial Services",
+  "company": "JPMORGAN CHASE & CO",
+  "cik": "0000019617",
+  "filings": [
+    {
+      "form": "10-Q",
+      "filed": "2026-11-03",
+      "report_date": "2026-09-30",
+      "accession": "0001628280-26-069523",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026069523/jpm-20260930.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-08-06",
+      "report_date": "2026-06-30",
+      "accession": "0001628280-26-054343",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026054343/jpm-20260630.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-05-01",
+      "report_date": "2026-03-31",
+      "accession": "0001628280-26-029344",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026029344/jpm-20260331.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-02-13",
+      "report_date": "2025-12-31",
+      "accession": "0001628280-26-008131",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+  ],
+  "last_accession": "0001628280-26-069523",
+  "financials": {
+    "years": [
+      "2020-12-31",
+      "2021-12-31",
+      "2022-12-31",
+      "2023-12-31",
+      "2024-12-31",
+      "2025-12-31"
+    ],
+    "revenue": {
+      "2020-12-31": 119951000000,
+      "2021-12-31": 121649000000,
+      "2022-12-31": 128695000000,
+      "2023-12-31": 158104000000,
+      "2024-12-31": 177556000000,
+      "2025-12-31": 182447000000
+    },
+    "gross_profit": {},
+    "operating_income": {},
+    "net_income": {
+      "2020-12-31": 29131000000,
+      "2021-12-31": 48334000000,
+      "2022-12-31": 37676000000,
+      "2023-12-31": 49552000000,
+      "2024-12-31": 58471000000,
+      "2025-12-31": 57048000000
+    },
+    "op_cash_flow": {
+      "2020-12-31": -79910000000,
+      "2021-12-31": 78084000000,
+      "2022-12-31": 107119000000,
+      "2023-12-31": 12974000000,
+      "2024-12-31": -42012000000,
+      "2025-12-31": -147782000000
+    },
+    "capex": {},
+    "eps_diluted": {
+      "2020-12-31": 8.88,
+      "2021-12-31": 15.36,
+      "2022-12-31": 12.09,
+      "2023-12-31": 16.23,
+      "2024-12-31": 19.75,
+      "2025-12-31": 20.02
+    },
+    "shares_diluted": {
+      "2020-12-31": 3087400000,
+      "2021-12-31": 3026600000,
+      "2022-12-31": 2970000000,
+      "2023-12-31": 2943100000,
+      "2024-12-31": 2879000000,
+      "2025-12-31": 2781500000
+    },
+    "cash": {},
+    "debt": {},
+    "equity": {
+      "2020-12-31": 279354000000,
+      "2021-12-31": 294127000000,
+      "2022-12-31": 292332000000,
+      "2023-12-31": 327878000000,
+      "2024-12-31": 344758000000,
+      "2025-12-31": 362438000000
+    },
+    "fcf": {
+      "2020-12-31": -79910000000.0,
+      "2021-12-31": 78084000000.0,
+      "2022-12-31": 107119000000.0,
+      "2023-12-31": 12974000000.0,
+      "2024-12-31": -42012000000.0,
+      "2025-12-31": -147782000000.0
+    }
+  },
+  "valuation": {
+    "price": 300.9,
+    "notes": [
+      "DCF על תזרים חופשי לא מתאים לבנקים/נדל\"ן: השתמש בהון עצמי ובמכפילים."
+    ],
+    "rev_cagr": 0.10664173760791007,
+    "fcf_yield": -0.17657137043540122,
+    "pe": 15.029970029970029,
+    "ps": 4.58737797826218,
+    "dcf": null
+  },
+  "web_notes": "",
+  "sources": [],
+  "filing_analysis": {
+    "business_summary": "JPMorgan Chase & Co. is a U.S.-based financial holding company operating worldwide with $4.4 trillion in assets and $362.4 billion in stockholders' equity as of December 31, 2025. The Firm is organized into three reportable business segments: Consumer & Community Banking (CCB), Commercial & Investment Bank (CIB), and Asset & Wealth Management (AWM), with remaining activities recorded in Corporate. Operating predominantly under the J.P. Morgan and Chase brands, it serves millions of consumers and small businesses as well as prominent corporate, institutional, and government clients.",
+    "moat": "none evident",
+    "growth_drivers": [],
+    "risks_from_filing": [],
+    "accounting_flags": [],
+    "mdna_takeaways": [],
+    "management_tone": "neutral",
+    "missing": [
+      "Item 1A Risk Factors full text (only table of contents entry was provided)",
+      "Item 7 MD&A financial condition, operating results, and management discussion (only table of contents and repeated Item 1 text were provided)",
+      "MD&A (latest 10-Q)",
+      "Growth drivers and financial statements"
+    ]
+  },
+  "ai": {
+    "stance": "fair",
+    "confidence": "Low",
+    "horizon": "medium",
+    "thesis": "JPMorgan Chase & Co. operates as a leading financial holding company with $4.4 trillion in assets and $362.4 billion in stockholders' equity across CCB, CIB, and AWM segments. The firm has delivered steady revenue growth from $119.95B in 2020 to $182.45B in 2025 (a 10.7% CAGR), achieving $57.05B in net income ($20.02 diluted EPS) in 2025. At $300.90, the stock trades at 15.03x P/E and an implied price-to-book above 2.3x, which represents a full valuation for a large-scale bank with plateauing net income. Given the lack of qualitative disclosures (Item 1A Risk Factors and Item 7 MD&A were missing from the inputs), conviction is limited and risk/reward appears balanced.",
+    "bull": [
+      "Long-term revenue expansion from $119.95B in 2020 to $182.45B in 2025 (10.66% CAGR).",
+      "High earnings power with net income of $57.05B in 2025 and diluted EPS reaching $20.02.",
+      "Strong balance sheet capitalization with stockholders' equity expanding to $362.44B in 2025 from $279.35B in 2020."
+    ],
+    "bear": [
+      "Net income contracted slightly from $58.47B in 2024 to $57.05B in 2025, signaling potential earnings plateauing.",
+      "Trading at 15.03x P/E and a high premium to book value (~2.36x), leaving little buffer for credit cycles or margin compression.",
+      "Critical filing qualitative sections (MD&A and Risk Factors) were missing from analysis, reducing visibility into underlying segment drivers."
+    ],
+    "priced_in": "Sustained mid-teens return on equity, stability in credit provisions, and enduring market leadership across consumer and investment banking.",
+    "valuation_comment": "Traditional DCF and FCF metrics are not applicable for banks due to balance sheet and regulatory cash flow mechanics (FCF yield is -17.66% and 2025 operating cash flow was -$147.78B). Valuation rests on P/E (15.03x) and Price/Book (~2.36x based on $362.44B equity). These multiples reflect premium industry positioning but offer limited discount or margin of safety.",
+    "kill_criteria": [
+      "Diluted EPS declining below $16.00 (a >20% decline from 2025 levels).",
+      "Return on equity falling persistently below 10% (net income dropping below ~$36B on current equity).",
+      "Substantial erosion of stockholders' equity below $320B."
+    ],
+    "watch_items": [
+      "Item 1A Risk Factors and Item 7 MD&A in upcoming 10-K/10-Q filings once available.",
+      "Net interest income and loan loss provision trends across the CCB and CIB segments.",
+      "Stockholders' equity growth and return on equity trajectory relative to the 2025 baseline."
+    ],
+    "what_would_make_me_wrong": "A sustained acceleration in non-interest revenue and trading activity driving EPS well above $23.00 would make this fair stance overly cautious, while a severe credit downturn would render the 15x multiple expensive.",
+    "thesis_status": "new",
+    "status_reason": "Initial baseline research file based on SEC financial data."
+  },
+  "errors": [
+    "web research: web research disabled (WEB_RESEARCH=0)"
+  ]
+}

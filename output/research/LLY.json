@@ -1,0 +1,244 @@
+{
+  "ticker": "LLY",
+  "date": "2026-12-19",
+  "price": 1325.0,
+  "sector": "Healthcare",
+  "company": "ELI LILLY & Co",
+  "cik": "0000059478",
+  "filings": [
+    {
+      "form": "10-Q",
+      "filed": "2026-10-29",
+      "report_date": "2026-09-30",
+      "accession": "0000059478-26-000108",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-08-05",
+      "report_date": "2026-06-30",
+      "accession": "0000059478-26-000081",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000081/lly-20260630.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-04-30",
+      "report_date": "2026-03-31",
+      "accession": "0000059478-26-000045",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000045/lly-20260331.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-02-12",
+      "report_date": "2025-12-31",
+      "accession": "0000059478-26-000013",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm"
+    }
+  ],
+  "last_accession": "0000059478-26-000108",
+  "financials": {
+    "years": [
+      "2020-12-31",
+      "2021-12-31",
+      "2022-12-31",
+      "2023-12-31",
+      "2024-12-31",
+      "2025-12-31"
+    ],
+    "revenue": {
+      "2020-12-31": 24539800000,
+      "2021-12-31": 28318400000,
+      "2022-12-31": 28541400000,
+      "2023-12-31": 34124000000,
+      "2024-12-31": 45043000000,
+      "2025-12-31": 65179000000
+    },
+    "gross_profit": {},
+    "operating_income": {},
+    "net_income": {
+      "2020-12-31": 6193700000,
+      "2021-12-31": 5581700000,
+      "2022-12-31": 6244800000,
+      "2023-12-31": 5240000000,
+      "2024-12-31": 10590000000,
+      "2025-12-31": 20640000000
+    },
+    "op_cash_flow": {
+      "2020-12-31": 6499600000,
+      "2021-12-31": 7365900000,
+      "2022-12-31": 7585700000,
+      "2023-12-31": 4240000000,
+      "2024-12-31": 8818000000,
+      "2025-12-31": 16813000000
+    },
+    "capex": {},
+    "eps_diluted": {
+      "2020-12-31": 6.79,
+      "2021-12-31": 6.12,
+      "2022-12-31": 6.9,
+      "2023-12-31": 5.8,
+      "2024-12-31": 11.71,
+      "2025-12-31": 22.95
+    },
+    "shares_diluted": {
+      "2020-12-31": 912505000,
+      "2021-12-31": 911681000,
+      "2022-12-31": 904619000,
+      "2023-12-31": 903300000,
+      "2024-12-31": 904100000,
+      "2025-12-31": 899300000
+    },
+    "cash": {
+      "2020-12-31": 3657100000,
+      "2021-12-31": 3818500000,
+      "2022-12-31": 2067000000,
+      "2023-12-31": 2818600000,
+      "2024-12-31": 3268000000,
+      "2025-12-31": 7268000000
+    },
+    "debt": {
+      "2020-12-31": 16348700000,
+      "2021-12-31": 16741200000,
+      "2022-12-31": 14815300000,
+      "2023-12-31": 19104600000,
+      "2024-12-31": 29474000000,
+      "2025-12-31": 40868000000
+    },
+    "equity": {
+      "2020-12-31": 5641600000,
+      "2021-12-31": 8979200000,
+      "2022-12-31": 10649800000,
+      "2023-12-31": 10771900000,
+      "2024-12-31": 14272000000,
+      "2025-12-31": 26535000000
+    },
+    "fcf": {
+      "2020-12-31": 6499600000.0,
+      "2021-12-31": 7365900000.0,
+      "2022-12-31": 7585700000.0,
+      "2023-12-31": 4240000000.0,
+      "2024-12-31": 8818000000.0,
+      "2025-12-31": 16813000000.0
+    }
+  },
+  "valuation": {
+    "price": 1325.0,
+    "notes": [
+      "DCF רגיש מאוד להנחות: להתייחס לטווח ולא למספר בודד."
+    ],
+    "rev_cagr": 0.23171362429293452,
+    "fcf_yield": 0.014109926168990976,
+    "pe": 57.734204793028326,
+    "ps": 18.281540066585862,
+    "dcf": {
+      "low": {
+        "growth": 0.1159,
+        "discount_rate": 0.11,
+        "value_per_share": 153.72
+      },
+      "base": {
+        "growth": 0.15,
+        "discount_rate": 0.1,
+        "value_per_share": 212.09
+      },
+      "high": {
+        "growth": 0.2,
+        "discount_rate": 0.09,
+        "value_per_share": 316.62
+      }
+    },
+    "margin_of_safety_base": -0.8399320754716981,
+    "assumptions": "FCF בסיס 9.96B$ (ממוצע 3 שנים), מניות 899M, מזומן-חוב -33.6B$, צמיחה דועכת ל-2.5% ב-10 שנים, היוון 9%/10%/11%."
+  },
+  "web_notes": "",
+  "sources": [],
+  "filing_analysis": {
+    "business_summary": "Eli Lilly and Company discovers, develops, manufactures, and markets products in a single business segment: human pharmaceutical products. The company operates manufacturing and distribution facilities in the United States, Puerto Rico, Europe, and Asia, selling its medicines in approximately 90 countries. Its core therapeutic areas encompass cardiometabolic health, oncology, immunology, and neuroscience.",
+    "moat": "Intellectual property and patent protections, alongside specialized regulatory approvals and clinical data package exclusivity, protect its branded pharmaceutical products.",
+    "growth_drivers": [
+      "Volume expansion of incretin medicines, specifically Mounjaro, Zepbound, and the launch of Foundayo (orforglipron)",
+      "Advancements and approvals in the clinical pipeline, including insulin efsitora alfa, orforglipron, and retatrutide",
+      "Expansion of the LillyDirect direct-to-patient digital health care platform",
+      "Expansion of manufacturing capacity to support demand across major markets",
+      "Expanded access through programs such as the Medicare GLP-1 Bridge program"
+    ],
+    "risks_from_filing": [
+      {
+        "text": "the significant costs and uncertainties in the pharmaceutical research and development process, including with respect to the timing and process of obtaining regulatory approvals and the ability of the company's clinical trials to meet expectations",
+        "section": "Item 1A"
+      },
+      {
+        "text": "dependence on relatively few products or product classes for a significant percentage of our total revenue and a consolidated supply chain",
+        "section": "Item 1A"
+      },
+      {
+        "text": "continued pricing pressures and the impact of actions of governmental and private actors affecting pricing of, reimbursement for, and patient access to pharmaceuticals, or reporting obligations related thereto",
+        "section": "Item 1A"
+      },
+      {
+        "text": "issues with product supply, regulatory approvals, or other negative outcomes stemming from manufacturing difficulties, disruptions, or shortages, including as a result of unpredictability and variability in demand, labor shortages, third-party performance, quality, cyber-attacks, or regulatory actions related to our and third-party facilities",
+        "section": "Item 1A"
+      },
+      {
+        "text": "risks from the proliferation of counterfeit, misbranded, adulterated, or illegally compounded products",
+        "section": "Item 1A"
+      }
+    ],
+    "accounting_flags": [
+      "High customer concentration with three wholesale distributors (McKesson Corporation, Cencora, Inc., and Cardinal Health, Inc.) each accounting for a significant percentage of consolidated revenue",
+      "Higher acquired IPR&D (in-process research and development) charges impacting net income",
+      "Asset impairments and restructuring charges noted as recurring risk considerations"
+    ],
+    "mdna_takeaways": [
+      "Revenue increased 39% to $24.40 billion for Q3 2026 and 46% to $67.17 billion for the nine months ended September 30, 2026, driven by higher volume from Mounjaro and Zepbound, offset by lower realized prices.",
+      "Mounjaro, Zepbound, and Foundayo accounted for 66% of total revenue for the first nine months of 2026.",
+      "Net income rose 50% to $20.94 billion for the nine-month period due to higher gross margins, partially offset by increased acquired IPR&D, R&D, and marketing and administrative expenses.",
+      "Government price-setting under the Inflation Reduction Act selected Jardiance (effective 2026), Trulicity, and Verzenio (effective 2028), posing continued pricing headwinds alongside voluntary U.S. pricing agreements."
+    ],
+    "management_tone": "neutral",
+    "missing": [
+      "Full text of Item 1A Risk Factors (only table of contents and cautionary forward-looking summary provided)",
+      "Item 7 MD&A from the Annual Report on Form 10-K (omitted in excerpt)",
+      "Consolidated balance sheets, statements of cash flows, and full footnote disclosures"
+    ]
+  },
+  "ai": {
+    "stance": "expensive",
+    "confidence": "Medium",
+    "horizon": "medium",
+    "thesis": "Eli Lilly is a premier global biopharmaceutical company demonstrating explosive revenue and net income expansion, driven largely by its incretin portfolio (Mounjaro and Zepbound) and deep cardiometabolic pipeline. However, at $1,325.00 per share, the company trades at a steep valuation of 57.7x trailing P/E and over 18x sales, while offering a low free cash flow yield of approximately 1.41%. Debt has expanded considerably to $40.87B against $7.27B in cash, creating a net debt burden of roughly $33.6B. Despite robust pipeline moats, the stock's current price trades at an extreme premium to DCF fair value estimates ($153.72 to $316.62), presenting an unfavorable risk-reward profile.",
+    "bull": [
+      "Phenomenal volume growth in key incretin medicines (Mounjaro, Zepbound, and newly launching orforglipron/Foundayo) representing strong cardiometabolic market leadership.",
+      "Promising clinical pipeline assets including retatrutide, insulin efsitora alfa, and oral GLP-1 candidates.",
+      "Strong topline and bottom-line momentum, with 2025 revenue reaching $65.18B and net income nearly doubling to $20.64B.",
+      "Direct-to-patient digital channel expansion (LillyDirect) and substantial investment in dedicated manufacturing capacity."
+    ],
+    "bear": [
+      "High product concentration risk, with Mounjaro, Zepbound, and Foundayo accounting for 66% of total revenue in recent reported periods.",
+      "Significant valuation stretch: base-case DCF indicates a fair value of $212.09, reflecting an 84% negative margin of safety relative to the current $1,325.00 share price.",
+      "Balance sheet leverage has increased sharply, with total debt growing from $16.35B in 2020 to $40.87B in 2025.",
+      "Ongoing pricing headwinds, including voluntary U.S. pricing agreements and government price negotiations under the Inflation Reduction Act for key assets (e.g., Jardiance, Trulicity, Verzenio).",
+      "Operational and supply chain vulnerabilities, including exposure to counterfeit or illegally compounded GLP-1 alternatives and high distributor concentration."
+    ],
+    "priced_in": "The current price of $1,325.00 implies sustained market-dominating hyper-growth well beyond the 15-20% projected in DCF models, near-flawless commercial execution for pipeline assets, uninterrupted manufacturing scale-up, and minimal margin erosion from regulatory price-setting.",
+    "valuation_comment": "At $1,325.00, LLY trades at 57.7x P/E, 18.28x P/S, and a 1.41% FCF yield. Code-computed DCF analysis across low ($153.72), base ($212.09), and high ($316.62) scenarios highlights significant overvaluation, with the base case showing a margin of safety of -84.0%. However, the DCF model relies on a 3-year average base FCF ($9.96B) and standard growth fade to 2.5%, which does not fully capture non-linear, multi-year operating leverage if mega-blockbuster incretin volumes remain elevated; nevertheless, the multiple leaves zero room for execution missteps.",
+    "kill_criteria": [
+      "Deceleration of annual revenue growth below 15% over consecutive quarters.",
+      "Major clinical trial failures or regulatory rejections for core late-stage candidates (e.g., retatrutide or orforglipron).",
+      "Severe manufacturing supply bottlenecks or quality issues halting commercial incretin shipments.",
+      "Material pricing compression resulting in net incretin realized prices declining by more than 20% year-over-year without volume offset."
+    ],
+    "watch_items": [
+      "Volume versus realized net pricing trajectory for Mounjaro and Zepbound.",
+      "Commercial uptake and supply capacity progress for orforglipron (Foundayo).",
+      "Progress of total debt reduction and net interest expense trajectory given the $40.87B debt load.",
+      "Impact and timeline of Inflation Reduction Act price negotiations on selected portfolio assets."
+    ],
+    "what_would_make_me_wrong": "Eli Lilly could justify current levels if oral incretins and multi-agonist candidates (retatrutide) expand the total addressable market far faster than anticipated, driving sustained 25%+ free cash flow compounding for the next decade while maintaining operating margins above 40%.",
+    "thesis_status": "new",
+    "status_reason": "Initial research coverage initiated."
+  },
+  "errors": [
+    "web research: web research disabled (WEB_RESEARCH=0)"
+  ]
+}
