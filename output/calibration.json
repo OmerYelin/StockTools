@@ -3,8 +3,8 @@
     "decision":"wait",
     "confidence":"Medium",
     "h":5,
-    "n":4,
-    "mean_excess":-0.028,
-    "beat_spy":0.0
+    "n":6,
+    "mean_excess":-0.005,
+    "beat_spy":0.3333
   }
 ]
