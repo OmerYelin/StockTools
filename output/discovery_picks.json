@@ -1,3 +1,39 @@
 {
-  "picks": []
+  "picks": [
+    {
+      "ticker": "GPOR",
+      "name": "GULFPORT ENERGY CORP",
+      "since": "2026-12-20",
+      "stance": "attractive",
+      "confidence": "Medium",
+      "score": 69.6,
+      "mcap": 2609075701.2939,
+      "flags": [],
+      "reason": "Gulfport Energy Corporation is an independent natural gas-weighted exploration and production company operating primarily in the Appalachia and Anadarko basins. At the current price of $141.49, the stock trades at an attractive valuation with a single-digit P/E of 6.59 and a high FCF yield of approx"
+    },
+    {
+      "ticker": "EVER",
+      "name": "EverQuote, Inc.",
+      "since": "2026-12-20",
+      "stance": "attractive",
+      "confidence": "Medium",
+      "score": 68.3,
+      "mcap": 1077470654.5639,
+      "flags": [],
+      "reason": "EverQuote operates a leading online marketplace connecting insurance shoppers with carriers and agents, driving significant revenue and profitability recovery through 2024 and 2025. At the current share price of $28.54, the stock trades at an attractive P/E of 10.85 and offers a robust free cash flo"
+    },
+    {
+      "ticker": "AII",
+      "name": "American Integrity Insurance Group, Inc.",
+      "since": "2026-12-20",
+      "stance": "attractive",
+      "confidence": "Medium",
+      "score": 67.4,
+      "mcap": 510856534.1204,
+      "flags": [
+        "דילול מניות מעל 10%"
+      ],
+      "reason": "American Integrity Insurance Group, Inc. provides personal residential property insurance predominantly in Florida, operating through a vertically integrated, technology-forward platform. The company benefits from favorable legislative reforms in Florida, steady premium growth, and geographic expans"
+    }
+  ]
 }

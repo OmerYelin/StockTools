@@ -1,0 +1,65 @@
+{
+  "ticker": "XYF",
+  "date": "2026-12-20",
+  "price": 5.16,
+  "sector": "Financial Services",
+  "company": "X Financial",
+  "cik": "0001725033",
+  "filings": [],
+  "last_accession": null,
+  "financials": {
+    "years": [],
+    "revenue": {},
+    "gross_profit": {},
+    "operating_income": {},
+    "net_income": {},
+    "op_cash_flow": {},
+    "capex": {},
+    "eps_diluted": {},
+    "shares_diluted": {},
+    "cash": {},
+    "debt": {},
+    "equity": {},
+    "fcf": {}
+  },
+  "valuation": null,
+  "web_notes": "",
+  "sources": [],
+  "filing_analysis": null,
+  "ai": {
+    "stance": "avoid",
+    "confidence": "Low",
+    "horizon": "short",
+    "thesis": "X Financial (XYF) is a credit-tech platform connecting borrowers and financial institutions, primarily operating in China. Due to completely unavailable financial data, SEC filings, valuation metrics, and web research notes, there is no fundamental basis to support an investment. Consequently, the stock must be avoided until reliable information is accessible.",
+    "bull": [
+      "No verified bullish inputs available due to lack of data."
+    ],
+    "bear": [
+      "Complete absence of financial data, SEC filings, and valuation metrics from the provided inputs.",
+      "Unverified information sources and lack of coverage create extreme opacity risk."
+    ],
+    "priced_in": "The current price implies speculative sentiment with no fundamental support or visibility into the underlying business performance.",
+    "valuation_comment": "Valuation cannot be assessed due to null computed valuation metrics and unavailable financial statements, rendering traditional DCF and peer multiple comparisons impossible.",
+    "kill_criteria": [
+      "Continued lack of transparent financial reporting in subsequent SEC filings.",
+      "Inability to verify core business metrics and regulatory compliance."
+    ],
+    "watch_items": [
+      "Release of annual and quarterly SEC filings",
+      "Availability of verified financial statements and valuation models"
+    ],
+    "what_would_make_me_wrong": "The sudden publication of comprehensive, audited financial statements revealing robust earnings growth and a highly undervalued asset base.",
+    "thesis_status": "new",
+    "status_reason": "none"
+  },
+  "errors": [
+    "web research: web research disabled (WEB_RESEARCH=0)"
+  ],
+  "discovery": {
+    "score": 68.3,
+    "flags": [
+      "נזילות נמוכה"
+    ],
+    "mcap": 1287364249.411
+  }
+}

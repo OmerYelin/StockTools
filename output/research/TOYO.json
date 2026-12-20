@@ -1,0 +1,64 @@
+{
+  "ticker": "TOYO",
+  "date": "2026-12-20",
+  "price": 4.01,
+  "sector": "Technology",
+  "company": "TOYO Co., Ltd",
+  "cik": "0001985273",
+  "filings": [],
+  "last_accession": null,
+  "financials": {
+    "years": [],
+    "revenue": {},
+    "gross_profit": {},
+    "operating_income": {},
+    "net_income": {},
+    "op_cash_flow": {},
+    "capex": {},
+    "eps_diluted": {},
+    "shares_diluted": {},
+    "cash": {},
+    "debt": {},
+    "equity": {},
+    "fcf": {}
+  },
+  "valuation": null,
+  "web_notes": "",
+  "sources": [],
+  "filing_analysis": null,
+  "ai": {
+    "stance": "avoid",
+    "confidence": "Low",
+    "horizon": "medium",
+    "thesis": "TOYO Co., Ltd lacks available financial data, SEC filing analysis, and web research notes in the provided inputs. Without basic financial metrics, valuation models, or operational details, evaluating the company's fundamentals or intrinsic value is impossible. A conservative stance of 'avoid' is warranted until fundamental data becomes available to assess investment potential.",
+    "bull": [
+      "Potential operational upside if future filings disclose strong top-line growth and market expansion.",
+      "Possibility of an attractive valuation entry point once financial disclosures are published."
+    ],
+    "bear": [
+      "Complete lack of financial statements and SEC filings prevents any fundamental or quantitative assessment.",
+      "Risk of unverified business stability, cash burn, or dilution without audited financials."
+    ],
+    "priced_in": "Unable to determine what is priced in due to missing market price and valuation metrics.",
+    "valuation_comment": "Valuation metrics, DCF models, and peer comparisons cannot be computed because financial inputs are unavailable.",
+    "kill_criteria": [
+      "Publication of financial filings showing persistent net losses or severe balance sheet distress.",
+      "Failure to file required financial reports with regulatory authorities."
+    ],
+    "watch_items": [
+      "Publication of official financial reports (e.g., Form 20-F or 10-K) with audited financials.",
+      "Disclosures regarding core revenue drivers, margins, and capital structure."
+    ],
+    "what_would_make_me_wrong": "The release of verified financial statements showing strong profitability, positive cash flow, and a low valuation multiple relative to industry peers.",
+    "thesis_status": "new",
+    "status_reason": "Initial research report generated with no prior thesis and missing fundamental data."
+  },
+  "errors": [
+    "web research: web research disabled (WEB_RESEARCH=0)"
+  ],
+  "discovery": {
+    "score": 70.0,
+    "flags": [],
+    "mcap": 121638849.7029
+  }
+}

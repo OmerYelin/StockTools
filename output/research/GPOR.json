@@ -1,0 +1,235 @@
+{
+  "ticker": "GPOR",
+  "date": "2026-12-20",
+  "price": 141.49,
+  "sector": "Energy",
+  "company": "GULFPORT ENERGY CORP",
+  "cik": "0000874499",
+  "filings": [
+    {
+      "form": "10-Q",
+      "filed": "2026-11-05",
+      "report_date": "2026-09-30",
+      "accession": "0000874499-26-000003",
+      "url": "https://www.sec.gov/Archives/edgar/data/874499/000087449926000003/gpor-20260930.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-08-04",
+      "report_date": "2026-06-30",
+      "accession": "0001628280-26-052313",
+      "url": "https://www.sec.gov/Archives/edgar/data/874499/000162828026052313/gpor-20260630.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-05-06",
+      "report_date": "2026-03-31",
+      "accession": "0001628280-26-031073",
+      "url": "https://www.sec.gov/Archives/edgar/data/874499/000162828026031073/gpor-20260331.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-02-25",
+      "report_date": "2025-12-31",
+      "accession": "0001628280-26-011487",
+      "url": "https://www.sec.gov/Archives/edgar/data/874499/000162828026011487/gpor-20251231.htm"
+    }
+  ],
+  "last_accession": "0000874499-26-000003",
+  "financials": {
+    "years": [
+      "2019-12-31",
+      "2020-12-31",
+      "2022-12-31",
+      "2023-12-31",
+      "2024-12-31",
+      "2025-12-31"
+    ],
+    "revenue": {
+      "2019-12-31": 1563126000,
+      "2020-12-31": 866542000,
+      "2022-12-31": 1331112000,
+      "2023-12-31": 1791702000,
+      "2024-12-31": 958131000,
+      "2025-12-31": 1422583000
+    },
+    "gross_profit": {},
+    "operating_income": {
+      "2019-12-31": -1703693000,
+      "2020-12-31": -1362605000,
+      "2022-12-31": 543126000,
+      "2023-12-31": 974847000,
+      "2024-12-31": -236757000,
+      "2025-12-31": 600424000
+    },
+    "net_income": {
+      "2019-12-31": -2002358000,
+      "2020-12-31": -1625133000,
+      "2022-12-31": 494701000,
+      "2023-12-31": 1470916000,
+      "2024-12-31": -261386000,
+      "2025-12-31": 427810000
+    },
+    "op_cash_flow": {
+      "2019-12-31": 723993000,
+      "2020-12-31": 95304000,
+      "2022-12-31": 739077000,
+      "2023-12-31": 723181000,
+      "2024-12-31": 650033000,
+      "2025-12-31": 803193000
+    },
+    "capex": {},
+    "eps_diluted": {
+      "2019-12-31": -12.49,
+      "2020-12-31": -10.14,
+      "2022-12-31": 20.32,
+      "2023-12-31": 66.46,
+      "2024-12-31": -14.72,
+      "2025-12-31": 21.48
+    },
+    "shares_diluted": {
+      "2019-12-31": 160341000,
+      "2020-12-31": 160231000,
+      "2022-12-31": 20347000,
+      "2023-12-31": 18902000,
+      "2024-12-31": 18050000,
+      "2025-12-31": 18440000
+    },
+    "cash": {
+      "2019-12-31": 6060000,
+      "2020-12-31": 89861000,
+      "2022-12-31": 7259000,
+      "2023-12-31": 1929000,
+      "2024-12-31": 1473000,
+      "2025-12-31": 1813000
+    },
+    "debt": {
+      "2019-12-31": 1978651000,
+      "2020-12-31": 2258962000,
+      "2022-12-31": 694155000,
+      "2023-12-31": 667382000,
+      "2024-12-31": 702857000,
+      "2025-12-31": 788187000
+    },
+    "equity": {
+      "2019-12-31": 1314592000,
+      "2020-12-31": -300500000,
+      "2022-12-31": 828835000,
+      "2023-12-31": 2161680000,
+      "2024-12-31": 1711393000,
+      "2025-12-31": 1834718000
+    },
+    "fcf": {
+      "2019-12-31": 723993000.0,
+      "2020-12-31": 95304000.0,
+      "2022-12-31": 739077000.0,
+      "2023-12-31": 723181000.0,
+      "2024-12-31": 650033000.0,
+      "2025-12-31": 803193000.0
+    }
+  },
+  "valuation": {
+    "price": 141.49,
+    "notes": [
+      "DCF רגיש מאוד להנחות: להתייחס לטווח ולא למספר בודד."
+    ],
+    "rev_cagr": 0.13193633084103173,
+    "fcf_yield": 0.30784581328344796,
+    "pe": 6.587057728119181,
+    "ps": 1.8340410366214133,
+    "dcf": {
+      "low": {
+        "growth": 0.066,
+        "discount_rate": 0.11,
+        "value_per_share": 515.74
+      },
+      "base": {
+        "growth": 0.1319,
+        "discount_rate": 0.1,
+        "value_per_share": 783.12
+      },
+      "high": {
+        "growth": 0.1715,
+        "discount_rate": 0.09,
+        "value_per_share": 1082.22
+      }
+    },
+    "margin_of_safety_base": 4.534808113647608,
+    "assumptions": "FCF בסיס 0.73B$ (ממוצע 3 שנים), מניות 18M, מזומן-חוב -0.8B$, צמיחה דועכת ל-2.5% ב-10 שנים, היוון 9%/10%/11%."
+  },
+  "web_notes": "",
+  "sources": [],
+  "filing_analysis": {
+    "business_summary": "Gulfport Energy Corporation is an independent natural gas-weighted exploration and production company operating primarily in the Appalachia and Anadarko basins. Its principal operational targets include the Utica and Marcellus formations located in eastern Ohio and the SCOOP Woodford and Springer formations in central Oklahoma. The company focuses on developing these assets using advanced horizontal drilling techniques to generate cash flow, improve operating margins, and return capital to shareholders.",
+    "moat": "none evident",
+    "growth_drivers": [
+      "Development drilling and completion efforts targeting the Utica, Marcellus, and SCOOP formations",
+      "Incremental leasehold additions and resource expansion, including the acquisition of approximately 4,700 net undeveloped acres in Belmont County, Ohio"
+    ],
+    "risks_from_filing": [
+      {
+        "text": "Natural gas, oil and NGL prices fluctuate widely, and lower prices for extended time periods are likely to have a material adverse effect on our business.",
+        "section": "Item 1A"
+      },
+      {
+        "text": "All of our producing properties are located in eastern Ohio and central Oklahoma, making us vulnerable to risks associated with operating in only these regions.",
+        "section": "Item 1A"
+      },
+      {
+        "text": "Our undeveloped leasehold acreage must be drilled before the lease's expiration date in order to hold the lease by production.",
+        "section": "Item 1A"
+      }
+    ],
+    "accounting_flags": [
+      "Non-cash ceiling test impairments under the full cost method of accounting recorded in 2024 ($30.5 million in Q3 2024 and $342.7 million in Q4 2024)",
+      "Net working capital deficit of $115.9 million reported as of December 31, 2025"
+    ],
+    "mdna_takeaways": [
+      "CFO Michael Hodges resigned effective August 5, 2026, with CEO Domenic J. Dell’Osso, Jr. stepping in as interim principal financial officer.",
+      "Completed an agreement in September 2026 to acquire approximately 4,700 net undeveloped acres in Belmont County, Ohio for $83.0 million, adding about 16 net future drilling locations.",
+      "Expanded common stock repurchase program to $1.5 billion and completely redeemed outstanding preferred stock in 2025 to simplify capital structure.",
+      "Average net production for Q3 2026 was 1,057.2 MMcfe per day, down from 1,119.7 MMcfe per day in Q3 2025 due to natural declines and development program timing."
+    ],
+    "management_tone": "confident",
+    "missing": []
+  },
+  "ai": {
+    "stance": "attractive",
+    "confidence": "Medium",
+    "horizon": "medium",
+    "thesis": "Gulfport Energy Corporation is an independent natural gas-weighted exploration and production company operating primarily in the Appalachia and Anadarko basins. At the current price of $141.49, the stock trades at an attractive valuation with a single-digit P/E of 6.59 and a high FCF yield of approximately 30.8%. The company demonstrates solid cash generation capabilities, supporting capital return initiatives and resource expansion through targeted development drilling in the Utica and Marcellus formations.",
+    "bull": [
+      "High free cash flow yield of 30.78% supporting shareholder returns and capital allocation flexibility.",
+      "Strong asset base in core regions like the Utica and Marcellus formations with recent acreage expansion in Belmont County, Ohio.",
+      "Low valuation multiples including a P/E of 6.59 and P/S of 1.83 relative to historical earnings capability."
+    ],
+    "bear": [
+      "Volatile commodity prices for natural gas, oil, and NGLs could adversely affect financial performance during prolonged downturns.",
+      "Geographic concentration risk as all producing properties are located exclusively in eastern Ohio and central Oklahoma.",
+      "Accounting flags noted in filings including a net working capital deficit of $115.9 million reported as of December 31, 2025, and non-cash ceiling test impairments."
+    ],
+    "priced_in": "The current market price implies stable commodity pricing, continued strong execution on development drilling in core Appalachia and Anadarko assets, and ongoing ability to generate positive operating and free cash flows despite regional concentration and working capital deficits.",
+    "valuation_comment": "The current price of $141.49 compares favorably against the DCF base case value per share of $783.12 and the low DCF value of $515.74, indicating a substantial margin of safety (margin_of_safety_base of 4.53). P/E is modest at 6.59, though DCF models are highly sensitive to long-term growth and discount rate assumptions.",
+    "kill_criteria": [
+      "Extended structural decline in natural gas prices rendering core Utica and Marcellus assets uneconomic.",
+      "Inability to roll or refinance debt obligations given increasing long-term debt levels (reaching $0.79B in 2025) and working capital deficits.",
+      "Significant operational disruptions or regulatory bans impacting production in eastern Ohio or central Oklahoma."
+    ],
+    "watch_items": [
+      "Working capital deficit trends and liquidity management following the 2025 financial year-end report.",
+      "Permanent appointment or transition of the principal financial officer following the resignation of CFO Michael Hodges.",
+      "Production volume trends and development program timing in the Utica and Marcellus formations."
+    ],
+    "what_would_make_me_wrong": "An unexpected, prolonged collapse in natural gas prices combined with rising debt service burdens and failure to replace reserves would invalidate the bull case and cause significant capital loss.",
+    "thesis_status": "new",
+    "status_reason": "Initiating research coverage based on recent SEC filings and calculated valuation metrics."
+  },
+  "errors": [
+    "web research: web research disabled (WEB_RESEARCH=0)"
+  ],
+  "discovery": {
+    "score": 69.6,
+    "flags": [],
+    "mcap": 2609075701.2939
+  }
+}

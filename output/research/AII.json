@@ -1,0 +1,189 @@
+{
+  "ticker": "AII",
+  "date": "2026-12-20",
+  "price": 29.64,
+  "sector": "Financial Services",
+  "company": "American Integrity Insurance Group, Inc.",
+  "cik": "0002007587",
+  "filings": [
+    {
+      "form": "10-Q",
+      "filed": "2026-11-12",
+      "report_date": "2026-09-30",
+      "accession": "0002007587-26-000136",
+      "url": "https://www.sec.gov/Archives/edgar/data/2007587/000200758726000136/aii-20260930.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-08-13",
+      "report_date": "2026-06-30",
+      "accession": "0002007587-26-000093",
+      "url": "https://www.sec.gov/Archives/edgar/data/2007587/000200758726000093/aii-20260630.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-05-14",
+      "report_date": "2026-03-31",
+      "accession": "0002007587-26-000063",
+      "url": "https://www.sec.gov/Archives/edgar/data/2007587/000200758726000063/aii-20260331.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-02-27",
+      "report_date": "2025-12-31",
+      "accession": "0002007587-26-000016",
+      "url": "https://www.sec.gov/Archives/edgar/data/2007587/000200758726000016/aii-20251231.htm"
+    }
+  ],
+  "last_accession": "0002007587-26-000136",
+  "financials": {
+    "years": [
+      "2024-12-31",
+      "2025-12-31"
+    ],
+    "revenue": {
+      "2024-12-31": 204354000,
+      "2025-12-31": 276485000
+    },
+    "gross_profit": {},
+    "operating_income": {},
+    "net_income": {
+      "2024-12-31": 39742000,
+      "2025-12-31": 99621000
+    },
+    "op_cash_flow": {
+      "2024-12-31": 148909000,
+      "2025-12-31": 138192000
+    },
+    "capex": {
+      "2024-12-31": 1307000,
+      "2025-12-31": 5017000
+    },
+    "eps_diluted": {
+      "2024-12-31": 2.95,
+      "2025-12-31": 5.65
+    },
+    "shares_diluted": {
+      "2024-12-31": 12904495,
+      "2025-12-31": 17235376
+    },
+    "cash": {
+      "2024-12-31": 173220000,
+      "2025-12-31": 203902000
+    },
+    "debt": {
+      "2024-12-31": 1029000,
+      "2025-12-31": 618000
+    },
+    "equity": {
+      "2024-12-31": 162392000,
+      "2025-12-31": 337022000
+    },
+    "fcf": {
+      "2024-12-31": 147602000,
+      "2025-12-31": 133175000
+    }
+  },
+  "valuation": {
+    "price": 29.64,
+    "notes": [
+      "DCF על תזרים חופשי לא מתאים לבנקים/נדל\"ן: השתמש בהון עצמי ובמכפילים."
+    ],
+    "rev_cagr": null,
+    "fcf_yield": 0.26068962294267617,
+    "pe": 5.246017699115044,
+    "ps": 1.847682675877534,
+    "dcf": null
+  },
+  "web_notes": "",
+  "sources": [],
+  "filing_analysis": {
+    "business_summary": "American Integrity Insurance Group, Inc., through its operating subsidiaries, provides personal residential property insurance for single-family homeowners, condominium owners, vacant dwellings, and investment properties, predominantly in Florida. The company offers its coverages primarily through the voluntary market using multiple distribution channels as well as selective policy assumptions from Citizens Property Insurance Corporation. Utilizing a vertically integrated operating model and a technology-forward platform, the company manages risk selection, underwriting, actuarial analysis, distribution, and claims processing.",
+    "moat": "Specialized expertise and proprietary technology tailored to the complex Florida residential property insurance market, deep multi-channel distribution relationships, a 20-year operating history, and robust historical data.",
+    "growth_drivers": [
+      "Population growth and favorable residential property insurance market trends in Florida",
+      "Expansion into other Southeastern coastal states such as North Carolina, South Carolina, and Georgia",
+      "Selective policy take-outs from Citizens Property Insurance Corporation",
+      "Favorable operating environment following Florida legislative reforms combating legal system abuse and claims fraud"
+    ],
+    "risks_from_filing": [
+      {
+        "text": "the potential that we may face significant losses due to being a property and casualty insurer and our exposure to catastrophic events and severe weather conditions, which can be unpredictable",
+        "section": "Item 1A"
+      },
+      {
+        "text": "our loss reserves are estimates and may be inadequate to cover our actual liability for losses, and actual claims incurred have exceeded, and in the future may exceed, reserves established for claims",
+        "section": "Item 1A"
+      },
+      {
+        "text": "the dependence of our financial results on the regulatory, legal, economic and weather conditions in Florida due to the fact that we conduct substantially all of our business in Florida",
+        "section": "Item 1A"
+      },
+      {
+        "text": "our ability to obtain reinsurance coverage at commercially reasonable rates, or at all",
+        "section": "Item 1A"
+      }
+    ],
+    "accounting_flags": [
+      "Loss reserves are estimates and subject to potential inadequacy or adverse development",
+      "Reliance on complex actuarial models for pricing and catastrophe loss estimates"
+    ],
+    "mdna_takeaways": [
+      "Gross premiums written and net premiums earned continued to grow year-over-year during the first nine months of 2026 compared to 2025.",
+      "Net income for the nine months ended September 30, 2026 reached $82.4 million compared to $78.8 million in the prior year period.",
+      "Total assets expanded significantly to $1.62 billion as of September 30, 2026, up from $1.23 billion at the end of 2025.",
+      "Shareholders' equity increased to $391.2 million at September 30, 2026, supported by retained earnings and profitable operations."
+    ],
+    "management_tone": "confident",
+    "missing": [
+      "Detailed segment reporting outside of personal residential property insurance",
+      "Complete quantitative breakdown of exact losses per specific historical hurricane event within the interim periods"
+    ]
+  },
+  "ai": {
+    "stance": "attractive",
+    "confidence": "Medium",
+    "horizon": "medium",
+    "thesis": "American Integrity Insurance Group, Inc. provides personal residential property insurance predominantly in Florida, operating through a vertically integrated, technology-forward platform. The company benefits from favorable legislative reforms in Florida, steady premium growth, and geographic expansion into other Southeastern coastal states. At a P/E of 5.25x and an attractive FCF yield of approximately 26%, the stock trades at an appealing valuation relative to its strong earnings power and expanding equity base.",
+    "bull": [
+      "Strong earnings growth with diluted EPS expanding from 2.95 in 2024 to 5.65 in 2025.",
+      "Favorable operating environment following Florida legislative reforms combating legal system abuse and claims fraud.",
+      "Attractive valuation multiples, highlighted by a P/E of 5.24x and strong free cash flow generation.",
+      "Strategic expansion opportunities into other Southeastern coastal states such as North Carolina, South Carolina, and Georgia."
+    ],
+    "bear": [
+      "High concentration of business in Florida exposes financial results to regional weather, regulatory, and legal conditions.",
+      "Significant exposure to unpredictable catastrophic events and severe weather conditions inherent to property and casualty insurance.",
+      "Reliance on reinsurance availability and commercially reasonable pricing.",
+      "Inherent uncertainty in loss reserves, which are estimates and subject to potential adverse development."
+    ],
+    "priced_in": [
+      "The current price of 29.64 and a P/E of 5.25x imply that investors are heavily discounting the company due to Florida geographic concentration and catastrophe risk, while potentially underappreciating recent legislative reforms and structural profitability gains."
+    ],
+    "valuation_comment": "Per valuation notes, a DCF on free cash flow is not appropriate for insurance businesses; valuation relies on equity and multiples. The stock trades at a P/E of 5.24x, a P/S of 1.85x, and an FCF yield of 26.07%, which appear discounted relative to its reported profitability and net income of 0.10B in 2025.",
+    "kill_criteria": [
+      "Severe catastrophic weather events resulting in losses that wipe out a substantial portion of shareholders' equity.",
+      "Major adverse development in loss reserves exceeding current capital buffers.",
+      "Substantial hardening or unavailability of reinsurance markets preventing viable policy underwriting."
+    ],
+    "watch_items": [
+      "Loss ratio and combined ratio trends in upcoming quarterly filings.",
+      "Reinsurance renewal terms and costs.",
+      "Progress of expansion into Southeastern coastal states outside Florida.",
+      "Shareholders' equity growth and ongoing reserve adequacy."
+    ],
+    "what_would_make_me_wrong": "An unexpected spike in catastrophe losses or a deterioration in Florida's legal and regulatory environment that permanently impairs underwriting profitability and erodes equity.",
+    "thesis_status": "new",
+    "status_reason": "none"
+  },
+  "errors": [
+    "web research: web research disabled (WEB_RESEARCH=0)"
+  ],
+  "discovery": {
+    "score": 67.4,
+    "flags": [
+      "דילול מניות מעל 10%"
+    ],
+    "mcap": 510856534.1204
+  }
+}

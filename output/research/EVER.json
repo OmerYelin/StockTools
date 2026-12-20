@@ -1,0 +1,241 @@
+{
+  "ticker": "EVER",
+  "date": "2026-12-20",
+  "price": 28.54,
+  "sector": "Communication Services",
+  "company": "EverQuote, Inc.",
+  "cik": "0001640428",
+  "filings": [
+    {
+      "form": "10-Q",
+      "filed": "2026-11-03",
+      "report_date": "2026-09-30",
+      "accession": "0001193125-26-445464",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640428/000119312526445464/ever-20260930.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-08-04",
+      "report_date": "2026-06-30",
+      "accession": "0001193125-26-332775",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640428/000119312526332775/ever-20260630.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-05-05",
+      "report_date": "2026-03-31",
+      "accession": "0001193125-26-206363",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640428/000119312526206363/ever-20260331.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-02-24",
+      "report_date": "2025-12-31",
+      "accession": "0001193125-26-066957",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640428/000119312526066957/ever-20251231.htm"
+    }
+  ],
+  "last_accession": "0001193125-26-445464",
+  "financials": {
+    "years": [
+      "2020-12-31",
+      "2021-12-31",
+      "2022-12-31",
+      "2023-12-31",
+      "2024-12-31",
+      "2025-12-31"
+    ],
+    "revenue": {
+      "2020-12-31": 346935000,
+      "2021-12-31": 418515000,
+      "2022-12-31": 404127000,
+      "2023-12-31": 287921000,
+      "2024-12-31": 500190000,
+      "2025-12-31": 692521000
+    },
+    "gross_profit": {},
+    "operating_income": {
+      "2020-12-31": -11682000,
+      "2021-12-31": -21924000,
+      "2022-12-31": -24788000,
+      "2023-12-31": -51975000,
+      "2024-12-31": 31751000,
+      "2025-12-31": 58336000
+    },
+    "net_income": {
+      "2020-12-31": -11202000,
+      "2021-12-31": -19434000,
+      "2022-12-31": -24416000,
+      "2023-12-31": -51287000,
+      "2024-12-31": 32169000,
+      "2025-12-31": 99311000
+    },
+    "op_cash_flow": {
+      "2020-12-31": 10668000,
+      "2021-12-31": 7189000,
+      "2022-12-31": -15791000,
+      "2023-12-31": -2828000,
+      "2024-12-31": 66566000,
+      "2025-12-31": 95381000
+    },
+    "capex": {
+      "2020-12-31": 3822000,
+      "2021-12-31": 2862000,
+      "2022-12-31": 4290000,
+      "2023-12-31": 3840000,
+      "2024-12-31": 4114000,
+      "2025-12-31": 5057000
+    },
+    "eps_diluted": {
+      "2020-12-31": -0.41,
+      "2021-12-31": -0.67,
+      "2022-12-31": -0.77,
+      "2023-12-31": -1.54,
+      "2024-12-31": 0.88,
+      "2025-12-31": 2.63
+    },
+    "shares_diluted": {
+      "2020-12-31": 27329,
+      "2021-12-31": 29088,
+      "2022-12-31": 31613,
+      "2023-12-31": 33350000,
+      "2024-12-31": 36646000,
+      "2025-12-31": 37753000
+    },
+    "cash": {
+      "2020-12-31": 42870000,
+      "2021-12-31": 34851000,
+      "2022-12-31": 30835000,
+      "2023-12-31": 37956000,
+      "2024-12-31": 102116000,
+      "2025-12-31": 171379000
+    },
+    "debt": {},
+    "equity": {
+      "2020-12-31": 70982000,
+      "2021-12-31": 85125000,
+      "2022-12-31": 107486000,
+      "2023-12-31": 80907000,
+      "2024-12-31": 135368000,
+      "2025-12-31": 238040000
+    },
+    "fcf": {
+      "2020-12-31": 6846000,
+      "2021-12-31": 4327000,
+      "2022-12-31": -20081000,
+      "2023-12-31": -6668000,
+      "2024-12-31": 62452000,
+      "2025-12-31": 90324000
+    }
+  },
+  "valuation": {
+    "price": 28.54,
+    "notes": [
+      "DCF רגיש מאוד להנחות: להתייחס לטווח ולא למספר בודד."
+    ],
+    "rev_cagr": 0.13417606991953157,
+    "fcf_yield": 0.08382966395872585,
+    "pe": 10.85171102661597,
+    "ps": 1.555867071179069,
+    "dcf": {
+      "low": {
+        "growth": 0.0671,
+        "discount_rate": 0.11,
+        "value_per_share": 38.65
+      },
+      "base": {
+        "growth": 0.1342,
+        "discount_rate": 0.1,
+        "value_per_share": 55.2
+      },
+      "high": {
+        "growth": 0.1744,
+        "discount_rate": 0.09,
+        "value_per_share": 73.74
+      }
+    },
+    "margin_of_safety_base": 0.9341275402943239,
+    "assumptions": "FCF בסיס 0.09B$ (ממוצע 3 שנים), מניות 38M, מזומן-חוב 0.2B$, צמיחה דועכת ל-2.5% ב-10 שנים, היוון 9%/10%/11%."
+  },
+  "web_notes": "",
+  "sources": [],
+  "filing_analysis": {
+    "business_summary": "EverQuote operates a leading online marketplace for insurance shopping, connecting consumers with insurance carriers and agents. The platform matches high-intent, pre-validated consumer referrals with insurance providers' specific underwriting and profitability requirements. The company derives its revenue principally from consumer inquiries sold as referrals.",
+    "moat": "Proprietary data assets and algorithms combined with powerful network effects from a large scale of consumer traffic and a robust distribution network of carriers and agents.",
+    "growth_drivers": [
+      "Add more insurance providers and increase revenue per provider",
+      "Attract more consumers to the marketplace through existing and new channels",
+      "Expand platform into additional verticals beyond auto, home, and renters insurance"
+    ],
+    "risks_from_filing": [
+      {
+        "text": "our dependence on revenue from the property and casualty, or P&C, insurance industries, and specifically automotive insurance, and exposure to risks related to those industries",
+        "section": "Item 1A"
+      },
+      {
+        "text": "our dependence on our relationships with insurance provider customers with no long-term minimum financial commitments and furthermore, our reliance on a small number of insurance provider customers for a significant portion of our revenue",
+        "section": "Item 1A"
+      },
+      {
+        "text": "our dependence on third-party media sources for a significant portion of visitors to our websites and marketplace",
+        "section": "Item 1A"
+      },
+      {
+        "text": "risks related to AI, including our expected increased use of and investment in AI capabilities, and the costs associated therewith",
+        "section": "Item 1A"
+      }
+    ],
+    "accounting_flags": [
+      "Significant reliance on top customers (two largest customers accounted for 38% and 11% of total revenue for the year ended December 31, 2025)"
+    ],
+    "mdna_takeaways": [
+      "Revenue for the three months ended September 30, 2026 increased to $218.1 million from $173.9 million in the prior year period.",
+      "Income from operations improved to $23.9 million for Q3 2026 compared to $17.5 million for Q3 2025.",
+      "Net cash provided by operating activities reached $94.4 million for the nine months ended September 30, 2026.",
+      "Cash and cash equivalents stood at $229.1 million as of September 30, 2026."
+    ],
+    "management_tone": "confident",
+    "missing": [
+      "Complete cash flow statement details due to text cutoff in filings"
+    ]
+  },
+  "ai": {
+    "stance": "attractive",
+    "confidence": "Medium",
+    "horizon": "medium",
+    "thesis": "EverQuote operates a leading online marketplace connecting insurance shoppers with carriers and agents, driving significant revenue and profitability recovery through 2024 and 2025. At the current share price of $28.54, the stock trades at an attractive P/E of 10.85 and offers a robust free cash flow yield of 8.38%. With strong operating cash flow growth and a DCF base value per share of $55.20, the market appears to heavily discount the company's reliance on P&C insurance and top customer concentration risks.",
+    "bull": [
+      "Rapid recovery in revenue reaching $0.69B and net income of $0.10B in 2025, supported by expanding operating margins.",
+      "Strong free cash flow generation with FCF reaching $0.09B in 2025 and solid cash reserves.",
+      "Attractive valuation multiples including a P/E of 10.85 and a significant margin of safety relative to DCF model outputs."
+    ],
+    "bear": [
+      "High customer concentration, with the two largest customers accounting for 38% and 11% of total revenue in 2025.",
+      "Heavy dependence on the property and casualty (P&C) insurance industry, specifically automotive insurance.",
+      "Reliance on third-party media sources to attract visitors to the marketplace."
+    ],
+    "priced_in": "The current share price implies that the recent earnings recovery in 2024 and 2025 is temporary or that major risks regarding customer concentration and P&C insurance cyclicality will significantly depress future growth rates.",
+    "valuation_comment": "At $28.54, the stock trades well below the DCF base value of $55.20 and even below the low-end DCF value of $38.65 (using an 11% discount rate and 6.71% growth). Multiples such as P/E of 10.85 and P/S of 1.56 reflect a discounted valuation, though the DCF is highly sensitive to assumptions.",
+    "kill_criteria": [
+      "Loss of or material reduction in business from either of the top two insurance provider customers representing over 10% or 38% of revenue.",
+      "Permanent structural decline in automotive insurance advertising spend on digital platforms.",
+      "Consecutive quarters of negative operating cash flows and margin degradation."
+    ],
+    "watch_items": [
+      "Top customer revenue concentration percentages in annual reports.",
+      "Sustained quarterly revenue growth and operating income trends matching the trajectory seen in 2025 and Q3 2026 MD&A takeaways.",
+      "Cash and cash equivalents trajectory from operating activities."
+    ],
+    "what_would_make_me_wrong": "If major carrier customers drastically cut spending or regulatory headwinds permanently impair the insurance marketplace model, causing structural unprofitability despite current positive cash flows.",
+    "thesis_status": "new",
+    "status_reason": "none"
+  },
+  "errors": [
+    "web research: web research disabled (WEB_RESEARCH=0)"
+  ],
+  "discovery": {
+    "score": 68.3,
+    "flags": [],
+    "mcap": 1077470654.5639
+  }
+}
