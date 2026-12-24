@@ -134,3 +134,16 @@ date,ticker,price,decision,horizon,confidence,split,trigger,amount_usd,quant
 2026-12-23,GPOR,141.67999267578125,wait,medium,Low,"['wait', 'invest_now', 'wait']",-35% below 52-week high,0.0,40.3
 2026-12-23,EVER,28.639999389648438,no_ai,,Low,,,0.0,74.9
 2026-12-23,AII,28.81999969482422,no_ai,,Low,,,0.0,85.6
+2026-12-24,AAPL,342.42999267578125,no_ai,,Low,,,0.0,79.1
+2026-12-24,MSFT,460.2099914550781,no_ai,,Low,,,0.0,67.7
+2026-12-24,NVDA,140.80999755859375,wait,medium,Medium,"['wait', 'wait']",-41% below 52-week high,0.0,36.0
+2026-12-24,GOOGL,289.4200134277344,wait,medium,Low,"['wait', 'avoid', 'wait']",-28% below 52-week high,0.0,40.4
+2026-12-24,AMZN,273.239990234375,no_ai,,Low,,,0.0,77.0
+2026-12-24,META,732.0399780273438,no_ai,,Low,,,0.0,66.0
+2026-12-24,JPM,308.989990234375,no_ai,,Low,,,0.0,59.9
+2026-12-24,XOM,159.17999267578125,wait,medium,Medium,"['wait', 'wait']",5-day move +8.4% exceeds 2 sigma band (+/-7.9%),0.0,73.6
+2026-12-24,LLY,1329.22998046875,no_ai,,Low,,,0.0,82.1
+2026-12-24,COST,1046.5699462890625,no_ai,,Low,,,0.0,71.3
+2026-12-24,GPOR,148.47999572753906,wait,long,Low,"['wait', 'invest_now', 'invest_now']",-31% below 52-week high,0.0,42.7
+2026-12-24,EVER,27.90999984741211,no_ai,,Low,,,0.0,75.9
+2026-12-24,AII,29.559999465942383,no_ai,,Low,,,0.0,85.9
