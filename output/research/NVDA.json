@@ -1,0 +1,244 @@
+{
+  "ticker": "NVDA",
+  "date": "2026-12-26",
+  "price": 141.83,
+  "sector": "Technology",
+  "company": "NVIDIA CORP",
+  "cik": "0001045810",
+  "filings": [
+    {
+      "form": "10-Q",
+      "filed": "2026-12-09",
+      "report_date": "2026-10-25",
+      "accession": "0001045810-26-000101",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-08-26",
+      "report_date": "2026-07-26",
+      "accession": "0001045810-26-000075",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-05-20",
+      "report_date": "2026-04-26",
+      "accession": "0001045810-26-000052",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-02-25",
+      "report_date": "2026-01-25",
+      "accession": "0001045810-26-000021",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+    }
+  ],
+  "last_accession": "0001045810-26-000101",
+  "financials": {
+    "years": [
+      "2021-01-31",
+      "2022-01-30",
+      "2023-01-29",
+      "2024-01-28",
+      "2025-01-26",
+      "2026-01-25"
+    ],
+    "revenue": {
+      "2021-01-31": 16675000000,
+      "2022-01-30": 26914000000,
+      "2023-01-29": 26974000000,
+      "2024-01-28": 60922000000,
+      "2025-01-26": 130497000000,
+      "2026-01-25": 215938000000
+    },
+    "gross_profit": {
+      "2021-01-31": 10396000000,
+      "2022-01-30": 17475000000,
+      "2023-01-29": 15356000000,
+      "2024-01-28": 44301000000,
+      "2025-01-26": 97858000000,
+      "2026-01-25": 153463000000
+    },
+    "operating_income": {
+      "2021-01-31": 4532000000,
+      "2022-01-30": 10041000000,
+      "2023-01-29": 4224000000,
+      "2024-01-28": 32972000000,
+      "2025-01-26": 81453000000,
+      "2026-01-25": 130387000000
+    },
+    "net_income": {
+      "2021-01-31": 4332000000,
+      "2022-01-30": 9752000000,
+      "2023-01-29": 4368000000,
+      "2024-01-28": 29760000000,
+      "2025-01-26": 72880000000,
+      "2026-01-25": 120067000000
+    },
+    "op_cash_flow": {
+      "2021-01-31": 5822000000,
+      "2022-01-30": 9108000000,
+      "2023-01-29": 5641000000,
+      "2024-01-28": 28090000000,
+      "2025-01-26": 64089000000,
+      "2026-01-25": 102718000000
+    },
+    "capex": {
+      "2022-01-30": 976000000,
+      "2023-01-29": 1833000000,
+      "2024-01-28": 1069000000,
+      "2025-01-26": 3236000000,
+      "2026-01-25": 6042000000
+    },
+    "eps_diluted": {
+      "2021-01-31": 1.73,
+      "2022-01-30": 3.85,
+      "2023-01-29": 0.17,
+      "2024-01-28": 1.19,
+      "2025-01-26": 2.94,
+      "2026-01-25": 4.9
+    },
+    "shares_diluted": {
+      "2021-01-31": 2510000000,
+      "2022-01-30": 2535000000,
+      "2023-01-29": 25070000000,
+      "2024-01-28": 24940000000,
+      "2025-01-26": 24804000000,
+      "2026-01-25": 24514000000
+    },
+    "cash": {
+      "2021-01-31": 847000000,
+      "2022-01-30": 1990000000,
+      "2023-01-29": 3389000000,
+      "2024-01-28": 7280000000,
+      "2025-01-26": 8589000000,
+      "2026-01-25": 10605000000
+    },
+    "debt": {
+      "2021-01-31": 6963000000,
+      "2022-01-30": 10946000000,
+      "2023-01-29": 10953000000,
+      "2024-01-28": 9709000000,
+      "2025-01-26": 8463000000,
+      "2026-01-25": 8468000000
+    },
+    "equity": {
+      "2021-01-31": 16893000000,
+      "2022-01-30": 26612000000,
+      "2023-01-29": 22101000000,
+      "2024-01-28": 42978000000,
+      "2025-01-26": 79327000000,
+      "2026-01-25": 157293000000
+    },
+    "fcf": {
+      "2021-01-31": 5822000000.0,
+      "2022-01-30": 8132000000,
+      "2023-01-29": 3808000000,
+      "2024-01-28": 27021000000,
+      "2025-01-26": 60853000000,
+      "2026-01-25": 96676000000
+    }
+  },
+  "valuation": {
+    "price": 141.83,
+    "notes": [
+      "DCF רגיש מאוד להנחות: להתייחס לטווח ולא למספר בודד."
+    ],
+    "rev_cagr": 0.6830139148028267,
+    "fcf_yield": 0.02780586362261047,
+    "pe": 28.944897959183674,
+    "ps": 16.101013346423514,
+    "peer_median_pe": 32.69384,
+    "pe_vs_peers": -0.11466814668501246,
+    "dcf": {
+      "low": {
+        "growth": 0.3415,
+        "discount_rate": 0.11,
+        "value_per_share": 100.71
+      },
+      "base": {
+        "growth": 0.15,
+        "discount_rate": 0.1,
+        "value_per_share": 56.63
+      },
+      "high": {
+        "growth": 0.2,
+        "discount_rate": 0.09,
+        "value_per_share": 80.32
+      }
+    },
+    "margin_of_safety_base": -0.6007191708383276,
+    "assumptions": "FCF בסיס 61.52B$ (ממוצע 3 שנים), מניות 24514M, מזומן-חוב 2.1B$, צמיחה דועכת ל-2.5% ב-10 שנים, היוון 9%/10%/11%."
+  },
+  "web_notes": "",
+  "sources": [],
+  "filing_analysis": {
+    "business_summary": "NVIDIA is a data center scale AI infrastructure company that pioneered accelerated computing to solve complex computational problems. Its full-stack platform integrates GPUs, CPUs, DPUs, networking, interconnects, and an extensive software ecosystem anchored by the CUDA development platform. The company operates through two reporting segments—Compute & Networking and Graphics—addressing the Data Center, Gaming, Professional Visualization, and Automotive markets.",
+    "moat": "Protected by a comprehensive full-stack ecosystem featuring hardware and software co-design, proprietary technologies like NVLink and Tensor Cores, deep vertical integration, and the foundational CUDA software platform used by over 7.5 million developers worldwide.",
+    "growth_drivers": [
+      "Accelerating demand for accelerated computing driven by generative, agentic, reasoning, and physical AI workloads.",
+      "Scaling of next-generation Data Center platforms including Blackwell, Blackwell Ultra, and the upcoming Rubin architecture.",
+      "Expansion of enterprise AI software solutions including NVIDIA AI Enterprise, NIM, NeMo, and AI Blueprints.",
+      "Growth in Automotive solutions, including full-stack autonomous driving platforms under DRIVE Hyperion and DRIVE AGX.",
+      "Increasing adoption of RTX GPUs and on-device AI capabilities across Gaming and Professional Visualization markets."
+    ],
+    "risks_from_filing": [
+      {
+        "text": "Detailed text for Item 1A Risk Factors was omitted from the provided excerpt.",
+        "section": "Item 1A"
+      }
+    ],
+    "accounting_flags": [
+      "Provision of credit support guarantees for third-party payment obligations (including neocloud partners' leases, power, and systems) classified as credit derivatives.",
+      "Unconsolidated economic interests in Variable Interest Entities (VIEs).",
+      "Rapid surge in non-marketable securities balance from $22.25 billion to $65.53 billion.",
+      "Significant inventory growth to $39.72 billion and accounts receivable expansion to $81.03 billion."
+    ],
+    "mdna_takeaways": [
+      "Three-month revenue for Q3 fiscal 2027 reached $115.84 billion, up from $57.01 billion in the prior year period.",
+      "Nine-month net income grew to $183.30 billion, generating $122.68 billion in cash flow from operating activities.",
+      "Significant capital return to shareholders, including $61.17 billion in share repurchases and $12.32 billion in cash dividends paid during the nine-month period."
+    ],
+    "management_tone": "confident",
+    "missing": [
+      "Detailed text for Item 1A Risk Factors section.",
+      "Narrative Management's Discussion and Analysis (Item 7 narrative text was omitted, providing only financial statements and TOC)."
+    ]
+  },
+  "ai": {
+    "stance": "fair",
+    "confidence": "Medium",
+    "horizon": "long",
+    "thesis": "NVIDIA is the leading full-stack accelerated computing and AI infrastructure company, protected by a deep moat anchored by its hardware-software platform and over 7.5 million developers on CUDA. Financial execution has been hyper-scaled, with revenue growing from $16.68B in 2021 to $215.94B in 2026 and net income reaching $120.07B. However, at $141.83 per share, the market prices in aggressive multi-year growth well above standard DCF base case estimates ($56.63 per share). While its P/E of 28.9x trades at an 11.5% discount to peers, accounting flags such as neocloud credit support guarantees and expanding inventory/receivables suggest a balanced risk-reward profile. Item 1A Risk Factors were omitted from filings, limiting visibility into legal/operational disclosures.",
+    "bull": [
+      "Dominant full-stack ecosystem spanning GPUs, CPUs, networking, and software with massive developer lock-in via CUDA.",
+      "Exceptional top- and bottom-line scaling, with 2026 operating cash flow reaching $102.72B and net income reaching $120.07B.",
+      "Strong pipeline of next-generation architectures including Blackwell, Blackwell Ultra, and Rubin."
+    ],
+    "bear": [
+      "Valuation premium over standard DCF outcomes, with base ($56.63) and high ($80.32) DCF values well below the current market price of $141.83.",
+      "Accounting flags including credit support guarantees for neocloud partner leases/power classified as credit derivatives, and unconsolidated VIE interests.",
+      "Surging working capital requirements, with accounts receivable expanding to $81.03B and inventory rising to $39.72B."
+    ],
+    "priced_in": "Sustained high-double-digit growth in AI data center capital expenditures and long-term operating margin maintenance above historical tech industry norms.",
+    "valuation_comment": "At a P/E of 28.9x, NVDA trades at an 11.5% discount to the peer median P/E of 32.7x. However, standard DCF analysis indicates a negative margin of safety (-60.1% on a 15% base growth assumption using a 3-year average FCF of $61.52B). The DCF model is extremely sensitive to near-term FCF baseline assumptions and may underestimate short-term hypergrowth, but highlights long-term valuation risk if growth normalizes.",
+    "kill_criteria": [
+      "Data Center revenue growth falling below 15% year-over-year.",
+      "Significant credit losses or defaults materializing from third-party neocloud guarantee obligations.",
+      "Structural decline in developer engagement with CUDA in favor of open hardware-agnostic frameworks."
+    ],
+    "watch_items": [
+      "Working capital health, specifically collections on $81.03B in receivables and turnover of $39.72B in inventory.",
+      "Disclosure of third-party credit support derivative exposure in subsequent 10-K/10-Q filings.",
+      "Production ramp and gross margin trajectory for Blackwell and Rubin platforms."
+    ],
+    "what_would_make_me_wrong": "Data center AI spending continues to scale exponentially past 2026 without capacity digesting pauses, driving free cash flow far beyond conservative DCF projections.",
+    "thesis_status": "new",
+    "status_reason": "Initial research file established using SEC XBRL inputs and filing analysis."
+  },
+  "errors": [
+    "web research: web research disabled (WEB_RESEARCH=0)"
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "ticker": "MSFT",
+  "date": "2026-12-26",
+  "price": 466.63,
+  "sector": "Technology",
+  "company": "MICROSOFT CORP",
+  "cik": "0000789019",
+  "filings": [
+    {
+      "form": "10-Q",
+      "filed": "2026-10-28",
+      "report_date": "2026-09-30",
+      "accession": "0001193125-26-436133",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-07-29",
+      "report_date": "2026-06-30",
+      "accession": "0001193125-26-323660",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-04-29",
+      "report_date": "2026-03-31",
+      "accession": "0001193125-26-191507",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-01-28",
+      "report_date": "2025-12-31",
+      "accession": "0001193125-26-027207",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526027207/msft-20251231.htm"
+    }
+  ],
+  "last_accession": "0001193125-26-436133",
+  "financials": {
+    "years": [
+      "2021-06-30",
+      "2022-06-30",
+      "2023-06-30",
+      "2024-06-30",
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "revenue": {
+      "2021-06-30": 168088000000,
+      "2022-06-30": 198270000000,
+      "2023-06-30": 211915000000,
+      "2024-06-30": 245122000000,
+      "2025-06-30": 281724000000,
+      "2026-06-30": 331839000000
+    },
+    "gross_profit": {
+      "2021-06-30": 115856000000,
+      "2022-06-30": 135620000000,
+      "2023-06-30": 146052000000,
+      "2024-06-30": 171008000000,
+      "2025-06-30": 193893000000,
+      "2026-06-30": 225465000000
+    },
+    "operating_income": {
+      "2021-06-30": 69916000000,
+      "2022-06-30": 83383000000,
+      "2023-06-30": 88523000000,
+      "2024-06-30": 109433000000,
+      "2025-06-30": 128528000000,
+      "2026-06-30": 155237000000
+    },
+    "net_income": {
+      "2021-06-30": 61271000000,
+      "2022-06-30": 72738000000,
+      "2023-06-30": 72361000000,
+      "2024-06-30": 88136000000,
+      "2025-06-30": 101832000000,
+      "2026-06-30": 133749000000
+    },
+    "op_cash_flow": {
+      "2021-06-30": 76740000000,
+      "2022-06-30": 89035000000,
+      "2023-06-30": 87582000000,
+      "2024-06-30": 118548000000,
+      "2025-06-30": 136162000000,
+      "2026-06-30": 182935000000
+    },
+    "capex": {
+      "2021-06-30": 20622000000,
+      "2022-06-30": 23886000000,
+      "2023-06-30": 28107000000,
+      "2024-06-30": 44477000000,
+      "2025-06-30": 64551000000,
+      "2026-06-30": 115948000000
+    },
+    "eps_diluted": {
+      "2021-06-30": 8.05,
+      "2022-06-30": 9.65,
+      "2023-06-30": 9.68,
+      "2024-06-30": 11.8,
+      "2025-06-30": 13.64,
+      "2026-06-30": 17.95
+    },
+    "shares_diluted": {
+      "2021-06-30": 7608000000,
+      "2022-06-30": 7540000000,
+      "2023-06-30": 7472000000,
+      "2024-06-30": 7469000000,
+      "2025-06-30": 7465000000,
+      "2026-06-30": 7453000000
+    },
+    "cash": {
+      "2021-06-30": 14224000000,
+      "2022-06-30": 13931000000,
+      "2023-06-30": 34704000000,
+      "2024-06-30": 18315000000,
+      "2025-06-30": 30242000000,
+      "2026-06-30": 20935000000
+    },
+    "debt": {
+      "2021-06-30": 58146000000,
+      "2022-06-30": 49781000000,
+      "2023-06-30": 47237000000,
+      "2024-06-30": 44937000000,
+      "2025-06-30": 43151000000,
+      "2026-06-30": 40294000000
+    },
+    "equity": {
+      "2021-06-30": 141988000000,
+      "2022-06-30": 166542000000,
+      "2023-06-30": 206223000000,
+      "2024-06-30": 268477000000,
+      "2025-06-30": 343479000000,
+      "2026-06-30": 442387000000
+    },
+    "fcf": {
+      "2021-06-30": 56118000000,
+      "2022-06-30": 65149000000,
+      "2023-06-30": 59475000000,
+      "2024-06-30": 74071000000,
+      "2025-06-30": 71611000000,
+      "2026-06-30": 66987000000
+    }
+  },
+  "valuation": {
+    "price": 466.63,
+    "notes": [
+      "DCF רגיש מאוד להנחות: להתייחס לטווח ולא למספר בודד."
+    ],
+    "rev_cagr": 0.1374114735301586,
+    "fcf_yield": 0.0192613512328287,
+    "pe": 25.996100278551534,
+    "ps": 10.480363640199013,
+    "peer_median_pe": 32.69384,
+    "pe_vs_peers": -0.20486243651551694,
+    "dcf": {
+      "low": {
+        "growth": 0.0687,
+        "discount_rate": 0.11,
+        "value_per_share": 133.87
+      },
+      "base": {
+        "growth": 0.1374,
+        "discount_rate": 0.1,
+        "value_per_share": 201.39
+      },
+      "high": {
+        "growth": 0.1786,
+        "discount_rate": 0.09,
+        "value_per_share": 277.09
+      }
+    },
+    "margin_of_safety_base": -0.56841608983563,
+    "assumptions": "FCF בסיס 70.89B$ (ממוצע 3 שנים), מניות 7453M, מזומן-חוב -19.4B$, צמיחה דועכת ל-2.5% ב-10 שנים, היוון 9%/10%/11%."
+  },
+  "web_notes": "",
+  "sources": [],
+  "filing_analysis": {
+    "business_summary": "Microsoft develops and supports software, services, devices, and solutions across artificial intelligence, cloud computing, productivity and collaboration, and personal computing. Its portfolio includes the Microsoft Cloud and Azure, Microsoft 365, Dynamics 365, LinkedIn, Windows, Surface devices, and Xbox gaming. The company focuses on integrating AI across every layer of the technology stack to drive digital transformation for individuals and enterprise organizations globally.",
+    "moat": "Cloud economies of scale derived from large datacenters deploying computational resources at significantly lower unit costs, dynamic aggregation of customer demand to optimize computing, storage, and network resource utilization, and multi-tenancy architecture that reduces application maintenance labor costs, reinforced by end-to-end integration across the technology stack.",
+    "growth_drivers": [
+      "Adoption and scaling of AI across the technology stack, including Azure AI Foundry, custom silicon, and Microsoft 365 Copilot and agents",
+      "Expansion of Azure infrastructure-as-a-service and platform-as-a-service consumption-based cloud services",
+      "Installed base growth and ARPU expansion in Microsoft 365 Commercial and Dynamics 365, driven by transitions from on-premises to cloud subscriptions",
+      "Increased engagement and monetization of AI-enabled solutions across LinkedIn",
+      "Growth in gaming content, Game Pass subscriptions, and cloud gaming across PC, console, and mobile"
+    ],
+    "risks_from_filing": [
+      {
+        "text": "Forward-looking statements are subject to risks and uncertainties that may cause actual results to differ materially; substantive Item 1A risk disclosure text was omitted from the provided excerpt (which duplicated Item 1).",
+        "section": "Item 1A"
+      }
+    ],
+    "accounting_flags": [
+      "Significant related party transaction: $10.0 billion in revenue for the three months ended September 30, 2026, and $7.2 billion in accounts receivable from OpenAI, an equity-method investee (approximate 24% interest) with $13.0 billion in total funding commitments ($12.0 billion funded).",
+      "Use of the hypothetical liquidation at book value (HLBV) method to determine equity-method income or loss for OpenAI due to differing liquidation rights and priorities.",
+      "Recast of segment reporting structure starting in fiscal year 2027 into 'Agents and Infra' and 'Devices and Consumer', which affects goodwill and prior period comparative information.",
+      "Evaluation of variable interest entities (VIEs) concluding Microsoft is not the primary beneficiary, resulting in non-consolidation."
+    ],
+    "mdna_takeaways": [
+      "Total revenue increased to $92,279 million for the three months ended September 30, 2026, up from $77,673 million in the prior year period, driven by service and other revenue.",
+      "Operating income rose to $45,915 million from $37,961 million, with net income growing to $36,629 million compared to $27,747 million.",
+      "Capital expenditures surged significantly, with additions to property and equipment reaching $39,367 million for the quarter versus $19,394 million in the prior year period.",
+      "Net cash from operations increased to $58,000 million compared to $45,057 million in the prior period."
+    ],
+    "management_tone": "confident",
+    "missing": [
+      "Item 1A Risk Factors substantive text is missing from the provided excerpt (only table of contents and duplicate Item 1 text are present under the heading).",
+      "Item 7 Management's Discussion and Analysis narrative from the latest Form 10-K is omitted.",
+      "Item 2 Management's Discussion and Analysis narrative from the latest Form 10-Q is omitted (only unaudited financial statements and Note 1 were provided)."
+    ]
+  },
+  "ai": {
+    "stance": "expensive",
+    "confidence": "Medium",
+    "horizon": "long",
+    "thesis": "Microsoft maintains an exceptional competitive moat driven by cloud scale economies, dynamic infrastructure utilization, and enterprise software ubiquity. Financial execution remains strong, with revenue growing to $331.84B in 2026 and EPS reaching $17.95. However, at $466.63 per share, the stock trades at a severe premium relative to its cash-flow-based intrinsic value ($201.39 DCF base), driven by depressed FCF ($66.99B in 2026) due to massive CapEx additions ($39.37B in a recent quarter). Furthermore, significant related-party concentration with OpenAI ($10.0B revenue, $7.2B AR) introduces balance sheet risk that is not fully compensated for at current valuation levels.",
+    "bull": [
+      "Sustained strong top-line revenue expansion (13.7% CAGR) and robust operating earnings growth reaching $155.24B in 2026.",
+      "Strong competitive moat backed by multi-tenant cloud architecture, datacenter economies of scale, and broad enterprise integration.",
+      "Trades at a 26.0x P/E multiple, representing a 20.5% discount relative to the peer median P/E of 32.7x."
+    ],
+    "bear": [
+      "Free cash flow has contracted to $66.99B in 2026 due to surging capital expenditures ($39.37B in Q1 2027 equivalent period), driving FCF yield down to 1.93%.",
+      "Significant accounting and counterparty risk from OpenAI, accounting for $10.0B in quarterly revenue and $7.2B in accounts receivable.",
+      "Stock price of $466.63 sits well above even the DCF high-case intrinsic value estimate of $277.09 (base case margin of safety is -56.8%)."
+    ],
+    "priced_in": "The market price implies that current massive AI infrastructure CapEx will successfully taper off and translate into accelerated high-margin FCF conversion far beyond historical baseline DCF assumptions.",
+    "valuation_comment": "MSFT trades at $466.63, heavily exceeding its DCF base intrinsic value of $201.39 and high intrinsic value of $277.09. The low FCF yield of 1.93% highlights how near-term cash generation is constrained by capital spending. While its P/E of 26.0x appears reasonable compared to peers (32.7x median), DCF models are sensitive to front-loaded CapEx; nonetheless, current levels afford little margin of safety. Note that Item 1A risk details and full narrative MD&A were missing from the filing inputs.",
+    "kill_criteria": [
+      "Deceleration of cloud and revenue growth below 10% per year.",
+      "Inability to collect or write-down on the $7.2B accounts receivable balance from OpenAI.",
+      "Continued CapEx expansion without a corresponding re-acceleration in FCF generation over 6-8 quarters."
+    ],
+    "watch_items": [
+      "Quarterly CapEx trends and cash conversion efficiency relative to AI deployment.",
+      "Resolution and ongoing revenue/AR disclosure regarding the OpenAI related-party relationship.",
+      "Transition metrics and goodwill allocation following the FY27 segment recast into 'Agents and Infra' and 'Devices and Consumer'."
+    ],
+    "what_would_make_me_wrong": "If front-loaded AI CapEx yields immediate pricing power and massive high-margin enterprise AI adoption, rapidly expanding FCF and making current cash flow suppression temporary.",
+    "thesis_status": "new",
+    "status_reason": "Initial coverage setup; no prior thesis recorded."
+  },
+  "errors": [
+    "web research: web research disabled (WEB_RESEARCH=0)"
+  ]
+}

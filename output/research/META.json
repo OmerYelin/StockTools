@@ -1,0 +1,230 @@
+{
+  "ticker": "META",
+  "date": "2026-12-26",
+  "price": 736.89,
+  "sector": "Communication Services",
+  "company": "Meta Platforms, Inc.",
+  "cik": "0001326801",
+  "filings": [
+    {
+      "form": "10-Q",
+      "filed": "2026-10-22",
+      "report_date": "2026-09-30",
+      "accession": "0001628280-26-066773",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-07-30",
+      "report_date": "2026-06-30",
+      "accession": "0001628280-26-050705",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/meta-20260630.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-04-30",
+      "report_date": "2026-03-31",
+      "accession": "0001628280-26-028526",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-01-29",
+      "report_date": "2025-12-31",
+      "accession": "0001628280-26-003942",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm"
+    }
+  ],
+  "last_accession": "0001628280-26-066773",
+  "financials": {
+    "years": [
+      "2020-12-31",
+      "2021-12-31",
+      "2022-12-31",
+      "2023-12-31",
+      "2024-12-31",
+      "2025-12-31"
+    ],
+    "revenue": {
+      "2020-12-31": 85965000000,
+      "2021-12-31": 117929000000,
+      "2022-12-31": 116609000000,
+      "2023-12-31": 134902000000,
+      "2024-12-31": 164501000000,
+      "2025-12-31": 200966000000
+    },
+    "gross_profit": {},
+    "operating_income": {
+      "2020-12-31": 32671000000,
+      "2021-12-31": 46753000000,
+      "2022-12-31": 28944000000,
+      "2023-12-31": 46751000000,
+      "2024-12-31": 69380000000,
+      "2025-12-31": 83276000000
+    },
+    "net_income": {
+      "2020-12-31": 29146000000,
+      "2021-12-31": 39370000000,
+      "2022-12-31": 23200000000,
+      "2023-12-31": 39098000000,
+      "2024-12-31": 62360000000,
+      "2025-12-31": 60458000000
+    },
+    "op_cash_flow": {
+      "2020-12-31": 38747000000,
+      "2021-12-31": 57683000000,
+      "2022-12-31": 50475000000,
+      "2023-12-31": 71113000000,
+      "2024-12-31": 91328000000,
+      "2025-12-31": 115800000000
+    },
+    "capex": {
+      "2020-12-31": 15163000000,
+      "2021-12-31": 18690000000,
+      "2022-12-31": 31186000000,
+      "2023-12-31": 27045000000,
+      "2024-12-31": 37256000000,
+      "2025-12-31": 69691000000
+    },
+    "eps_diluted": {
+      "2020-12-31": 10.09,
+      "2021-12-31": 13.77,
+      "2022-12-31": 8.59,
+      "2023-12-31": 14.87,
+      "2024-12-31": 23.86,
+      "2025-12-31": 23.49
+    },
+    "shares_diluted": {
+      "2020-12-31": 2888000000,
+      "2021-12-31": 2859000000,
+      "2022-12-31": 2702000000,
+      "2023-12-31": 2629000000,
+      "2024-12-31": 2614000000,
+      "2025-12-31": 2574000000
+    },
+    "cash": {
+      "2020-12-31": 17576000000,
+      "2021-12-31": 16601000000,
+      "2022-12-31": 14681000000,
+      "2023-12-31": 41862000000,
+      "2024-12-31": 43889000000,
+      "2025-12-31": 35873000000
+    },
+    "debt": {
+      "2021-12-31": 0,
+      "2022-12-31": 9923000000,
+      "2023-12-31": 18385000000,
+      "2024-12-31": 28826000000,
+      "2025-12-31": 58744000000
+    },
+    "equity": {
+      "2020-12-31": 128290000000,
+      "2021-12-31": 124879000000,
+      "2022-12-31": 125713000000,
+      "2023-12-31": 153168000000,
+      "2024-12-31": 182637000000,
+      "2025-12-31": 217243000000
+    },
+    "fcf": {
+      "2020-12-31": 23584000000,
+      "2021-12-31": 38993000000,
+      "2022-12-31": 19289000000,
+      "2023-12-31": 44068000000,
+      "2024-12-31": 54072000000,
+      "2025-12-31": 46109000000
+    }
+  },
+  "valuation": {
+    "price": 736.89,
+    "notes": [
+      "DCF רגיש מאוד להנחות: להתייחס לטווח ולא למספר בודד."
+    ],
+    "rev_cagr": 0.14255073267286789,
+    "fcf_yield": 0.02430941444905537,
+    "pe": 31.37037037037037,
+    "ps": 9.438187852671597,
+    "peer_median_pe": 18.938486,
+    "pe_vs_peers": 0.6564349637225684,
+    "dcf": {
+      "low": {
+        "growth": 0.0713,
+        "discount_rate": 0.11,
+        "value_per_share": 261.86
+      },
+      "base": {
+        "growth": 0.1426,
+        "discount_rate": 0.1,
+        "value_per_share": 399.89
+      },
+      "high": {
+        "growth": 0.1853,
+        "discount_rate": 0.09,
+        "value_per_share": 555.01
+      }
+    },
+    "margin_of_safety_base": -0.4573274165750655,
+    "assumptions": "FCF בסיס 48.08B$ (ממוצע 3 שנים), מניות 2574M, מזומן-חוב -22.9B$, צמיחה דועכת ל-2.5% ב-10 שנים, היוון 9%/10%/11%."
+  },
+  "web_notes": "",
+  "sources": [],
+  "filing_analysis": {
+    "business_summary": "Meta Platforms, Inc. builds technologies that enable people to connect, find communities, and grow businesses across mobile devices, personal computers, virtual reality headsets, and AI glasses. The company operates two primary segments: Family of Apps (FoA), which includes Facebook, Instagram, Messenger, Threads, and WhatsApp, and Reality Labs (RL), which develops augmented and virtual reality hardware, software, and content. Meta generates substantially all of its revenue from selling advertising placements on its family of apps to marketers.",
+    "moat": "none evident",
+    "growth_drivers": [
+      "Artificial intelligence (AI) investments powering discovery engines, content ranking, generative AI experiences, and advertising tools",
+      "Wearables initiatives, including AI glasses (Ray-Ban Meta, Oakley Meta) and AR devices",
+      "Expansion into immersive computing and the metaverse via Meta Quest devices and Reality Labs platforms",
+      "Product engagement initiatives including Reels, Threads, WhatsApp Channels, and Meta AI assistant"
+    ],
+    "risks_from_filing": [],
+    "accounting_flags": [
+      "DAP metrics rely on complex algorithms, machine learning models, and survey data with an estimated error margin of ~3% worldwide DAP",
+      "Methodology update in Q4 2025 increased estimated violating accounts to less than 5% of DAP",
+      "Challenges in user geography attribution due to reliance on IP addresses, proxy servers, and self-disclosed locations",
+      "Significant judgment applied in allocating shared operating expenses between Family of Apps (FoA) and Reality Labs (RL) segments"
+    ],
+    "mdna_takeaways": [],
+    "management_tone": "confident",
+    "missing": [
+      "Item 1A Risk Factors content was omitted/truncated from the filing text (only the table of contents entry was provided).",
+      "Item 7 MD&A textual discussion of results of operations and financial condition was omitted from the 10-K excerpt.",
+      "Form 10-Q MD&A narrative analysis was omitted (only introductory boilerplate, balance sheet, and partial income statement were included)."
+    ]
+  },
+  "ai": {
+    "stance": "expensive",
+    "confidence": "Medium",
+    "horizon": "long",
+    "thesis": "Meta Platforms maintains dominant global reach and monetization power through its Family of Apps, delivering $200.97B in revenue and $83.28B in operating income in 2025. However, aggressive infrastructure and Reality Labs investments have expanded total debt from zero in 2021 to $58.74B in 2025, while 2025 free cash flow compressed to $46.11B and net income declined to $60.46B. At $736.89, the shares trade at 31.37x earnings—a 65.6% premium to peers—and significantly above our DCF high-case value of $555.01. Note that filing textual MD&A and Item 1A Risk Factors were omitted from input data, and web research was unavailable, necessitating analytical conservatism.",
+    "bull": [
+      "Scale advantages and AI-driven targeting continue to drive double-digit top-line growth, with revenue reaching $200.97B in 2025.",
+      "Robust operating cash generation of $115.80B in 2025 provides ample internal funding for core platform and generative AI initiatives.",
+      "Emerging monetization optionality across wearables (AI glasses), WhatsApp Channels, and Threads could expand monetization surfaces."
+    ],
+    "bear": [
+      "Free cash flow fell from $54.07B in 2024 to $46.11B in 2025, and net income dipped from $62.36B to $60.46B, signaling margin and capex pressure.",
+      "Balance sheet leverage has increased substantially, with debt rising to $58.74B against $35.87B in cash, turning the company net-debt negative.",
+      "Current valuation at 31.37x P/E and a 2.43% FCF yield trades substantially above the peer median P/E of 18.94x, offering negative margin of safety (-45.7% vs. base DCF)."
+    ],
+    "priced_in": "The market price of $736.89 prices in flawless execution, continued advertising revenue expansion above historical GDP-plus rates, frictionless monetization of AI investments, and eventual operating profitability from Reality Labs without capex drag.",
+    "valuation_comment": "Meta trades at $736.89, far above the computed DCF valuation spectrum of $261.86 (low: 7.1% growth, 11% discount rate), $399.89 (base: 14.3% growth, 10% discount rate), and $555.01 (high: 18.5% growth, 9% discount rate). The base case implies a negative margin of safety of -45.7%. While DCF models are highly sensitive to long-term discount rates and growth decay assumptions, the P/E of 31.37x compared to the peer median of 18.94x confirms the stock is trading at an elevated valuation relative to both historical cash generation and industry comparables.",
+    "kill_criteria": [
+      "Annual free cash flow contracting below $35B due to sustained capital expenditures without revenue offset.",
+      "Annual revenue growth falling below 8% on advertising saturation or loss of market share.",
+      "Total debt exceeding $70B while cash reserves fall below $30B.",
+      "Core DAP engagement contracting persistently across primary monetization regions."
+    ],
+    "watch_items": [
+      "Capital expenditure trajectories and their impact on net cash and free cash flow conversion.",
+      "Operating losses and corporate cost allocation methodology between Family of Apps and Reality Labs.",
+      "Debt servicing costs and balance sheet management given the rise to $58.74B in debt.",
+      "Impact of DAP methodology changes and violating account disclosures on reported user metrics."
+    ],
+    "what_would_make_me_wrong": "A swift reacceleration in FCF toward $70B+ driven by high-margin AI ad software pricing power, combined with material capex moderation and direct profitability in wearables and Reality Labs.",
+    "thesis_status": "new",
+    "status_reason": "Initial research file establishment; no prior thesis on record."
+  },
+  "errors": [
+    "web research: web research disabled (WEB_RESEARCH=0)"
+  ]
+}
