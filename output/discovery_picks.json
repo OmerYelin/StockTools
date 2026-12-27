@@ -1,26 +1,37 @@
 {
   "picks": [
     {
+      "ticker": "UROY",
+      "name": "Uranium Royalty Corp.",
+      "since": "2026-12-27",
+      "stance": "attractive",
+      "confidence": "High",
+      "score": 74.6,
+      "mcap": 342964873.2983,
+      "flags": [],
+      "reason": "Uranium Royalty Corp. operates as a diversified royalty and critical minerals company with significant exposure to uranium and cash-flowing soda ash assets following the transformational Sweetwater Acquisition. At the current share price of $2.46, the valuation trades at an attractive P/E of 8.48x a"
+    },
+    {
       "ticker": "GPOR",
       "name": "GULFPORT ENERGY CORP",
       "since": "2026-12-20",
       "stance": "attractive",
       "confidence": "Medium",
-      "score": 69.6,
-      "mcap": 2609075701.2939,
+      "score": 70.7,
+      "mcap": 2790525233.7646,
       "flags": [],
       "reason": "Gulfport Energy Corporation is an independent natural gas-weighted exploration and production company operating primarily in the Appalachia and Anadarko basins. At the current price of $141.49, the stock trades at an attractive valuation with a single-digit P/E of 6.59 and a high FCF yield of approx"
     },
     {
-      "ticker": "EVER",
-      "name": "EverQuote, Inc.",
-      "since": "2026-12-20",
+      "ticker": "SM",
+      "name": "SM Energy Co",
+      "since": "2026-12-27",
       "stance": "attractive",
       "confidence": "Medium",
-      "score": 68.3,
-      "mcap": 1077470654.5639,
+      "score": 68.6,
+      "mcap": 3437349929.8096,
       "flags": [],
-      "reason": "EverQuote operates a leading online marketplace connecting insurance shoppers with carriers and agents, driving significant revenue and profitability recovery through 2024 and 2025. At the current share price of $28.54, the stock trades at an attractive P/E of 10.85 and offers a robust free cash flo"
+      "reason": "SM Energy Co is an independent energy company engaged in the acquisition, exploration, development, and production of crude oil, natural gas, and natural gas liquids in top-tier U.S. basins, including the Permian Basin, South Texas, the Uinta Basin, and the DJ Basin. At the current price of 29.89, t"
     },
     {
       "ticker": "AII",
@@ -28,12 +39,49 @@
       "since": "2026-12-20",
       "stance": "attractive",
       "confidence": "Medium",
-      "score": 67.4,
-      "mcap": 510856534.1204,
+      "score": 68.0,
+      "mcap": 507581836.3495,
       "flags": [
         "דילול מניות מעל 10%"
       ],
       "reason": "American Integrity Insurance Group, Inc. provides personal residential property insurance predominantly in Florida, operating through a vertically integrated, technology-forward platform. The company benefits from favorable legislative reforms in Florida, steady premium growth, and geographic expans"
+    },
+    {
+      "ticker": "EVER",
+      "name": "EverQuote, Inc.",
+      "since": "2026-12-20",
+      "stance": "attractive",
+      "confidence": "Medium",
+      "score": 67.5,
+      "mcap": 1062369396.9574,
+      "flags": [],
+      "reason": "EverQuote operates a leading online marketplace connecting insurance shoppers with carriers and agents, driving significant revenue and profitability recovery through 2024 and 2025. At the current share price of $28.54, the stock trades at an attractive P/E of 10.85 and offers a robust free cash flo"
+    },
+    {
+      "ticker": "EPSN",
+      "name": "Epsilon Energy Ltd.",
+      "since": "2026-12-27",
+      "stance": "attractive",
+      "confidence": "Medium",
+      "score": 66.7,
+      "mcap": 117635636.9936,
+      "flags": [
+        "נזילות נמוכה"
+      ],
+      "reason": "Epsilon Energy Ltd. is a North American onshore independent natural gas and oil company with operations spanning the Appalachian, Powder River, Permian, and Western Canadian Sedimentary Basins, alongside a 35% interest in the Auburn Gas Gathering System. The company exhibits steady operational cash "
+    },
+    {
+      "ticker": "EE",
+      "name": "Excelerate Energy, Inc.",
+      "since": "2026-12-27",
+      "stance": "attractive",
+      "confidence": "Medium",
+      "score": 65.8,
+      "mcap": 1301490122.5,
+      "flags": [
+        "דילול מניות מעל 10%"
+      ],
+      "reason": "Excelerate Energy owns and operates vital floating and onshore LNG regasification and natural gas infrastructure assets globally, underpinned by long-term take-or-pay contracts that deliver stable cash flows and high switching costs. The business demonstrates expanding operating income and robust fr"
     }
   ]
 }

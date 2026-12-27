@@ -1,0 +1,169 @@
+{
+  "ticker": "ARX",
+  "date": "2026-12-27",
+  "price": 20.06,
+  "sector": "Financial Services",
+  "company": "Accelerant Holdings",
+  "cik": "0001997350",
+  "filings": [
+    {
+      "form": "10-Q",
+      "filed": "2026-11-12",
+      "report_date": "2026-09-30",
+      "accession": "0001997350-26-000023",
+      "url": "https://www.sec.gov/Archives/edgar/data/1997350/000199735026000023/arx-20260930.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-08-13",
+      "report_date": "2026-06-30",
+      "accession": "0001997350-26-000015",
+      "url": "https://www.sec.gov/Archives/edgar/data/1997350/000199735026000015/arx-20260630.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-05-13",
+      "report_date": "2026-03-31",
+      "accession": "0001997350-26-000011",
+      "url": "https://www.sec.gov/Archives/edgar/data/1997350/000199735026000011/arx-20260331.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-03-18",
+      "report_date": "2025-12-31",
+      "accession": "0001997350-26-000003",
+      "url": "https://www.sec.gov/Archives/edgar/data/1997350/000199735026000003/arx-20251231.htm"
+    }
+  ],
+  "last_accession": "0001997350-26-000023",
+  "financials": {
+    "years": [
+      "2023-12-31",
+      "2024-12-31",
+      "2025-12-31"
+    ],
+    "revenue": {
+      "2023-12-31": 344000000,
+      "2024-12-31": 602600000,
+      "2025-12-31": 912900000
+    },
+    "gross_profit": {},
+    "operating_income": {},
+    "net_income": {},
+    "op_cash_flow": {
+      "2023-12-31": 290000000,
+      "2024-12-31": 785700000,
+      "2025-12-31": 445100000
+    },
+    "capex": {},
+    "eps_diluted": {
+      "2023-12-31": -0.29,
+      "2024-12-31": 0.14,
+      "2025-12-31": -7.49
+    },
+    "shares_diluted": {
+      "2023-12-31": 165604641,
+      "2024-12-31": 199663694,
+      "2025-12-31": 190260158
+    },
+    "cash": {
+      "2023-12-31": 775400000,
+      "2024-12-31": 1225700000,
+      "2025-12-31": 1716200000
+    },
+    "debt": {
+      "2024-12-31": 121400000,
+      "2025-12-31": 121300000
+    },
+    "equity": {
+      "2024-12-31": 304300000,
+      "2025-12-31": 697700000
+    },
+    "fcf": {
+      "2023-12-31": 290000000.0,
+      "2024-12-31": 785700000.0,
+      "2025-12-31": 445100000.0
+    }
+  },
+  "valuation": {
+    "price": 20.06,
+    "notes": [
+      "DCF על תזרים חופשי לא מתאים לבנקים/נדל\"ן: השתמש בהון עצמי ובמכפילים."
+    ],
+    "rev_cagr": 0.6290423781373651,
+    "fcf_yield": 0.11662155087620744,
+    "ps": 4.180763248417132,
+    "dcf": null
+  },
+  "web_notes": "",
+  "sources": [],
+  "filing_analysis": {
+    "business_summary": "ARX operates a data-driven risk exchange that connects specialty insurance underwriters, typically managing general agents (MGAs), with risk capital partners including insurers, reinsurers, and institutional investors. The company's proprietary technology platform ingests policy and third-party data to reduce information asymmetries, streamline the traditional insurance value chain, and automate portfolio monitoring. Additionally, ARX provides MGA incubation and operational support through segments like Mission Underwriters and retains a portion of underwriting risk through owned insurance and reinsurance companies.",
+    "moat": "Proprietary technology platform ingesting complex data across tens of thousands of attributes, a highly selective member vetting process that declines around 90% of applicants, and a scaling network of mutually reinforcing members and risk capital partners.",
+    "growth_drivers": [
+      "Expansion of the Accelerant Risk Exchange to new Members and Risk Capital Partners",
+      "Growth in Exchange Written Premium through member scaling and new product introductions",
+      "Geographic expansion into new markets and jurisdictions",
+      "MGA incubation and support through Mission Underwriters"
+    ],
+    "risks_from_filing": [
+      {
+        "text": "Risks related to the pending merger with Cherry Tree BidCo, including potential failure to complete the merger, termination fees, diversion of management attention, and disruptions to ongoing business operations.",
+        "section": "Item 1A"
+      }
+    ],
+    "accounting_flags": [
+      "Large non-cash profits interest distribution expense related to the settlement of all outstanding profits interest awards through common share distributions at the time of the IPO."
+    ],
+    "mdna_takeaways": [
+      "Exchange Written Premium and revenues have grown substantially since inception, driven by an expanding base of Members and Risk Capital Partners.",
+      "The company maintains a capital-light model for its core Risk Exchange while utilizing its Underwriting segment as a strategic asset for capacity and flexibility.",
+      "A definitive merger agreement was entered into on August 13, 2026, pursuant to which Accelerant Holdings will become a wholly owned subsidiary of Cherry Tree BidCo (Parent)."
+    ],
+    "management_tone": "neutral",
+    "missing": [
+      "Item 7 full financial results and detailed tables for the latest period beyond the introductory excerpts provided."
+    ]
+  },
+  "ai": {
+    "stance": "fair",
+    "confidence": "Medium",
+    "horizon": "medium",
+    "thesis": "Accelerant Holdings (ARX) operates a data-driven risk exchange connecting specialty insurance underwriters and managing general agents with risk capital partners, supported by proprietary technology and MGA incubation. Revenue has expanded rapidly from $0.34B in 2023 to $0.91B in 2025, alongside a solid cash position of $1.72B. However, profitability remains volatile with diluted EPS swinging to -7.49 in 2025 due to accounting charges, and a pending merger agreement with Cherry Tree BidCo introduces significant structural event risk.",
+    "bull": [
+      "Rapid revenue CAGR of over 60% driven by expansion of the Accelerant Risk Exchange and Exchange Written Premium.",
+      "Strong balance sheet featuring $1.72B in cash against minimal debt of $0.12B as of 2025.",
+      "Proprietary technology platform and strict vetting process creating a defensible moat in specialty insurance."
+    ],
+    "bear": [
+      "Severe net income and EPS deterioration in 2025 (diluted EPS of -7.49) driven by non-cash profits interest distribution expenses and operational scaling costs.",
+      "Pending merger agreement with Cherry Tree BidCo creates deal completion risk, potential termination fees, and management distraction.",
+      "Data limits and missing full Item 7 financial tables per SEC filing notes reduce visibility into detailed segment profitability."
+    ],
+    "priced_in": [
+      "The current share price of $20.06 and P/S multiple of 4.18x reflect continued strong top-line momentum and robust cash accumulation, while factoring in the ongoing uncertainty and potential ceiling imposed by the pending Cherry Tree BidCo acquisition."
+    ],
+    "valuation_comment": "A traditional DCF on free cash flow is unsuited for this business model per model notes, so valuation relies on book value, an FCF yield of 11.66%, and a P/S multiple of 4.18x. These multiples capture the rapid revenue growth but must be weighed against earnings volatility and the pending merger transaction.",
+    "kill_criteria": [
+      "Termination of the Cherry Tree BidCo merger agreement under adverse financial or legal circumstances.",
+      "Continued deterioration of net income and negative EPS trends failing to stabilize post-IPO adjustments.",
+      "Significant decline in Exchange Written Premium growth or loss of key risk capital partners."
+    ],
+    "watch_items": [
+      "Updates regarding the progress and regulatory approval timeline of the pending merger with Cherry Tree BidCo.",
+      "Stabilization of net income and EPS figures following the non-cash charges related to profits interest awards.",
+      "Ongoing growth metrics for Exchange Written Premium and expansion of Members."
+    ],
+    "what_would_make_me_wrong": "An unexpected collapse in top-line growth combined with the failure of the pending merger and persistent bottom-line losses would prove an investment thesis wrong.",
+    "thesis_status": "new",
+    "status_reason": ""
+  },
+  "errors": [
+    "web research: web research disabled (WEB_RESEARCH=0)"
+  ],
+  "discovery": {
+    "score": 67.4,
+    "flags": [],
+    "mcap": 3816618667.8701
+  }
+}

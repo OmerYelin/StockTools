@@ -1,0 +1,182 @@
+{
+  "ticker": "UROY",
+  "date": "2026-12-27",
+  "price": 2.46,
+  "sector": "Energy",
+  "company": "Uranium Royalty Corp.",
+  "cik": "0002143673",
+  "filings": [
+    {
+      "form": "10-Q",
+      "filed": "2026-12-08",
+      "report_date": "2026-10-31",
+      "accession": "0001193125-26-490027",
+      "url": "https://www.sec.gov/Archives/edgar/data/2143673/000119312526490027/uroy-20261031.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-09-14",
+      "report_date": "2026-07-31",
+      "accession": "0001193125-26-390681",
+      "url": "https://www.sec.gov/Archives/edgar/data/2143673/000119312526390681/uroy-20260731.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-07-28",
+      "report_date": "2026-04-30",
+      "accession": "0001193125-26-321135",
+      "url": "https://www.sec.gov/Archives/edgar/data/2143673/000119312526321135/uroy-20260430.htm"
+    }
+  ],
+  "last_accession": "0001193125-26-490027",
+  "financials": {
+    "years": [
+      "2024-04-30",
+      "2025-04-30",
+      "2026-04-30"
+    ],
+    "revenue": {
+      "2024-04-30": 31205000,
+      "2025-04-30": 11213000,
+      "2026-04-30": 186807000
+    },
+    "gross_profit": {},
+    "operating_income": {
+      "2024-04-30": 5091000,
+      "2025-04-30": -3444000,
+      "2026-04-30": 48319000
+    },
+    "net_income": {
+      "2024-04-30": 13705000,
+      "2025-04-30": -4509000,
+      "2026-04-30": 40249000
+    },
+    "op_cash_flow": {
+      "2024-04-30": -76434000,
+      "2025-04-30": -15059000,
+      "2026-04-30": 178456000
+    },
+    "capex": {},
+    "eps_diluted": {
+      "2024-04-30": 0.12,
+      "2025-04-30": -0.04,
+      "2026-04-30": 0.29
+    },
+    "shares_diluted": {
+      "2024-04-30": 115155252,
+      "2025-04-30": 126795491,
+      "2026-04-30": 139416613
+    },
+    "cash": {
+      "2025-04-30": 9374000,
+      "2026-04-30": 241956000
+    },
+    "debt": {},
+    "equity": {
+      "2024-04-30": 200414000,
+      "2025-04-30": 215103000,
+      "2026-04-30": 312770000
+    },
+    "fcf": {
+      "2024-04-30": -76434000.0,
+      "2025-04-30": -15059000.0,
+      "2026-04-30": 178456000.0
+    }
+  },
+  "valuation": {
+    "price": 2.46,
+    "notes": [
+      "DCF רגיש מאוד להנחות: להתייחס לטווח ולא למספר בודד."
+    ],
+    "rev_cagr": 1.4467211692490163,
+    "fcf_yield": 0.5203331788794374,
+    "pe": 8.482758620689655,
+    "ps": 1.8359315656265558,
+    "dcf": {
+      "low": {
+        "growth": 0.7234,
+        "discount_rate": 0.11,
+        "value_per_share": 185.9
+      },
+      "base": {
+        "growth": 0.15,
+        "discount_rate": 0.1,
+        "value_per_share": 30.57
+      },
+      "high": {
+        "growth": 0.2,
+        "discount_rate": 0.09,
+        "value_per_share": 42.66
+      }
+    },
+    "margin_of_safety_base": 11.426829268292684,
+    "assumptions": "FCF בסיס 0.18B$ (ממוצע 3 שנים), מניות 139M, מזומן-חוב 0.2B$, צמיחה דועכת ל-2.5% ב-10 שנים, היוון 9%/10%/11%."
+  },
+  "web_notes": "",
+  "sources": [],
+  "filing_analysis": {
+    "business_summary": "Uranium Royalty Corp. is a diversified royalty and critical minerals company with significant exposure to uranium and soda ash. The company acquires and manages royalty interests, physical uranium inventories, and an expansive land package in the United States, including major land and mineral rights in Wyoming and Utah. Following the Sweetwater Acquisition, the business combines long-life uranium interests with cash-flowing cornerstone soda ash royalty and landholding operations.",
+    "moat": "Extensive fee surface and mineral rights portfolio across Wyoming and Utah (including approximately 850,000 acres of fee surface and 4.5 million acres of mineral rights), combined with a diversified portfolio of non-operating royalty interests providing commodity exposure without direct mining and operating costs.",
+    "growth_drivers": [
+      "Macro demand for increased electricity generation and clean energy driven by data center and AI development",
+      "Global push for nuclear energy, energy independence, and favorable government policies and legislation (such as the U.S. executive policy objectives and DOE financing support)",
+      "Expansion of the royalty and critical minerals portfolio through strategic investments, streams, debt, equity, and physical uranium purchases",
+      "Cash flows and development projects from the newly acquired Sweetwater soda ash assets and landholdings"
+    ],
+    "risks_from_filing": [],
+    "accounting_flags": [
+      "Accounting acquisition of the Sweetwater Entities by Old URC on July 27, 2026, resulting in a step-up of assets acquired and liabilities assumed to fair value",
+      "Significant increase in debt, long-term liabilities, and non-controlling interest following the Sweetwater transaction",
+      "Recapitalization and redomicile transaction from a Canadian corporation (CBCA) to a Delaware corporation"
+    ],
+    "mdna_takeaways": [
+      "Completed the transformational Sweetwater Acquisition on July 27, 2026, adding cornerstone soda ash operations, significant landholdings, and substantial new assets and liabilities.",
+      "Total revenue for the six months ended October 31, 2026 increased significantly to $66.83 million, largely driven by sales of uranium inventory ($50.97 million) and royalty/surface/rental revenues from the Sweetwater assets.",
+      "Net income for the six months ended October 31, 2026 was $12.92 million, supported by gains on subscription receipts liability and foreign exchange gains, offset by higher interest expenses, depletion, and transaction costs related to Sweetwater."
+    ],
+    "management_tone": "confident",
+    "missing": [
+      "Item 1A Risk Factors specific text in the provided excerpt"
+    ]
+  },
+  "ai": {
+    "stance": "attractive",
+    "confidence": "High",
+    "horizon": "long",
+    "thesis": "Uranium Royalty Corp. operates as a diversified royalty and critical minerals company with significant exposure to uranium and cash-flowing soda ash assets following the transformational Sweetwater Acquisition. At the current share price of $2.46, the valuation trades at an attractive P/E of 8.48x and an exceptional FCF yield of 52%, heavily discounted relative to the base case DCF value of $30.57. The extensive fee surface and mineral rights portfolio in Wyoming and Utah, combined with macro tailwinds from clean energy and nuclear power demand, provides a robust long-term investment profile.",
+    "bull": [
+      "Transformational Sweetwater Acquisition adds cash-flowing cornerstone soda ash operations and substantial landholdings, bridging the gap to recurring revenues.",
+      "Massive asset backing with approximately 850,000 acres of fee surface and 4.5 million acres of mineral rights across Wyoming and Utah.",
+      "Attractive valuation metrics including an 8.48x P/E ratio and 52% FCF yield based on fiscal 2026 financial expansion.",
+      "Strong secular tailwinds from global nuclear energy adoption, energy independence, and clean energy demand driven by data centers and AI."
+    ],
+    "bear": [
+      "Significant increase in debt, long-term liabilities, and non-controlling interest resulting from the Sweetwater transaction.",
+      "Accounting complexity and step-up of assets and liabilities from the redomicile and acquisition transactions.",
+      "DCF model is highly sensitive to growth and discount rate assumptions, requiring cautious interpretation of absolute valuation outputs."
+    ],
+    "priced_in": "The current price of $2.46 implies a modest valuation multiple of 8.48x P/E and a P/S ratio of 1.84x, reflecting initial skepticism regarding debt loads and integration risks from the Sweetwater transaction while largely ignoring the substantial underlying asset base and surging cash flow generation.",
+    "valuation_comment": "The current price of $2.46 sits at a steep discount to the DCF base case of $30.57 (and range of $185.90 high-growth to lower bounds), offering a wide margin of safety of 11.43x based on the model. Multiples such as 8.48x P/E and 1.84x P/S contrast favorably against the explosive revenue CAGR and positive operating cash flow of 0.18B in 2026. However, DCF models are highly sensitive to long-term discount rates and growth projections, so the valuation should be treated as a scenario range rather than a fixed target.",
+    "kill_criteria": [
+      "Severe operational disruption or sustained negative cash flows from the newly acquired Sweetwater soda ash and uranium assets.",
+      "Unmanageable debt defaults or severe dilution resulting from the integration of the Sweetwater Entities.",
+      "Permanent adverse shifts in U.S. or global regulatory frameworks regarding uranium mining and nuclear energy."
+    ],
+    "watch_items": [
+      "Integration progress and debt servicing capacity following the Sweetwater Acquisition.",
+      "Quarterly revenue sustainability from physical uranium inventory sales and soda ash royalties.",
+      "Balance sheet evolution regarding long-term liabilities and non-controlling interests."
+    ],
+    "what_would_make_me_wrong": "Significant impairment charges on the Sweetwater assets, failure to convert mineral rights into sustained positive cash flows, or a severe downturn in global nuclear and soda ash demand that compresses operating margins.",
+    "thesis_status": "new",
+    "status_reason": "Initiating research file coverage based on newly available SEC financial data and the transformational Sweetwater acquisition."
+  },
+  "errors": [
+    "web research: web research disabled (WEB_RESEARCH=0)"
+  ],
+  "discovery": {
+    "score": 74.6,
+    "flags": [],
+    "mcap": 342964873.2983
+  }
+}

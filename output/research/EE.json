@@ -1,0 +1,232 @@
+{
+  "ticker": "EE",
+  "date": "2026-12-27",
+  "price": 42.5,
+  "sector": "Energy",
+  "company": "Excelerate Energy, Inc.",
+  "cik": "0001888447",
+  "filings": [
+    {
+      "form": "10-Q",
+      "filed": "2026-11-05",
+      "report_date": "2026-09-30",
+      "accession": "0001193125-26-450137",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888447/000119312526450137/ee-20260930.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-08-06",
+      "report_date": "2026-06-30",
+      "accession": "0001193125-26-338466",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888447/000119312526338466/ee-20260630.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-05-07",
+      "report_date": "2026-03-31",
+      "accession": "0001193125-26-212193",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888447/000119312526212193/ee-20260331.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-02-27",
+      "report_date": "2025-12-31",
+      "accession": "0001193125-26-078407",
+      "url": "https://www.sec.gov/Archives/edgar/data/1888447/000119312526078407/ee-20251231.htm"
+    }
+  ],
+  "last_accession": "0001193125-26-450137",
+  "financials": {
+    "years": [
+      "2020-12-31",
+      "2021-12-31",
+      "2022-12-31",
+      "2023-12-31",
+      "2024-12-31",
+      "2025-12-31"
+    ],
+    "revenue": {
+      "2020-12-31": 430843000,
+      "2021-12-31": 888555000,
+      "2022-12-31": 2472973000,
+      "2023-12-31": 1158963000,
+      "2024-12-31": 851437000,
+      "2025-12-31": 1228263000
+    },
+    "gross_profit": {},
+    "operating_income": {
+      "2020-12-31": 133256000,
+      "2021-12-31": 139344000,
+      "2022-12-31": 186685000,
+      "2023-12-31": 210605000,
+      "2024-12-31": 214995000,
+      "2025-12-31": 266689000
+    },
+    "net_income": {},
+    "op_cash_flow": {
+      "2020-12-31": 108964000,
+      "2021-12-31": 141613000,
+      "2022-12-31": 225090000,
+      "2023-12-31": 231885000,
+      "2024-12-31": 244437000,
+      "2025-12-31": 461210000
+    },
+    "capex": {},
+    "eps_diluted": {
+      "2020-12-31": 0,
+      "2021-12-31": 0,
+      "2022-12-31": 0.51,
+      "2023-12-31": 1.11,
+      "2024-12-31": 1.27,
+      "2025-12-31": 1.28
+    },
+    "shares_diluted": {
+      "2020-12-31": 0,
+      "2021-12-31": 0,
+      "2022-12-31": 26262107,
+      "2023-12-31": 108299587,
+      "2024-12-31": 25844735,
+      "2025-12-31": 30623297
+    },
+    "cash": {
+      "2021-12-31": 72786000,
+      "2022-12-31": 516659000,
+      "2023-12-31": 555853000,
+      "2024-12-31": 537522000,
+      "2025-12-31": 538234000
+    },
+    "debt": {
+      "2021-12-31": 233415000,
+      "2022-12-31": 214309000,
+      "2023-12-31": 375981000,
+      "2024-12-31": 333553000,
+      "2025-12-31": 936309000
+    },
+    "equity": {},
+    "fcf": {
+      "2020-12-31": 108964000.0,
+      "2021-12-31": 141613000.0,
+      "2022-12-31": 225090000.0,
+      "2023-12-31": 231885000.0,
+      "2024-12-31": 244437000.0,
+      "2025-12-31": 461210000.0
+    }
+  },
+  "valuation": {
+    "price": 42.5,
+    "notes": [
+      "DCF רגיש מאוד להנחות: להתייחס לטווח ולא למספר בודד."
+    ],
+    "rev_cagr": 0.08430575694679443,
+    "fcf_yield": 0.3543707263133685,
+    "pe": 33.203125,
+    "ps": 1.0596184388034158,
+    "dcf": {
+      "low": {
+        "growth": 0.0422,
+        "discount_rate": 0.11,
+        "value_per_share": 118.79
+      },
+      "base": {
+        "growth": 0.0843,
+        "discount_rate": 0.1,
+        "value_per_share": 164.3
+      },
+      "high": {
+        "growth": 0.1096,
+        "discount_rate": 0.09,
+        "value_per_share": 214.85
+      }
+    },
+    "margin_of_safety_base": 2.8658823529411768,
+    "assumptions": "FCF בסיס 0.31B$ (ממוצע 3 שנים), מניות 31M, מזומן-חוב -0.4B$, צמיחה דועכת ל-2.5% ב-10 שנים, היוון 9%/10%/11%."
+  },
+  "web_notes": "",
+  "sources": [],
+  "filing_analysis": {
+    "business_summary": "Excelerate Energy owns and operates floating and onshore liquefied natural gas (LNG) regasification and natural gas infrastructure assets worldwide, providing essential energy security and regasification services under long-term take-or-pay contracts. The company also generates revenue by utilizing its infrastructure to source and sell natural gas, LNG, power, and steam to various international customers.",
+    "moat": "high switching costs and long-term take-or-pay contracts supported by strategically vital, capital-intensive floating regasification infrastructure and a leading market share in several key regions.",
+    "growth_drivers": [
+      "Expansion of terminal and regasification capacity globally",
+      "New integrated LNG, gas, and power supply agreements (such as the Iraq Project and Petrobangla SPA)",
+      "Accretive asset acquisitions and infrastructure expansions, such as the Jamaica business acquisition"
+    ],
+    "risks_from_filing": [
+      {
+        "text": "unplanned issues, including time delays, unforeseen expenses, cost inflation, materials or labor shortages, which could result in delayed project startup, receipt of payment or existing or anticipated project cancellation;",
+        "section": "Item 1A"
+      },
+      {
+        "text": "our ability to obtain and maintain approvals and permits from governmental and regulatory agencies with respect to the design, construction and operation of our facilities and provision of our services;",
+        "section": "Item 1A"
+      },
+      {
+        "text": "our debt level and finance lease liabilities, which may limit our flexibility in obtaining additional financing, or refinancing credit facilities upon maturity;",
+        "section": "Item 1A"
+      },
+      {
+        "text": "Kaiser having the ability to direct the voting of a majority of the voting power of our common stock, and his interests possibly conflicting with those of our other stockholders;",
+        "section": "Item 1A"
+      }
+    ],
+    "accounting_flags": [
+      "Reliance on complex related-party structures and transactions involving EELP and EE Holdings",
+      "Obligations under the Tax Receivable Agreement (TRA) requiring payments of most tax benefits received to EE Holdings"
+    ],
+    "mdna_takeaways": [
+      "Total revenues for the nine months ended September 30, 2026 reached $1,059.9 million compared to $910.6 million in the prior year period, driven by growth across both LNG, gas and power and terminal services segments.",
+      "Operating income improved to $257.4 million for the first nine months of 2026 from $196.3 million in the comparable 2025 period, supported by lower transition and transaction expenses.",
+      "The balance sheet reflects continued capital deployment, with property and equipment increasing to $2,369.4 million as of September 30, 2026, alongside active contracting of floating regasification assets like the upcoming Iraq Project."
+    ],
+    "management_tone": "confident",
+    "missing": [
+      "Detailed segment-level profitability breakdown beyond overall revenue and operating income",
+      "Quantitative breakdown of backlog maturity schedules by individual geography"
+    ]
+  },
+  "ai": {
+    "stance": "attractive",
+    "confidence": "Medium",
+    "horizon": "long",
+    "thesis": "Excelerate Energy owns and operates vital floating and onshore LNG regasification and natural gas infrastructure assets globally, underpinned by long-term take-or-pay contracts that deliver stable cash flows and high switching costs. The business demonstrates expanding operating income and robust free cash flow generation, reaching $0.46B in 2025. At the current share price of $42.50, the valuation trades at a notable discount to DCF model ranges, supported by a high FCF yield and strong growth drivers like the Iraq Project and global terminal expansions.",
+    "bull": [
+      "High switching costs and long-term take-or-pay contracts securing visible cash flows",
+      "Strong FCF yield of 35.4% based on 2025 financial results ($0.46B FCF)",
+      "Global expansion catalysts including new integrated LNG, gas, and power supply agreements like the Iraq Project and Petrobangla SPA",
+      "DCF model indicates substantial upside value per share ranging from $118.79 (low) to $214.85 (high) compared to the current price of $42.50"
+    ],
+    "bear": [
+      "Debt level and finance lease liabilities increased to $0.94B in 2025, potentially limiting financing flexibility",
+      "Key person and control risk with Kaiser having the ability to direct the voting of a majority of voting power",
+      "Project execution risks including potential time delays, cost inflation, and regulatory permit approvals",
+      "Accounting flags involving complex related-party structures and Tax Receivable Agreement (TRA) payment obligations"
+    ],
+    "priced_in": [
+      "The current price of $42.50 implies skepticism regarding execution risks, debt load, and related-party complexities, leaving a substantial margin of safety relative to DCF valuations."
+    ],
+    "valuation_comment": "The DCF model base value per share is $164.30 with a margin of safety base of 2.87, far exceeding the current market price of $42.50. The P/E ratio stands at 33.20 while FCF yield is remarkably high at 35.44%. DCF is highly sensitive to assumptions, so the focus should remain on the broad valuation range rather than a single point.",
+    "kill_criteria": [
+      "Cancellation or material default on major long-term take-or-pay contracts such as the Iraq Project",
+      "Unmanageable escalation of debt and lease liabilities constraining liquidity below operational thresholds",
+      "Loss of critical regulatory permits and approvals necessary to operate floating regasification assets"
+    ],
+    "watch_items": [
+      "Progress updates and startup timelines for the Iraq Project and upcoming terminal expansions",
+      "Debt maturation profile and evolution of net debt/cash position",
+      "Segment-level profitability and backlog maturity schedules as reported in subsequent filings"
+    ],
+    "what_would_make_me_wrong": "An unexpected deterioration in cash flow conversion, severe regulatory setbacks preventing asset operations, or dilution from related-party governance issues that destroy shareholder value despite high nominal FCF yields.",
+    "thesis_status": "new",
+    "status_reason": "Initiating research coverage based on SEC filings and recent financial data."
+  },
+  "errors": [
+    "web research: web research disabled (WEB_RESEARCH=0)"
+  ],
+  "discovery": {
+    "score": 65.8,
+    "flags": [
+      "דילול מניות מעל 10%"
+    ],
+    "mcap": 1301490122.5
+  }
+}

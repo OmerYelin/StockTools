@@ -1,0 +1,238 @@
+{
+  "ticker": "SM",
+  "date": "2026-12-27",
+  "price": 29.89,
+  "sector": "Energy",
+  "company": "SM Energy Co",
+  "cik": "0000893538",
+  "filings": [
+    {
+      "form": "10-Q",
+      "filed": "2026-11-04",
+      "report_date": "2026-09-30",
+      "accession": "0000893538-26-000147",
+      "url": "https://www.sec.gov/Archives/edgar/data/893538/000089353826000147/sm-20260930.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-08-06",
+      "report_date": "2026-06-30",
+      "accession": "0000893538-26-000121",
+      "url": "https://www.sec.gov/Archives/edgar/data/893538/000089353826000121/sm-20260630.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-05-07",
+      "report_date": "2026-03-31",
+      "accession": "0000893538-26-000061",
+      "url": "https://www.sec.gov/Archives/edgar/data/893538/000089353826000061/sm-20260331.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-02-26",
+      "report_date": "2025-12-31",
+      "accession": "0000893538-26-000032",
+      "url": "https://www.sec.gov/Archives/edgar/data/893538/000089353826000032/sm-20251231.htm"
+    }
+  ],
+  "last_accession": "0000893538-26-000147",
+  "financials": {
+    "years": [
+      "2020-12-31",
+      "2021-12-31",
+      "2022-12-31",
+      "2023-12-31",
+      "2024-12-31",
+      "2025-12-31"
+    ],
+    "revenue": {
+      "2020-12-31": 1126673000,
+      "2021-12-31": 2622894000,
+      "2022-12-31": 3358647000,
+      "2023-12-31": 2374000000,
+      "2024-12-31": 2690000000,
+      "2025-12-31": 3154000000
+    },
+    "gross_profit": {},
+    "operating_income": {
+      "2020-12-31": -1068950000,
+      "2021-12-31": 209123000,
+      "2022-12-31": 1579481000,
+      "2023-12-31": 987000000,
+      "2024-12-31": 1076000000,
+      "2025-12-31": 1000000000
+    },
+    "net_income": {
+      "2020-12-31": -764614000,
+      "2021-12-31": 36229000,
+      "2022-12-31": 1111952000,
+      "2023-12-31": 818000000,
+      "2024-12-31": 770000000,
+      "2025-12-31": 648000000
+    },
+    "op_cash_flow": {
+      "2020-12-31": 790944000,
+      "2021-12-31": 1159772000,
+      "2022-12-31": 1686406000,
+      "2023-12-31": 1574000000,
+      "2024-12-31": 1783000000,
+      "2025-12-31": 2011000000
+    },
+    "capex": {},
+    "eps_diluted": {
+      "2020-12-31": -6.72,
+      "2021-12-31": 0.29,
+      "2022-12-31": 8.96,
+      "2023-12-31": 6.86,
+      "2024-12-31": 6.67,
+      "2025-12-31": 5.64
+    },
+    "shares_diluted": {
+      "2020-12-31": 113730000,
+      "2021-12-31": 123690000,
+      "2022-12-31": 124084000,
+      "2023-12-31": 119000000,
+      "2024-12-31": 116000000,
+      "2025-12-31": 115000000
+    },
+    "cash": {
+      "2020-12-31": 10000,
+      "2021-12-31": 332716000,
+      "2022-12-31": 444998000,
+      "2023-12-31": 616164000,
+      "2024-12-31": 0,
+      "2025-12-31": 368000000
+    },
+    "debt": {
+      "2020-12-31": 2214319000,
+      "2021-12-31": 2081164000
+    },
+    "equity": {
+      "2020-12-31": 2016160000,
+      "2021-12-31": 2063131000,
+      "2022-12-31": 3085000000,
+      "2023-12-31": 3616000000,
+      "2024-12-31": 4237000000,
+      "2025-12-31": 4810000000
+    },
+    "fcf": {
+      "2020-12-31": 790944000.0,
+      "2021-12-31": 1159772000.0,
+      "2022-12-31": 1686406000.0,
+      "2023-12-31": 1574000000.0,
+      "2024-12-31": 1783000000.0,
+      "2025-12-31": 2011000000.0
+    }
+  },
+  "valuation": {
+    "price": 29.89,
+    "notes": [
+      "DCF רגיש מאוד להנחות: להתייחס לטווח ולא למספר בודד."
+    ],
+    "rev_cagr": 0.047177343486859424,
+    "fcf_yield": 0.5850437109982981,
+    "pe": 5.299645390070922,
+    "ps": 1.089838300570704,
+    "dcf": {
+      "low": {
+        "growth": 0.0236,
+        "discount_rate": 0.11,
+        "value_per_share": 171.67
+      },
+      "base": {
+        "growth": 0.0472,
+        "discount_rate": 0.1,
+        "value_per_share": 217.85
+      },
+      "high": {
+        "growth": 0.0613,
+        "discount_rate": 0.09,
+        "value_per_share": 270.38
+      }
+    },
+    "margin_of_safety_base": 6.2883907661425225,
+    "assumptions": "FCF בסיס 1.79B$ (ממוצע 3 שנים), מניות 115M, מזומן-חוב -1.7B$, צמיחה דועכת ל-2.5% ב-10 שנים, היוון 9%/10%/11%."
+  },
+  "web_notes": "",
+  "sources": [],
+  "filing_analysis": {
+    "business_summary": "SM Energy Company is an independent energy company engaged in the acquisition, exploration, development, and production of crude oil, natural gas, and natural gas liquids in top-tier U.S. basins, including the Permian Basin, South Texas, the Uinta Basin, and the DJ Basin following its merger with Civitas Resources, Inc. The company focuses on driving operational efficiency, maintaining a strong balance sheet, and generating free cash flow to return value to stockholders through dividends, debt reduction, and share repurchases.",
+    "moat": "none evident",
+    "growth_drivers": [
+      "Civitas Merger integration and operational synergies",
+      "Development and optimization of high-return assets in the Midland, Delaware, Uinta, and DJ Basins",
+      "Application of digital technology, data analytics, and AI to improve capital efficiency and well performance"
+    ],
+    "risks_from_filing": [
+      {
+        "text": "Commodity price volatility and fluctuations in global supply and demand, OPEC+ decisions, and economic conditions.",
+        "section": "Item 1A"
+      },
+      {
+        "text": "Integration risks, potential business disruptions, and the ability to realize anticipated benefits, synergies, and cost savings from the Civitas Merger.",
+        "section": "Item 1A"
+      },
+      {
+        "text": "Risks related to supply chain disruptions, inflation, tariffs, and trade restrictions impacting well costs, service costs, and production costs.",
+        "section": "Item 1A"
+      },
+      {
+        "text": "War and Geopolitical Instability, including armed conflicts in the Middle East and Ukraine, and related impacts on shipping channels, laws, regulations, and sanctions.",
+        "section": "Item 1A"
+      }
+    ],
+    "accounting_flags": [
+      "Significant net derivative losses/gains volatility",
+      "Frequent adjustments to proved undeveloped and developed reserve estimates"
+    ],
+    "mdna_takeaways": [
+      "Completed the acquisition and merger with Civitas Resources on January 30, 2026, issuing approximately 124 million shares valued at $2.4 billion and significantly expanding operations into the DJ Basin and Permian Basin.",
+      "Entered into a Purchase and Sale Agreement on February 17, 2026, to sell certain South Texas assets for $950 million to advance deleveraging goals and meet divestiture targets.",
+      "Total 2026 capital program is expected to range between $2.65 billion and $2.85 billion, funded via operating cash flows and revolving credit facility borrowings.",
+      "Net equivalent production for full year 2025 reached 75.5 MMBOE (206.8 MBOE/day), a 21% increase year-over-year, driven by the Uinta Basin asset addition and strong well performance."
+    ],
+    "management_tone": "confident",
+    "missing": [
+      "Detailed qualitative breakdown of the exact operational cost synergies realized post-Civitas merger beyond high-level integration targets"
+    ]
+  },
+  "ai": {
+    "stance": "attractive",
+    "confidence": "Medium",
+    "horizon": "medium",
+    "thesis": "SM Energy Co is an independent energy company engaged in the acquisition, exploration, development, and production of crude oil, natural gas, and natural gas liquids in top-tier U.S. basins, including the Permian Basin, South Texas, the Uinta Basin, and the DJ Basin. At the current price of 29.89, the stock trades at an attractive valuation with a P/E of 5.30 and a high free cash flow yield of 58.5%. The ongoing integration of Civitas Resources and optimization of high-return assets provide strong catalysts for continued cash generation and balance sheet improvement.",
+    "bull": [
+      "High free cash flow generation and robust operating cash flow expected to reach 2.01B in 2025.",
+      "Civitas Merger integration and operational synergies expanding operations into top-tier basins like the DJ Basin.",
+      "Low valuation multiples including a P/E of 5.30 and P/S of 1.09."
+    ],
+    "bear": [
+      "Commodity price volatility and fluctuations in global supply and demand impacting revenues and margins.",
+      "Integration risks, potential business disruptions, and challenges in realizing anticipated benefits and synergies from the Civitas Merger.",
+      "Exposure to supply chain disruptions, inflation, and geopolitical instability affecting well and service costs."
+    ],
+    "priced_in": "The current market price implies stable commodity pricing, successful execution and synergy realization from the Civitas merger, and continued strong free cash flow generation without severe macro shocks or sharp commodity price downturns.",
+    "valuation_comment": "The DCF model indicates a base value per share of 217.85 (with a low of 171.67 and high of 270.38), offering a substantial margin of safety compared to the current market price of 29.89. The P/E multiple of 5.30 and FCF yield of 58.5% reflect deep value, though DCF is highly sensitive to assumptions and should be treated as a broad range rather than a precise target.",
+    "kill_criteria": [
+      "A sustained drop in realized crude oil and natural gas prices below corporate break-even thresholds for two consecutive quarters.",
+      "Severe operational disruption or failure to realize projected cost synergies from the Civitas merger.",
+      "Unanticipated spikes in debt levels or failure to execute planned asset divestitures like the South Texas asset sale."
+    ],
+    "watch_items": [
+      "Progress on the integration of Civitas Resources and realization of targeted operational cost synergies.",
+      "Execution and closing of the South Texas asset sale for $950 million to advance deleveraging goals.",
+      "Capital expenditure discipline and free cash flow generation trends in upcoming quarterly reports."
+    ],
+    "what_would_make_me_wrong": "Significant and permanent degradation in commodity pricing coupled with a failure to integrate the Civitas merger, leading to a sharp drop in free cash flow and a breach of debt covenants.",
+    "thesis_status": "new",
+    "status_reason": "Initiating research file coverage for SM Energy Co."
+  },
+  "errors": [
+    "web research: web research disabled (WEB_RESEARCH=0)"
+  ],
+  "discovery": {
+    "score": 68.6,
+    "flags": [],
+    "mcap": 3437349929.8096
+  }
+}

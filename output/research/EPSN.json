@@ -1,0 +1,235 @@
+{
+  "ticker": "EPSN",
+  "date": "2026-12-27",
+  "price": 5.11,
+  "sector": "Energy",
+  "company": "Epsilon Energy Ltd.",
+  "cik": "0001726126",
+  "filings": [
+    {
+      "form": "10-Q",
+      "filed": "2026-11-23",
+      "report_date": "2026-09-30",
+      "accession": "0001104659-26-131063",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726126/000110465926131063/epsn-20260930x10q.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-08-12",
+      "report_date": "2026-06-30",
+      "accession": "0001104659-26-095013",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726126/000110465926095013/epsn-20260630x10q.htm"
+    },
+    {
+      "form": "10-Q",
+      "filed": "2026-05-13",
+      "report_date": "2026-03-31",
+      "accession": "0001104659-26-060245",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726126/000110465926060245/epsn-20260331x10q.htm"
+    },
+    {
+      "form": "10-K",
+      "filed": "2026-03-27",
+      "report_date": "2025-12-31",
+      "accession": "0001104659-26-035794",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726126/000110465926035794/epsn-20251231x10k.htm"
+    }
+  ],
+  "last_accession": "0001104659-26-131063",
+  "financials": {
+    "years": [
+      "2020-12-31",
+      "2021-12-31",
+      "2022-12-31",
+      "2023-12-31",
+      "2024-12-31",
+      "2025-12-31"
+    ],
+    "revenue": {
+      "2020-12-31": 24425280,
+      "2021-12-31": 42403992,
+      "2022-12-31": 69962709,
+      "2023-12-31": 30729752,
+      "2024-12-31": 31522775,
+      "2025-12-31": 51587556
+    },
+    "gross_profit": {},
+    "operating_income": {
+      "2020-12-31": -977704,
+      "2021-12-31": 20612321,
+      "2022-12-31": 46973463,
+      "2023-12-31": 5418326,
+      "2024-12-31": 3424436,
+      "2025-12-31": -10517383
+    },
+    "net_income": {
+      "2020-12-31": 875171,
+      "2021-12-31": 11627517,
+      "2022-12-31": 35354679,
+      "2023-12-31": 6945153,
+      "2024-12-31": 1927800,
+      "2025-12-31": -5798863
+    },
+    "op_cash_flow": {
+      "2020-12-31": 14816366,
+      "2021-12-31": 20006377,
+      "2022-12-31": 38005360,
+      "2023-12-31": 18188299,
+      "2024-12-31": 16830279,
+      "2025-12-31": 20619683
+    },
+    "capex": {},
+    "eps_diluted": {
+      "2020-12-31": 0.03,
+      "2021-12-31": 0.49,
+      "2022-12-31": 1.51,
+      "2023-12-31": 0.31,
+      "2024-12-31": 0.09,
+      "2025-12-31": -0.25
+    },
+    "shares_diluted": {
+      "2020-12-31": 25122501,
+      "2021-12-31": 23857102,
+      "2022-12-31": 23406189,
+      "2023-12-31": 22511647,
+      "2024-12-31": 21930277,
+      "2025-12-31": 23020672
+    },
+    "cash": {
+      "2020-12-31": 13270913,
+      "2021-12-31": 26497305,
+      "2022-12-31": 45236584,
+      "2023-12-31": 13403628,
+      "2024-12-31": 6519793,
+      "2025-12-31": 8959954
+    },
+    "debt": {},
+    "equity": {
+      "2020-12-31": 69019443,
+      "2021-12-31": 79263333,
+      "2022-12-31": 104245205,
+      "2023-12-31": 100612965,
+      "2024-12-31": 96728129,
+      "2025-12-31": 124732354
+    },
+    "fcf": {
+      "2020-12-31": 14816366.0,
+      "2021-12-31": 20006377.0,
+      "2022-12-31": 38005360.0,
+      "2023-12-31": 18188299.0,
+      "2024-12-31": 16830279.0,
+      "2025-12-31": 20619683.0
+    }
+  },
+  "valuation": {
+    "price": 5.11,
+    "notes": [
+      "DCF רגיש מאוד להנחות: להתייחס לטווח ולא למספר בודד."
+    ],
+    "rev_cagr": 0.050230320493171776,
+    "fcf_yield": 0.1752843276555363,
+    "ps": 2.2803102732759815,
+    "dcf": {
+      "low": {
+        "growth": 0.0251,
+        "discount_rate": 0.11,
+        "value_per_share": 10.11
+      },
+      "base": {
+        "growth": 0.0502,
+        "discount_rate": 0.1,
+        "value_per_share": 12.59
+      },
+      "high": {
+        "growth": 0.0653,
+        "discount_rate": 0.09,
+        "value_per_share": 15.4
+      }
+    },
+    "margin_of_safety_base": 1.4637964774951073,
+    "assumptions": "FCF בסיס 0.02B$ (ממוצע 3 שנים), מניות 23M, מזומן-חוב 0.0B$, צמיחה דועכת ל-2.5% ב-10 שנים, היוון 9%/10%/11%."
+  },
+  "web_notes": "",
+  "sources": [],
+  "filing_analysis": {
+    "business_summary": "Epsilon Energy Ltd. is a North American onshore independent natural gas and oil company engaged in the acquisition, development, gathering, and production of reserves. Its primary operations span the Appalachian Basin in Pennsylvania, the Powder River Basin in Wyoming, the Permian Basin in Texas and New Mexico, and the Western Canadian Sedimentary Basin in Alberta. Additionally, the company owns a 35% interest in the Auburn Gas Gathering System in Pennsylvania, providing integrated midstream operations.",
+    "moat": "35% ownership of the Auburn Gas Gathering System in Pennsylvania, which provides predictable gathering and compression revenues under long-term agreements adjusted annually by the CPI-U.",
+    "growth_drivers": [
+      "Acquisition of Peak Exploration & Production LLC, expanding operations and reserve base in the Powder River Basin",
+      "Development drilling program across existing leaseholds in the Powder River, Permian, and Appalachian Basins",
+      "Optimization of gathering system throughput and cross-flow gas integration"
+    ],
+    "risks_from_filing": [
+      {
+        "text": "Revenues, profitability, liquidity, ability to access capital and future growth prospects are highly dependent on the prices received for oil and natural gas.",
+        "section": "Item 1A"
+      },
+      {
+        "text": "There are numerous uncertainties inherent in estimating quantities of oil and natural gas reserves and cash flows to be derived therefrom, including many factors beyond our control.",
+        "section": "Item 1A"
+      },
+      {
+        "text": "Any federal or state legislative or regulatory changes with respect to hydraulic fracturing could cause us to incur significant costs and operational delays.",
+        "section": "Item 1A"
+      },
+      {
+        "text": "Lower commodity volumes and prices may reduce the amount of our borrowing base under our credit agreement...",
+        "section": "Item 1A"
+      }
+    ],
+    "accounting_flags": [
+      "Impairments recorded on oil and gas properties due to low forward commodity prices and operational issues like frac hits",
+      "Significant transaction costs related to business combinations and asset acquisitions"
+    ],
+    "mdna_takeaways": [
+      "Revenues increased significantly year-over-year driven by higher production volumes from the Peak acquisition in Wyoming and improved realized pricing across certain segments.",
+      "The company maintains a strong liquidity position and active credit facility, but faced increased interest expenses due to borrowings associated with recent acquisitions.",
+      "Strategic divestitures, such as the sale of Oklahoma assets and certain ORRI interests, have helped reshape the asset portfolio while generating non-operating losses or gains."
+    ],
+    "management_tone": "cautious",
+    "missing": [
+      "Comprehensive environmental liability quantification beyond general risk disclosures",
+      "Detailed breakdown of future capital expenditure commitments beyond general statements"
+    ]
+  },
+  "ai": {
+    "stance": "attractive",
+    "confidence": "Medium",
+    "horizon": "medium",
+    "thesis": "Epsilon Energy Ltd. is a North American onshore independent natural gas and oil company with operations spanning the Appalachian, Powder River, Permian, and Western Canadian Sedimentary Basins, alongside a 35% interest in the Auburn Gas Gathering System. The company exhibits steady operational cash flows and free cash flow generation despite commodity price cyclicality. At the current price of 5.11, the stock trades at an attractive discount relative to its DCF base value of 12.59 and boasts a high FCF yield of 17.5%, supported by an asset base that includes defensive midstream infrastructure.",
+    "bull": [
+      "High free cash flow yield of 17.53% providing strong cash generation at current valuation levels.",
+      "Strategic 35% ownership of the Auburn Gas Gathering System delivering predictable midstream revenues adjusted by CPI-U.",
+      "Trading significantly below DCF valuation estimates (base value per share of 12.59 vs. current price of 5.11)."
+    ],
+    "bear": [
+      "Revenues, profitability, and liquidity are highly dependent on volatile oil and natural gas prices.",
+      "Accounting flags note impairments recorded on oil and gas properties due to low forward commodity prices and operational issues like frac hits.",
+      "Potential federal or state legislative or regulatory changes regarding hydraulic fracturing could introduce significant operational delays and costs."
+    ],
+    "priced_in": "The current price of 5.11 implies depressed near-term commodity pricing expectations and caution surrounding recent net income fluctuations, completely discounting the robust historical free cash flow generation and midstream gathering cash flows.",
+    "valuation_comment": "The current price of 5.11 offers a substantial margin of safety compared to the DCF base value of 12.59, high base margin of safety of 1.46, and a high FCF yield of 17.53%. Note that DCF is highly sensitive to assumptions, so reference the full range of 10.11 (low) to 15.40 (high).",
+    "kill_criteria": [
+      "Severe reduction or elimination of the credit facility borrowing base impairing liquidity.",
+      "Persistent operational impairments or negative net income compounding over multiple consecutive quarters."
+    ],
+    "watch_items": [
+      "Realized commodity prices for oil and natural gas across operating basins.",
+      "Throughput volumes and revenue contributions from the Auburn Gas Gathering System.",
+      "Capital expenditure commitments and status of the Powder River Basin development program."
+    ],
+    "what_would_make_me_wrong": "A prolonged collapse in natural gas and oil prices combined with severe operational asset degradation or downward revisions in reserves that permanently impair free cash flow generation.",
+    "thesis_status": "new",
+    "status_reason": "none"
+  },
+  "errors": [
+    "web research: web research disabled (WEB_RESEARCH=0)"
+  ],
+  "discovery": {
+    "score": 66.7,
+    "flags": [
+      "נזילות נמוכה"
+    ],
+    "mcap": 117635636.9936
+  }
+}
