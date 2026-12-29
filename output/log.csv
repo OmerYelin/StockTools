@@ -173,3 +173,20 @@ date,ticker,price,decision,horizon,confidence,split,trigger,amount_usd,quant
 2026-12-26,GPOR,151.3300018310547,wait,medium,Medium,"['wait', 'wait']",-30% below 52-week high,0.0,45.4
 2026-12-26,EVER,28.139999389648438,no_ai,,Low,,,0.0,74.5
 2026-12-26,AII,29.450000762939453,no_ai,,Low,,,0.0,86.0
+2026-12-29,AAPL,343.760009765625,no_ai,,Low,,,0.0,78.6
+2026-12-29,MSFT,463.7300109863281,no_ai,,Low,,,0.0,66.3
+2026-12-29,NVDA,141.85000610351562,wait,medium,Medium,"['wait', 'wait']",-41% below 52-week high,0.0,33.5
+2026-12-29,GOOGL,290.1600036621094,wait,medium,Medium,"['wait', 'wait']",-28% below 52-week high,0.0,39.3
+2026-12-29,AMZN,274.0400085449219,no_ai,,Low,,,0.0,75.4
+2026-12-29,META,729.1099853515625,no_ai,,Low,,,0.0,68.7
+2026-12-29,JPM,311.4200134277344,no_ai,,Low,,,0.0,51.9
+2026-12-29,XOM,161.39999389648438,no_ai,,Low,,,0.0,74.4
+2026-12-29,LLY,1346.239990234375,no_ai,,Low,,,0.0,82.7
+2026-12-29,COST,1053.0799560546875,no_ai,,Low,,,0.0,71.2
+2026-12-29,UROY,2.5,wait,medium,Medium,"['wait', 'wait']",-54% below 52-week high,0.0,24.8
+2026-12-29,GPOR,146.9499969482422,wait,long,Low,"['invest_now', 'invest_now']",-32% below 52-week high,0.0,44.1
+2026-12-29,SM,29.920000076293945,wait,medium,Medium,"['wait', 'wait']",-27% below 52-week high,0.0,62.8
+2026-12-29,AII,29.350000381469727,no_ai,,Low,,,0.0,85.8
+2026-12-29,EVER,27.139999389648438,no_ai,,Low,,,0.0,73.9
+2026-12-29,EPSN,5.03000020980835,wait,medium,Medium,"['wait', 'wait']",-21% below 52-week high,0.0,38.8
+2026-12-29,EE,42.790000915527344,no_ai,,Low,,,0.0,68.2
