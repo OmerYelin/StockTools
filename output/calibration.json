@@ -1,10 +1,18 @@
 [
   {
     "decision":"wait",
+    "confidence":"Low",
+    "h":5,
+    "n":1,
+    "mean_excess":0.0389,
+    "beat_spy":1.0
+  },
+  {
+    "decision":"wait",
     "confidence":"Medium",
     "h":5,
-    "n":30,
-    "mean_excess":0.0093,
-    "beat_spy":0.5667
+    "n":32,
+    "mean_excess":0.0075,
+    "beat_spy":0.5312
   }
 ]
