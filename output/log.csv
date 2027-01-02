@@ -240,3 +240,20 @@ date,ticker,price,decision,horizon,confidence,split,trigger,amount_usd,quant
 2027-01-01,EVER,26.84000015258789,no_ai,,Low,,,0.0,74.5
 2027-01-01,EPSN,5.119999885559082,no_ai,,Low,,,0.0,42.1
 2027-01-01,EE,42.45000076293945,no_ai,,Low,,,0.0,69.7
+2027-01-02,AAPL,337.3299865722656,no_ai,,Low,,,0.0,79.0
+2027-01-02,MSFT,457.30999755859375,no_ai,,Low,,,0.0,64.8
+2027-01-02,NVDA,134.85000610351562,wait,medium,Medium,"['wait', 'wait']",-44% below 52-week high,0.0,34.3
+2027-01-02,GOOGL,281.25,wait,medium,Medium,"['wait', 'wait']",-30% below 52-week high,0.0,41.2
+2027-01-02,AMZN,270.0199890136719,no_ai,,Low,,,0.0,76.8
+2027-01-02,META,703.1300048828125,no_ai,,Low,,,0.0,67.4
+2027-01-02,JPM,305.2900085449219,no_ai,,Low,,,0.0,51.5
+2027-01-02,XOM,163.72999572753906,no_ai,,Low,,,0.0,76.6
+2027-01-02,LLY,1326.72998046875,no_ai,,Low,,,0.0,82.3
+2027-01-02,COST,1051.3699951171875,no_ai,,Low,,,0.0,71.1
+2027-01-02,UROY,2.265000104904175,wait,medium,Medium,"['wait', 'wait']",-59% below 52-week high,0.0,26.0
+2027-01-02,GPOR,151.25,wait,medium,Medium,"['wait', 'wait']",-30% below 52-week high,0.0,47.4
+2027-01-02,SM,29.770000457763672,wait,medium,Medium,"['wait', 'wait']",-27% below 52-week high,0.0,53.9
+2027-01-02,AII,28.920000076293945,no_ai,,Low,,,0.0,85.4
+2027-01-02,EVER,26.84000015258789,no_ai,,Low,,,0.0,74.5
+2027-01-02,EPSN,5.119999885559082,no_ai,,Low,,,0.0,42.1
+2027-01-02,EE,42.45000076293945,no_ai,,Low,,,0.0,69.7
